@@ -21,7 +21,7 @@ The canonical Git-backed knowledge vault is a separate accepted direction, not y
 2. A bounded extraction preserved **62 capability groups** with maturity and evidence, plus a source crosswalk and detail supplement. It does not prove every historical sentence was recovered.
 3. Requirements U01–U30, four decision records, design explorations and O01–O17 separated current needs from historical proposals.
 4. The user shifted from long abstract design discussions to small Java examples and pair programming.
-5. The public implementation repository was created; sample title search, a separate Application entry point and Gradle tooling shipped in [PR #3](https://github.com/saharshpoddarorg/personal-digital-platform/pull/3). The proposed full recap flow is still incomplete.
+5. The public implementation repository was created; sample title search, a separate Application entry point and Gradle tooling shipped in [PR #3](https://github.com/saharshpoddarorg/personal-digital-platform/pull/3). The subsequent recap experiment is ready for review.
 6. A long-break recovery found stale publication and “repository not created” statements. The restart framework adds a short orientation, an iteration checklist and session records without replacing the evidence library.
 
 ## What ideas did we discuss?
@@ -54,7 +54,7 @@ Important detail is also in the [candidate supplement](discovery/candidate-detai
 
 ## What is pending next?
 
-See [iteration map](reviews/iteration-map.md). First regain context with the existing example and startup explanation; verify IDE settings. Then choose whether to resume selection/Other input and authored recap. JUnit remains deferred. No requirement to finish the whole schema, redo the audit or run the optional tooling trial before continuing.
+See [iteration map](reviews/iteration-map.md). Review the local selection and recap examples and the mode boundary. Verify IDE settings if needed. JUnit remains deferred. No requirement to finish the whole schema, redo the audit or run the optional tooling trial before continuing.
 
 ## How to recover a specific old idea
 
@@ -62,4 +62,4 @@ Find its K/L/G/E ID → inspect [source crosswalk](discovery/source-capability-c
 
 ## Keep new discussions recoverable
 
-Update the requirement/decision/exploration/question that owns the outcome, then link it from the checkpoint and relevant implementation iteration. For a new idea, capture need/example, origin, status, related IDs, alternatives and next evaluation trigger; do not make a duplicate if an existing capability fits. If a substantive topic has no home, create a focused exploration or idea record and add a link here. Use the implementation [continuity protocol](https://github.com/saharshpoddarorg/personal-digital-platform/blob/codex/restart-framework/docs/continuity.md) for session/iteration templates and close-out checks; that document is included in the companion implementation PR; use its review branch until merged.
+Update the requirement/decision/exploration/question that owns the outcome, then link it from the checkpoint and relevant implementation iteration. For a new idea, capture need/example, origin, status, related IDs, alternatives and next evaluation trigger; do not make a duplicate if an existing capability fits. If a substantive topic has no home, create a focused exploration or idea record and add a link here. Use the implementation [continuity protocol](https://github.com/saharshpoddarorg/personal-digital-platform/blob/main/docs/continuity.md) for session/iteration templates and close-out checks.

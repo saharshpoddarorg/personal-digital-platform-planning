@@ -4,9 +4,9 @@ Verified: 2026-12-14 (Asia/Kolkata). Start with [project/idea map](../START-HERE
 
 ## Current stage
 
-The public implementation exists. [Implementation PR #3](https://github.com/saharshpoddarorg/personal-digital-platform/pull/3) is merged. It ships read-only sample title search, Application/CLI separation and Gradle tooling. Selection and recap are still absent. No new code was implemented during this continuity recovery.
+The public implementation exists. [Implementation PR #3](https://github.com/saharshpoddarorg/personal-digital-platform/pull/3) is merged. It ships read-only sample title search, Application/CLI separation and Gradle tooling. The later selection and recap experiment is on the review branch.
 
-The [implementation RESUME](https://github.com/saharshpoddarorg/personal-digital-platform/blob/main/RESUME.md) owns active code/Git state. The previous remote version still described PR #3 as open; this framework prepares its correction. [Iteration map](iteration-map.md) connects pending work to requirements. Feature/JUnit continuation remains paused until the user resumes it.
+The [implementation RESUME](https://github.com/saharshpoddarorg/personal-digital-platform/blob/main/RESUME.md) owns active code/Git state. Use the [iteration map](iteration-map.md) and implementation review branch for the newer flow. JUnit remains deferred.
 
 ## What remains authoritative
 
@@ -18,14 +18,14 @@ The [implementation RESUME](https://github.com/saharshpoddarorg/personal-digital
 
 ## Recovery evidence and limits
 
-Verified remote heads: implementation `3cdf6f56a4f3dda75981b0195d3116a91989002b`; planning baseline `6505e63b02b3bf82ab377e48f8e5f392800918ae`; learning-assistant `73bfb9caeefaba3c06cb1ac4362f0fd9ff8e6804`.
+Pre-framework remote heads: implementation `3cdf6f56a4f3dda75981b0195d3116a91989002b`; planning baseline `6505e63b02b3bf82ab377e48f8e5f392800918ae`; learning-assistant `73bfb9caeefaba3c06cb1ac4362f0fd9ff8e6804`.
 Read linked inventory/coverage/supplement/alternatives and requirements/questions plus current implementation code/handoff. Legacy README read as descriptive evidence; old integrations not executed. This is targeted restoration, not exhaustive historical re-audit. Previously unrecoverable interrupted chat context remains a known limit.
 
 ## Next and publication
 
-Review the short orientation and next-action checklist. The user authorized creation of the continuity framework; the user subsequently authorized committing/pushing both isolated codex/restart-framework branches and opening PRs. Merging remains unauthorized; see the current RESUME files for PR links. No changes made to learning-assistant or the original IntelliJ checkout.
-
-Then demonstrate the current search, finish IDE verification as needed, and agree whether to resume selection/Other-input. Further commit/push/merge, new installations and implementation scopes retain their explicit boundaries.
+Framework PRs #4 and #9 merged. Review the two local recap examples on codex/recap-workflow.
+See [RESUME](../RESUME.md) for the branch bases and current approval boundaries.
+The IntelliJ checkout and learning-assistant remain unchanged by this work.
 
 ## History
 

@@ -4,9 +4,13 @@ Checked: 2026-12-14. Start with [START-HERE.md](START-HERE.md): repository roles
 
 ## Current checkpoint
 
-The public implementation repository exists and [PR #3](https://github.com/saharshpoddarorg/personal-digital-platform/pull/3) is merged. It provides sample Markdown title search, Application startup separation and Gradle tooling. Full note selection/recap is unfinished; JUnit and feature continuation were paused. See [current checkpoint](reviews/current-checkpoint.md) and [iteration map](reviews/iteration-map.md).
-
-The user requested a durable framework after losing context during a break. The user authorized committing/pushing codex/restart-framework in implementation and planning and opening PRs. Publication is for review; merging remains unauthorized. No application or old learning-assistant code changed. The original IntelliJ working tree was clean and left untouched.
+The restart framework merged in [implementation #4](https://github.com/saharshpoddarorg/personal-digital-platform/pull/4)
+and [planning #9](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/9).
+The user resumed iteration 001. The [iteration map](reviews/iteration-map.md)
+records the mode discussion, verified non-AI example and pending review.
+Both isolated checkouts are on `codex/recap-workflow` based on
+implementation `734f20b` and planning `1139c81`. Draft PRs requested. Merge requires separate approval.
+Check the [implementation review](https://github.com/saharshpoddarorg/personal-digital-platform/pulls?q=is%3Apr+head%3Acodex%2Frecap-workflow) and [planning review](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pulls?q=is%3Apr+head%3Acodex%2Frecap-workflow) before resuming. Use the review branches until merged.
 
 ## Read in this order
 
@@ -31,11 +35,3 @@ Use main links for future handoffs after publication. The old codex/provisional-
 [Prior full handoff](reviews/history/2026-12-14-prior-resume.md) preserves detail and earlier proposals. Its historical next steps/permissions are superseded where current evidence differs.
 
 > Resume from START-HERE.md, RESUME.md and the implementation iteration record. Verify local/remote/PR state. Give me a five-minute recap of completed work, pending work and relevant ideas with their status. Read original evidence selectively when needed. Propose one next step, preserving paused-work and publication boundaries. Record useful discussions as we go.
-
-## Publication receipt
-
-The framework is committed and pushed on `codex/restart-framework` in both repositories:
-- [Implementation PR #4](https://github.com/saharshpoddarorg/personal-digital-platform/pull/4): open for review, not merged.
-- [Planning PR #9](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/9): open for review, not merged.
-
-Use these review branches until merged; main does not yet contain this framework. The initial framework commits are implementation `fb2bb56` and planning `004cfba`; a follow-up documentation commit records this receipt. Verify live PR/commit state on resume. The original IntelliJ checkout remains untouched. No merge authorization has been given.
