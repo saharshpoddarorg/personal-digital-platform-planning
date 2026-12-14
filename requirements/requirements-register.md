@@ -2,7 +2,7 @@
 
 Status: discovery baseline, not a finalized SRS.
 Accepted preferences below still need measurable acceptance criteria.
-No new-platform implementation or test coverage is claimed.
+Implementation status update, 2026-12-14: sample title search and Gradle tooling shipped in implementation PR #3; broader requirements are not thereby complete. JUnit remains deferred. See [iteration map](../reviews/iteration-map.md) for limited coverage.
 
 ## Confirmed direction and boundaries
 
@@ -14,10 +14,10 @@ No new-platform implementation or test coverage is claimed.
 | U04 | Desktop and mobile access, portability, privacy, backups, longevity. Windows/macOS laptops and Android/iPhone were mentioned; phone priorities are in U15. | User preference; platform parity, offline scope and measurable requirements pending |
 | U05 | Learn software engineering through iterative architecture discussion and pair programming. | User preference |
 | U06 | Existing repo is reference and evidence, not approved architecture; intentional review of retained/removed/rebuilt ideas. | Explicit user instruction |
-| U07 | Complete extraction -> user confirms coverage -> further brainstorming/questions -> starting draft design -> authorization before new repo/IntelliJ/implementation. | Explicit user sequence |
+| U07 | Complete extraction -> user confirms coverage -> further brainstorming/questions -> starting draft design -> authorization before new repo/IntelliJ/implementation. | Historical user sequence; subsequently shifted to small authorized executable increments, see current checkpoint |
 | U08 | Save extraction and decision references for future design. | Initially stored through learning-assistant PR #91; active records migrated to personal-digital-platform-planning with user authorization on 2026-10-27 |
-| U09 | User will later create a separate repository named personal-digital-platform for the reviewed redesign. learning-assistant remains reference material, not an inherited architecture. | Explicit clarification, 2026-10-27; creation/implementation not yet authorized |
-| U10 | Independent Git repositories for the platform and canonical vault; configured vault location and usability without the platform. | Accepted planning direction, 2026-10-27; Decision 002; creation not authorized |
+| U09 | User created the separate public personal-digital-platform repository for the redesign. learning-assistant remains reference material, not an inherited architecture. | Original intent 2026-10-27; repository creation and search/build subsequently completed through implementation PR #3; broader implementation not blanket-authorized |
+| U10 | Independent Git repositories for the platform and canonical vault; configured vault location and usability without the platform. | Accepted planning direction, 2026-10-27; Decision 002; platform now exists, canonical vault creation remains pending |
 | U11 | Authored knowledge plus dynamic derived views with readable fallbacks; underlying notes understandable without macros. | Agreed in principle; refresh/storage policy open |
 | U12 | Manual local edits or explicitly authorized proposal application; commit/push requires review and explicit approval independently of permission to edit/apply. | Accepted rules, 2026-10-27; Decisions 001/002 |
 | U13 | Preserve originals, expose meaningful conversion loss and resolve it explicitly; preserve conflicting edits and interrupt for review. | Loss rule accepted; conflict handling accepted for now, mechanics open |

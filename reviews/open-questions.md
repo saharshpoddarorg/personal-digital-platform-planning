@@ -1,6 +1,6 @@
 # Open questions and review gates
 
-Updated: 2026-10-31. These are recorded design questions, not unfinished publication tasks. No item below blocks the user's next question/concern. Formal design/implementation gates remain explicit.
+Status reconciled: 2026-12-14. O01–O17 remain unresolved unless individually qualified below. These are recorded design questions, not unfinished publication tasks. No item below blocks the user's next question/concern. Formal design/implementation gates remain explicit.
 
 | ID | Question / unresolved detail | Status / next treatment |
 |---|---|---|
@@ -15,7 +15,7 @@ Updated: 2026-10-31. These are recorded design questions, not unfinished publica
 | O09 | Notion/Confluence editing feasibility, identity/version mapping, fidelity and reconciliation | Desired early capability; technical investigation pending |
 | O10 | Detailed concurrency/conflict handling, rollback, interrupted/failed application and proposal persistence | Open; preserve conflicts and interrupt for review accepted for now; pause/show differences after affected-note changes provisionally agreed (U30); version-check mechanisms, write races/recovery unresolved |
 | O11 | Privacy/local-cloud boundaries, backups/restore guarantees, accessibility/performance and search/learning quality criteria | Open; derive measurable expectations from use cases |
-| O12 | Runtime/language, modules, agent/tool composition, deployment and migration dispositions | Open; Decision 004 clarifies conceptual boundaries only; no implementation architecture chosen |
+| O12 | Runtime/language, modules, agent/tool composition, deployment and migration dispositions | Open; Decision 004 clarifies conceptual boundaries only; Java/Gradle single-project experiment exists; broader architecture remains open |
 | O13 | Final naming, operation-request schema, capability guarantees and composition of interpreter/executor variants | Open; conceptual separation agreed in Decision 004 |
 | O14 | Which workflows have complete non-AI variants, recap content conventions, quality limits and behavior when required material is absent | Open; existing-material assembly is the initial recommendation, no parity promise |
 | O15 | Concrete assistant integrations/access adapters, mode overrides, future routing rules, budgets, error/cancellation and fallback behavior | Open; no provider/transport selected; no silent AI escalation |
@@ -26,7 +26,7 @@ Updated: 2026-10-31. These are recorded design questions, not unfinished publica
 
 - Starting draft design is authorized using the captured inventory as a working baseline; no exhaustive completeness claim. Investigate targeted gaps as needed.
 - Review the starting architecture draft iteratively; no full architecture is approved.
-- Obtain explicit authorization before creating the implementation repository/vault, scaffolding code or configuring IntelliJ.
+- Implementation repository and initial search/build are already created. Apply authorization boundaries to further increments, vault creation and additional tooling changes; do not re-request already satisfied creation gates.
 
 ## Completion accounting
 
