@@ -31,3 +31,11 @@ Use main links for future handoffs after publication. The old codex/provisional-
 [Prior full handoff](reviews/history/2026-12-14-prior-resume.md) preserves detail and earlier proposals. Its historical next steps/permissions are superseded where current evidence differs.
 
 > Resume from START-HERE.md, RESUME.md and the implementation iteration record. Verify local/remote/PR state. Give me a five-minute recap of completed work, pending work and relevant ideas with their status. Read original evidence selectively when needed. Propose one next step, preserving paused-work and publication boundaries. Record useful discussions as we go.
+
+## Publication receipt
+
+The framework is committed and pushed on `codex/restart-framework` in both repositories:
+- [Implementation PR #4](https://github.com/saharshpoddarorg/personal-digital-platform/pull/4): open for review, not merged.
+- [Planning PR #9](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/9): open for review, not merged.
+
+Use these review branches until merged; main does not yet contain this framework. The initial framework commits are implementation `fb2bb56` and planning `004cfba`; a follow-up documentation commit records this receipt. Verify live PR/commit state on resume. The original IntelliJ checkout remains untouched. No merge authorization has been given.
