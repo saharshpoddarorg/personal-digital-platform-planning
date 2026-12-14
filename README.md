@@ -1,11 +1,15 @@
 # Personal Digital Platform — discovery and design records
 
 Status: discovery baseline; not a finalized SRS or approved implementation architecture.
-Updated: 2026-10-31.
+Updated: 2026-12-14.
 
 This repository is the authoritative planning record for the Personal Digital Platform.
 [learning-assistant](https://github.com/saharshpoddarorg/learning-assistant) is an experimental reference, not the architectural authority.
 PKM and Learning are initial priorities; Productivity and Planning are future candidates.
+
+## Returning after a break
+
+Start with [START-HERE.md](START-HERE.md), then [RESUME.md](RESUME.md) and the [iteration map](reviews/iteration-map.md). These connect earlier ideas to the current runnable increment.
 
 ## Read in this order
 
@@ -32,8 +36,7 @@ PKM and Learning are initial priorities; Productivity and Planning are future ca
 
 ## Working sequence
 
-Complete extraction and obtain user confirmation -> brainstorm remaining requirements/questions ->
-review a starting draft design -> obtain explicit authorization for a new implementation repository and IntelliJ setup.
+The historical extraction sequence has progressed into implementation. Resume with a concrete example -> discuss the minimum design -> implement an authorized small increment -> run/review -> record the outcome. The implementation repository and initial search/build already exist; further scope retains its approval boundaries.
 
 ## Maintenance
 
@@ -46,7 +49,7 @@ Its location does not determine implementation organization. Decision 002 record
 
 ## Repository purpose and continuity
 
-This private planning repository is separate from the future implementation repository and knowledge vault. Neither has been created by this migration. The long-term location of planning documents may be reconsidered explicitly later.
+This private planning repository is separate from the public [implementation repository](https://github.com/saharshpoddarorg/personal-digital-platform), which now contains the search experiment. The canonical knowledge vault remains future work. The long-term location of planning documents may be reconsidered explicitly later.
 
 Start a new chat by supplying this repository URL and asking the assistant to read this README, the current checkpoint, requirements and decision records before continuing. A suggested resume message is in [RESUME.md](RESUME.md).
 
@@ -68,4 +71,4 @@ The user authorized drafting on 2026-10-31 using the inventory as a working base
 
 The [identity/versioning exploration](design/explorations/002-note-identity-and-versioning.md) develops portable note identity, navigation through moves and reviewed-change preconditions. These recommendations remain proposed, with metadata/link formats and concurrency mechanisms open.
 
-The [information-model draft](design/explorations/004-note-information-model.md) distinguishes authored knowledge, inferred suggestions, derived views and review/session information. Review this next; whole-note metadata and concrete fields remain provisional proposals. [RESUME.md](RESUME.md) supplies a detailed copy-paste handoff with the current publication caveat.
+The [information-model draft](design/explorations/004-note-information-model.md) distinguishes authored knowledge, inferred suggestions, derived views and review/session information. Consult it when relevant to the next increment; whole-note metadata and concrete fields remain provisional proposals. [RESUME.md](RESUME.md) supplies a detailed copy-paste handoff with the current publication caveat.
