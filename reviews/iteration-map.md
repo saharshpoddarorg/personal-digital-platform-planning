@@ -6,21 +6,24 @@ Updated: 2026-12-14. This is a planning-to-implementation index, not a committed
 |---|---|---|
 | Historical extraction / planning migration | Recorded, bounded coverage | 62 K/L/G/E groups, crosswalk and source evidence. Completeness not asserted; no need to restart the audit |
 | Architecture exploration | Ongoing, mixed decision status | Requirements U01–U30, decisions 001–004, explorations 001–004 and O01–O17 |
-| Iteration 001: sample search → authored recap | Search/build published; full flow incomplete, continuation paused | [PR #3](https://github.com/saharshpoddarorg/personal-digital-platform/pull/3) merged; [implementation checklist](https://github.com/saharshpoddarorg/personal-digital-platform/blob/codex/restart-framework/docs/iterations/iteration-001.md) is included in the companion implementation PR; use its review branch until merged |
-| Long-break continuity framework | Documentation prepared at user request | START-HERE, current RESUME/checkpoint, iteration record and session protocol; no automated memory service |
+| Iteration 001: sample search → authored recap | Search/build published; recap experiment awaiting review | [PR #3](https://github.com/saharshpoddarorg/personal-digital-platform/pull/3) merged; [implementation checklist](https://github.com/saharshpoddarorg/personal-digital-platform/blob/main/docs/iterations/iteration-001.md) covers published work. See review branch for recap changes |
+| Long-break continuity framework | Merged in implementation #4 and planning #9 | START-HERE, current RESUME/checkpoint, iteration record and session protocol; no automated memory service |
 | Future iterations | Unscheduled | Capture/enhancement, richer navigation, guided learning, real vault and integrations remain candidates to evaluate, not approved delivery commitments |
 
-## Order to propose after this recovery
+## 2026-12-14 · Iteration 001 review
 
-1. Re-orient and demonstrate the implemented search. Explain Application startup separation.
-2. Verify current IntelliJ source-root/Application launch and effective Gradle JVM/Wrapper if still unresolved.
-3. Ask whether to resume the paused selection/Other-input step; use concrete examples to settle only the needed reference contract.
-4. Add authored recap/source and missing-content behavior in an authorized increment. Show selected-note scope limitations rather than deciding broad source policy abstractly.
-5. Discuss JUnit and appropriate acceptance tests separately; then review the complete iteration and its remaining limitations.
+The user asked where the three modes belong given the existing NoteSearch API, and whether an engine is needed.
+[Decision 004](../design/decisions/004-workflow-interpretation-and-execution.md) remains conceptual.
+The concrete Java design is provisional. Interpretation turns CLI input into Query or Selection.
+RecapWorkflow takes mode separately. A future AI interpreter could still invoke deterministic execution.
+The reader resolves only known sample references. A generic engine or three separate searches would
+duplicate work. Revisit a shared execution interface when another implementation has real behavior
+and guarantees to compare. Bounded generation from selected sources and adaptive agent-led exploration
+are candidates only. Both currently stop explicitly. Neither implies permission or authored origin.
 
-These are recommendations with dependencies, not new authorization or estimates.
-Link each actual iteration to requirements/capabilities, decisions, acceptance evidence and PRs.
-Do not label iteration 001 complete because the search-only PR merged.
+1. Review `strategy → 2` and `strategy → Other → memory → 1`. Offline Gradle and 13 temporary CLI checks passed locally.
+2. Should the general recap offer the linked Java example? Review selected-note scope, missing material and provisional reference syntax.
+3. Check IntelliJ launch when needed. Discuss JUnit separately. Draft PRs requested. Merge and integrations remain separate.
 
 ## Cross-reference for iteration 001
 
