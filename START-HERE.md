@@ -1,5 +1,7 @@
 # Personal Digital Platform — project and idea map
 
+In this project, type **Resume**. [Recovery instructions](AGENTS.md#resume-without-prior-chat) cover both repositories and active drafts.
+
 Read this after a long break. It summarizes preserved records; it does not make every idea an approved requirement.
 For dated status read [RESUME](RESUME.md) and the [current checkpoint](reviews/current-checkpoint.md).
 
@@ -59,7 +61,7 @@ Important detail is also in the [candidate supplement](discovery/candidate-detai
 
 ## What is pending next?
 
-See [iteration map](reviews/iteration-map.md). Implementation #17 includes 19 tests. The draft [implementation #18](https://github.com/saharshpoddarorg/personal-digital-platform/pull/18) adds six more. Review the opt-in nested navigation trial against the [earlier recap options](design/explorations/005-recap-execution-and-next-action.md). Verify IDE launch if needed. No requirement to finish the whole schema, redo the audit or run the optional tooling trial before continuing.
+See [iteration map](reviews/iteration-map.md). Implementation #17 includes 19 tests. Merged [implementation #18](https://github.com/saharshpoddarorg/personal-digital-platform/pull/18) adds six more. Review the opt-in nested navigation trial against the [earlier recap options](design/explorations/005-recap-execution-and-next-action.md). Verify IDE launch if needed. No requirement to finish the whole schema, redo the audit or run the optional tooling trial before continuing.
 
 ## How to recover a specific old idea
 

@@ -23,7 +23,8 @@ Read linked inventory/coverage/supplement/alternatives and requirements/question
 
 ## Next and publication
 
-Review navigation, then model long-break recovery with a changed source and interrupted draft.
+Planning #12 and implementation #18 merged. Session switching passed in [implementation #19](https://github.com/saharshpoddarorg/personal-digital-platform/pull/19).
+Next model a changed source and interrupted draft. Review both navigation examples later.
 Check [RESUME](../RESUME.md) before continuing. No automatic persistence or chat sync exists.
 
 ## History
