@@ -10,11 +10,16 @@ Updated: 2026-12-16. This is a planning-to-implementation index, not a committed
 | Long-break continuity framework | Merged in implementation #4 and planning #9 | START-HERE, current RESUME/checkpoint, iteration record and session protocol; no automated memory service |
 | Future iterations | Unscheduled | Capture/enhancement, richer navigation, guided learning, real vault and integrations remain candidates to evaluate, not approved delivery commitments |
 
-## Iteration 002 · After #18 and planning #12 merged
+## Iteration 002 · After #19 and planning #13 merged
+
+[Refresh comparison](../design/discussions/2026-12-16-refresh.md) on
+`codex/recap-refresh` passed all 36 tests. Next model an interrupted draft
+when the source changes. O18 and O19 remain open for durable recovery.
+
+### Earlier switching trial
 
 [implementation #19](https://github.com/saharshpoddarorg/personal-digital-platform/pull/19) tested three isolated sessions. All 33 cases passed, including
-invalid switches and restoring without another read. Next test a changed
-source before designing storage. Work on `codex/exploration-restart` in both repositories. See the
+invalid switches and restoring without another read. Historical work on `codex/exploration-restart` in both repositories. See the
 [switching discussion](../design/discussions/2026-12-16-switching.md).
 Personal review is deferred and can cover both steps together.
 

@@ -8,7 +8,7 @@ Checked: 2026-12-16. Start with [START-HERE.md](START-HERE.md): repository roles
 
 Implementation #19 and planning #13 merged at 079d26b and 2a78d95 respectively.
 Both branches now trial [explicit refresh](design/discussions/2026-12-16-refresh.md)
-on `codex/recap-refresh`. Test changed sources before choosing persistence.
+on `codex/recap-refresh`. All 36 tests passed. Next model an interrupted draft before choosing persistence.
 
 ### Earlier switching checkpoint
 
