@@ -21,7 +21,7 @@ The canonical Git-backed knowledge vault is a separate accepted direction, not y
 2. A bounded extraction preserved **62 capability groups** with maturity and evidence, plus a source crosswalk and detail supplement. It does not prove every historical sentence was recovered.
 3. Requirements U01–U30, four decision records, design explorations and O01–O17 separated current needs from historical proposals.
 4. The user shifted from long abstract design discussions to small Java examples and pair programming.
-5. The public implementation repository was created; sample title search, a separate Application entry point and Gradle tooling shipped in [PR #3](https://github.com/saharshpoddarorg/personal-digital-platform/pull/3). The subsequent recap experiment is ready for review.
+5. The public implementation repository was created; sample title search, a separate Application entry point and Gradle tooling shipped in [PR #3](https://github.com/saharshpoddarorg/personal-digital-platform/pull/3). The subsequent recap experiment merged in implementation PR #5.
 6. A long-break recovery found stale publication and “repository not created” statements. The restart framework adds a short orientation, an iteration checklist and session records without replacing the evidence library.
 
 ## What ideas did we discuss?
@@ -54,7 +54,7 @@ Important detail is also in the [candidate supplement](discovery/candidate-detai
 
 ## What is pending next?
 
-See [iteration map](reviews/iteration-map.md). Review the local selection and recap examples and the mode boundary. Verify IDE settings if needed. JUnit remains deferred. No requirement to finish the whole schema, redo the audit or run the optional tooling trial before continuing.
+See [iteration map](reviews/iteration-map.md). Review the merged Java and Gradle changes and follow-up tests. JUnit is in place. Verify IDE launch if needed. No requirement to finish the whole schema, redo the audit or run the optional tooling trial before continuing.
 
 ## How to recover a specific old idea
 
