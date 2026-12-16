@@ -10,11 +10,14 @@ Updated: 2026-12-16. This is a planning-to-implementation index, not a committed
 | Long-break continuity framework | Merged in implementation #4 and planning #9 | START-HERE, current RESUME/checkpoint, iteration record and session protocol; no automated memory service |
 | Future iterations | Unscheduled | Capture/enhancement, richer navigation, guided learning, real vault and integrations remain candidates to evaluate, not approved delivery commitments |
 
-## Iteration 002 · After #19 and planning #13 merged
+## Iteration 002 · Implementation #20 and planning #14 merged
 
-[Refresh comparison](../design/discussions/2026-12-16-refresh.md) on
-`codex/recap-refresh` passed all 36 tests. Next model an interrupted draft
-when the source changes. O18 and O19 remain open for durable recovery.
+The [refresh trial](../design/discussions/2026-12-16-refresh.md) began with 36
+cases. The [IntelliJ review](https://github.com/saharshpoddarorg/personal-digital-platform/blob/main/docs/sessions/2026-12-16-class-review.md)
+reconciled CLI edits, isolated command interpretation, derived choices from
+typed views and clarified reference validation. All 80 tests passed at 3af55cf.
+The [next example](../design/discussions/2026-12-16-interrupted-draft.md)
+covers session drafts under O18 and O19. Persistent recovery remains open.
 
 ### Earlier switching trial
 

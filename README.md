@@ -58,7 +58,7 @@ Its location does not determine implementation organization. Decision 002 record
 
 This private planning repository is separate from the public [implementation repository](https://github.com/saharshpoddarorg/personal-digital-platform), which now contains the search experiment. The canonical knowledge vault remains future work. The long-term location of planning documents may be reconsidered explicitly later.
 
-Start a new chat by supplying this repository URL and asking the assistant to read this README, the current checkpoint, requirements and decision records before continuing. A suggested resume message is in [RESUME.md](RESUME.md).
+Type **Resume** in the project. A chat outside the project needs the repository link and access. Follow [RESUME.md](RESUME.md).
 
 Record substantive outcomes with accepted/proposed/provisional/deferred/superseded status, rationale, evidence and open questions. Update the checkpoint, review the diff and publish authorized changes. Do not keep a second evolving copy in learning-assistant. Git only preserves changes that are committed; the remote only receives pushed changes.
 
@@ -83,4 +83,4 @@ The user authorized drafting on 2026-10-31 using the inventory as a working base
 
 The [identity/versioning exploration](design/explorations/002-note-identity-and-versioning.md) develops portable note identity, navigation through moves and reviewed-change preconditions. These recommendations remain proposed, with metadata/link formats and concurrency mechanisms open.
 
-The [information-model draft](design/explorations/004-note-information-model.md) distinguishes authored knowledge, inferred suggestions, derived views and review/session information. Consult it when relevant to the next increment; whole-note metadata and concrete fields remain provisional proposals. [RESUME.md](RESUME.md) supplies a detailed copy-paste handoff with the current publication caveat.
+The [information-model draft](design/explorations/004-note-information-model.md) distinguishes authored knowledge, inferred suggestions, derived views and review/session information. Consult it when relevant to the next increment; whole-note metadata and concrete fields remain provisional proposals. [RESUME.md](RESUME.md) links current evidence and review status.
