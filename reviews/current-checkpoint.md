@@ -1,12 +1,12 @@
 # Current checkpoint
 
-Verified: 2026-12-14 (Asia/Kolkata). Start with [project/idea map](../START-HERE.md).
+Verified: 2026-12-16 (Asia/Kolkata). Start with [project/idea map](../START-HERE.md).
 
 ## Current stage
 
-The public implementation exists. [Implementation PR #3](https://github.com/saharshpoddarorg/personal-digital-platform/pull/3) is merged. It ships read-only sample title search, Application/CLI separation and Gradle tooling. The later selection and recap experiment is on the review branch.
+The public implementation exists. [Implementation PR #3](https://github.com/saharshpoddarorg/personal-digital-platform/pull/3) is merged. It ships read-only sample title search, Application/CLI separation and Gradle tooling. The later selection and recap experiment merged in implementation PR #5.
 
-The [implementation RESUME](https://github.com/saharshpoddarorg/personal-digital-platform/blob/main/RESUME.md) owns active code/Git state. Use the [iteration map](iteration-map.md) and implementation review branch for the newer flow. JUnit remains deferred.
+The [implementation RESUME](https://github.com/saharshpoddarorg/personal-digital-platform/blob/main/RESUME.md) owns active code/Git state. Use the [iteration map](iteration-map.md) and implementation main for the newer flow. JUnit and Mockito shipped by #13. The earlier deferral is superseded.
 
 ## What remains authoritative
 
@@ -23,7 +23,7 @@ Read linked inventory/coverage/supplement/alternatives and requirements/question
 
 ## Next and publication
 
-Framework PRs #4 and #9 merged. Review the two local recap examples on codex/recap-workflow.
+Framework PRs #4 and #9 merged. Recap PRs #5 and #10 merged. Implementation #6–#13 also merged. Review the combined changes and follow-up tests on codex/iteration-1-sync.
 See [RESUME](../RESUME.md) for the branch bases and current approval boundaries.
 The IntelliJ checkout and learning-assistant remain unchanged by this work.
 

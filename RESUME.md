@@ -1,16 +1,20 @@
 # Resume Personal Digital Platform planning
 
-Checked: 2026-12-14. Start with [START-HERE.md](START-HERE.md): repository roles, prior ideas, accepted/provisional choices and next steps.
+Checked: 2026-12-16. Start with [START-HERE.md](START-HERE.md): repository roles, prior ideas, accepted/provisional choices and next steps.
 
 ## Current checkpoint
 
 The restart framework merged in [implementation #4](https://github.com/saharshpoddarorg/personal-digital-platform/pull/4)
 and [planning #9](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/9).
-The user resumed iteration 001. The [iteration map](reviews/iteration-map.md)
-records the mode discussion, verified non-AI example and pending review.
-Both isolated checkouts are on `codex/recap-workflow` based on
-implementation `734f20b` and planning `1139c81`. Draft PRs requested. Merge requires separate approval.
-Check the [implementation review](https://github.com/saharshpoddarorg/personal-digital-platform/pulls?q=is%3Apr+head%3Acodex%2Frecap-workflow) and [planning review](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pulls?q=is%3Apr+head%3Acodex%2Frecap-workflow) before resuming. Use the review branches until merged.
+Implementation #5–#13 and planning #10 merged. Planning main reached `660fb1c`.
+IntelliJ and implementation main reached `8bc6514`. The old test-setup plan is
+superseded. JUnit and Mockito are in place. The [iteration map](reviews/iteration-map.md)
+covers the new Java names, mode handling and follow-up tests.
+
+The user requested draft review of the implementation follow-up on
+`codex/iteration-1-sync` and planning reconciliation on `codex/recap-checkpoint`.
+Check both PRs before assuming their changes reached main. Preserve the separate
+local formatting edit in IntelliJ. Personal review of the merged changes remains due.
 
 ## Read in this order
 
