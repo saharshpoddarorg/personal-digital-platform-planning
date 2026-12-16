@@ -25,6 +25,13 @@ duplicate the existing continuity protocol. Revisit if several unrelated
 projects need the same tooling. An agent must still write the checkpoint.
 A cutoff before that write can lose context.
 
-Next test switching, invalid selection and fresh starts. Before durable storage,
+The user clarified that the two repositories must suffice after a long break.
+Both AGENTS files route Resume to the same set of records. The desktop workspace
+can point to them without carrying project state. Explicitly inspect active
+drafts because main alone misses unmerged work. A new chat still needs a project
+location and access. Checkpoints cover decisions and evidence, not transcripts.
+
+Switching, invalid selection and fresh starts passed in [implementation #19](https://github.com/saharshpoddarorg/personal-digital-platform/pull/19).
+The manual example isolated Strategy history from Memory. Recheck source freshness next. Before durable storage,
 review identity, retention, authorization, changed sources and interrupted drafts
 under [exploration 006](../explorations/006-session-memory.md). O19–O20 remain open.

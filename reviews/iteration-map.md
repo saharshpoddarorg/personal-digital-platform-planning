@@ -12,7 +12,9 @@ Updated: 2026-12-16. This is a planning-to-implementation index, not a committed
 
 ## Iteration 002 · After #18 and planning #12 merged
 
-Next trial on `codex/exploration-restart` in both repositories. See the
+[implementation #19](https://github.com/saharshpoddarorg/personal-digital-platform/pull/19) tested three isolated sessions. All 33 cases passed, including
+invalid switches and restoring without another read. Next test a changed
+source before designing storage. Work on `codex/exploration-restart` in both repositories. See the
 [switching discussion](../design/discussions/2026-12-16-switching.md).
 Personal review is deferred and can cover both steps together.
 

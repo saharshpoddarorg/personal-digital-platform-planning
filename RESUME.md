@@ -1,12 +1,16 @@
 # Resume Personal Digital Platform planning
 
+In this project, type **Resume**. [Recovery instructions](AGENTS.md#resume-without-prior-chat) cover both repositories and active drafts.
+
 Checked: 2026-12-16. Start with [START-HERE.md](START-HERE.md): repository roles, prior ideas, accepted/provisional choices and next steps.
 
 ## Current checkpoint
 
 Implementation #18 merged at 4f6937e and planning #12 at c4e8a0c. Both working
-branches are `codex/exploration-restart`. Review deferred. Next implement and
-check [independent sessions](design/discussions/2026-12-16-switching.md).
+branches are `codex/exploration-restart`. Review deferred. See [implementation #19](https://github.com/saharshpoddarorg/personal-digital-platform/pull/19)
+and the [switching rationale](design/discussions/2026-12-16-switching.md).
+All 33 tests passed at ecd5ffa. Next test a changed source across a switch.
+Review the examples together later. Project recovery uses the two repositories.
 Keep storage and the other execution modes open.
 
 ## Baseline before the merges
@@ -49,4 +53,4 @@ Use main links for future handoffs after publication. The old codex/provisional-
 
 [Prior full handoff](reviews/history/2026-12-14-prior-resume.md) preserves detail and earlier proposals. Its historical next steps/permissions are superseded where current evidence differs.
 
-> Resume from START-HERE.md, RESUME.md and the implementation iteration record. Verify local/remote/PR state. Give me a five-minute recap of completed work, pending work and relevant ideas with their status. Read original evidence selectively when needed. Propose one next step, starting with nested return and the four memory boundaries. Record useful discussions as we go.
+> Resume

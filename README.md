@@ -1,5 +1,7 @@
 # Personal Digital Platform — discovery and design records
 
+In this project, type **Resume**. [Recovery instructions](AGENTS.md#resume-without-prior-chat) cover both repositories and active drafts.
+
 Status: discovery baseline; not a finalized SRS or approved implementation architecture.
 Updated: 2026-12-16.
 
