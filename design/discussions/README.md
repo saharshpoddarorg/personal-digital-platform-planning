@@ -8,6 +8,7 @@ evidence in the implementation repository. Never include credentials or real ses
 
 | Discussion | Outcome | Revisit |
 |---|---|---|
+| [Explicit refresh](2026-12-16-refresh.md) | Provisional comparison of snapshots with fresh reads | Revisit before storing private snapshots |
 | [Switching sessions and recording rationale](2026-12-16-switching.md) | Trial isolated in-memory sessions | Review switching before storage |
 | [Sessions, objectives and memory](2026-12-16-sessions.md) | Direction accepted for incremental trials | Review the first nested return and the restart scenario before selecting persistence |
 
