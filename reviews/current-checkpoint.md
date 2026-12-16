@@ -5,7 +5,7 @@ Verified: 2026-12-16 (Asia/Kolkata). Start with [project/idea map](../START-HERE
 ## Current stage
 
 Implementation #17 merged at ea69f3a. The [iteration map](iteration-map.md)
-tracks the first nested exploration trial. See [discussion history](../design/discussions/README.md).
+tracks the first nested exploration trial in [implementation #18](https://github.com/saharshpoddarorg/personal-digital-platform/pull/18) at 48f4665. See [discussion history](../design/discussions/README.md).
 Preserve the one-shot baseline while comparing opt-in exploration.
 
 ## What remains authoritative

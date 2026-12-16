@@ -16,8 +16,10 @@ Implementation #16 reconciled the handoff. #17 documented Java conventions and a
 a filename filter test. The user approved small increments and periodic combined reviews.
 Review [the rationale](../design/discussions/2026-12-16-sessions.md) and [design](../design/explorations/006-session-memory.md).
 
-1. Trial opt-in navigation on the existing Strategy examples. Confirm nested back,
-   original choices and independent history. Compare with one-shot recall.
+1. Ready for review in [implementation #18](https://github.com/saharshpoddarorg/personal-digital-platform/pull/18) at 48f4665. All 25 tests passed with no skips.
+   The [Strategy example](https://github.com/saharshpoddarorg/personal-digital-platform/blob/48f4665/README.md#explore-related-notes)
+   restored the recap and original choices, kept both visits in history and allowed
+   selection 1 again. Compare with one-shot recall. Exit discards the session.
 2. Review navigation commands and limits together. Consider jump, named sessions,
    branching and direct related-note links separately.
 3. Before storage, walk through a revision draft, stale source, expired permission,

@@ -16,7 +16,7 @@ carries these additions. Verify live status and local changes before continuing.
 → [iteration map](reviews/iteration-map.md). The user endorsed incremental trials,
 including nested exploration, fresh starts and eventual exact resume. The first
 trial on implementation branch `codex/session-continuity` is opt-in and in memory.
-Check that branch for actual progress. No persistent storage choice yet.
+Review [implementation #18](https://github.com/saharshpoddarorg/personal-digital-platform/pull/18) at 48f4665. All 25 tests passed, including snapshot reuse and fresh-session isolation. No persistent storage choice yet.
 User review so far was high-level. Review the example together before broadening it.
 Draft publication approved. Merges require separate approval.
 
