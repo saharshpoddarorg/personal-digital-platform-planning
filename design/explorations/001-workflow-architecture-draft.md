@@ -6,7 +6,7 @@ Recorded: 2026-10-31. Status: proposed architecture for discussion, not approved
 
 The user authorized starting architecture drafting and clarified that revision is an example, not the platform's entire scope. Use the captured inventory as a working baseline, investigate targeted gaps, and retain the audit's limits; this is not a claim of exhaustive inventory acceptance. PKM and Learning remain initial priorities, with future domains preserved as candidates.
 
-This draft proposes logical responsibilities, not Java interfaces, Gradle modules, services, deployment boundaries or repository scaffolding. Decisions 001–004 continue to govern. No successor implementation or vault is created.
+This draft proposes logical responsibilities, not Java interfaces, Gradle modules, services, deployment boundaries or repository scaffolding. Decisions 001–004 continue to govern. At drafting time no successor implementation or vault had been created. For the current Java experiment see [recap execution](005-recap-execution-and-next-action.md). The vault is still separate future work.
 
 ## Discussion outcomes and status
 

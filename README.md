@@ -1,11 +1,16 @@
 # Personal Digital Platform — discovery and design records
 
 Status: discovery baseline; not a finalized SRS or approved implementation architecture.
-Updated: 2026-12-14.
+Updated: 2026-12-16.
 
 This repository is the authoritative planning record for the Personal Digital Platform.
 [learning-assistant](https://github.com/saharshpoddarorg/learning-assistant) is an experimental reference, not the architectural authority.
 PKM and Learning are initial priorities; Productivity and Planning are future candidates.
+
+## Session design and discussion history
+
+[Discussion index](design/discussions/README.md) · [Session design](design/explorations/006-session-memory.md) · [First trial](reviews/iteration-map.md).
+The user endorsed direction for incremental review. Architecture and persistence details remain provisional.
 
 ## Returning after a break
 
@@ -64,6 +69,11 @@ Use a separate branch and pull request for ongoing changes, including documentat
 ## Latest coverage review
 
 [October 28 holistic review](reviews/2026-10-28-holistic-review.md) records verified baselines, corrections, remaining work and inspection limits. No review establishes exhaustive semantic coverage or approves an implementation architecture.
+
+## Current architecture discussion
+
+[Recap execution and next action](design/explorations/005-recap-execution-and-next-action.md)
+relates the Java implementation to Decision 004 and compares options for the next interaction.
 
 ## Starting architecture draft
 

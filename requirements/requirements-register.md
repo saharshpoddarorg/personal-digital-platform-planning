@@ -2,7 +2,10 @@
 
 Status: discovery baseline, not a finalized SRS.
 Accepted preferences below still need measurable acceptance criteria.
-Implementation status update, 2026-12-14: sample title search and Gradle tooling shipped in implementation PR #3; broader requirements are not thereby complete. JUnit remains deferred. See [iteration map](../reviews/iteration-map.md) for limited coverage.
+As of 2026-12-16, implementation through #15 covers sample title search,
+selection, topic changes, authored recap display, missing content and read failures.
+JUnit and Mockito are in use. U03 and U24–U28 have partial implementation evidence.
+Broader product scope stays open. See the [iteration map](../reviews/iteration-map.md).
 
 ## Confirmed direction and boundaries
 
@@ -10,7 +13,7 @@ Implementation status update, 2026-12-14: sample title search and Gradle tooling
 |---|---|---|
 | U01 | Long-lived Personal Digital Platform; PKM and Learning first; Productivity and Planning evolve from real need. | User context transfer |
 | U02 | Manual editing and platform-driven creation/import/organization/linking/enhancement via deterministic code/APIs, configured flows or AI agents. | Accepted mechanism-independent scope; Decision 002 |
-| U03 | Rich navigation, metadata, tags, relationships and lexical/semantic/AI retrieval. | User preference; implementation open |
+| U03 | Rich navigation, metadata, tags, relationships and lexical/semantic/AI retrieval. | User preference; sample title search implemented, broader retrieval open |
 | U04 | Desktop and mobile access, portability, privacy, backups, longevity. Windows/macOS laptops and Android/iPhone were mentioned; phone priorities are in U15. | User preference; platform parity, offline scope and measurable requirements pending |
 | U05 | Learn software engineering through iterative architecture discussion and pair programming. | User preference |
 | U06 | Existing repo is reference and evidence, not approved architecture; intentional review of retained/removed/rebuilt ideas. | Explicit user instruction |
@@ -38,8 +41,16 @@ Implementation status update, 2026-12-14: sample title search and Gradle tooling
 | U28 | Evaluate technology for user understandability/maintenance; Java familiarity matters without mandating Java-only implementation. | User preference; stack selection open |
 | U29 | Guided revision offers a skippable understanding check, one question at a time up to three; answers tailor the current session independently of saving learning progress. | Provisional defaults accepted 2026-10-31; feedback/experience variants remain proposals in the first architecture draft |
 | U30 | Stable note identity independent of filename/folder; track exact reviewed content version; pause and show differences if an affected note changes before application. | Provisional behavioral defaults accepted 2026-10-31; identity storage/schema and concurrency implementation remain open |
+| U31 | Seamless workflow transitions, nested exploration, multiple sessions and return to interrupted work. | Endorsed direction. Stack plus history preferred. |
+| U32 | Support fresh starts and exact long-break resume for retained sessions. | Endorsed direction. Retention, recovery and migrations open. |
+| U33 | Optional objectives and plans across sessions plus ad-hoc use. | Endorsed direction. Relationships and milestone rules provisional. |
+| U34 | Independently control session memory, learning evidence, accepted knowledge and preferences. | Endorsed direction. Consent and deletion semantics open. |
+| U35 | Independent recommendations with deterministic support. User chooses whether to act. | Preferred direction. Timing and ranking open. |
 
 ## Traceability
+
+U31–U35 extend U05 and U24–U30. See [session discussion](../design/discussions/2026-12-16-sessions.md),
+[design](../design/explorations/006-session-memory.md) and O17–O20.
 
 - U02 maps to inventory K01–K07 and review behavior R01–R10.
 - U03 maps to K08–K11.

@@ -4,15 +4,15 @@ Verified: 2026-12-16 (Asia/Kolkata). Start with [project/idea map](../START-HERE
 
 ## Current stage
 
-The public implementation exists. [Implementation PR #3](https://github.com/saharshpoddarorg/personal-digital-platform/pull/3) is merged. It ships read-only sample title search, Application/CLI separation and Gradle tooling. The later selection and recap experiment merged in implementation PR #5.
-
-The [implementation RESUME](https://github.com/saharshpoddarorg/personal-digital-platform/blob/main/RESUME.md) owns active code/Git state. Use the [iteration map](iteration-map.md) and implementation main for the newer flow. JUnit and Mockito shipped by #13. The earlier deferral is superseded.
+Implementation #17 merged at ea69f3a. The [iteration map](iteration-map.md)
+tracks the first nested exploration trial in [implementation #18](https://github.com/saharshpoddarorg/personal-digital-platform/pull/18) at 48f4665. See [discussion history](../design/discussions/README.md).
+Preserve the one-shot baseline while comparing opt-in exploration.
 
 ## What remains authoritative
 
-- Requirements U01–U30 and decisions 001–004 within their recorded statuses; explorations are not blanket architecture approval.
+- Requirements U01–U35 and decisions 001–004 within their recorded statuses; explorations are not blanket architecture approval.
 - 62 historical capability groups with bounded evidence coverage; dispositions remain undecided.
-- O01–O17 remain visible. Resolve them as needed for increments, not as a prerequisite to any runnable work.
+- O01–O20 remain visible. Resolve them as needed for increments, not as a prerequisite to any runnable work.
 - Separate canonical vault remains future work. Java/Gradle are present implementation choices, not irrevocable product-wide mandates.
 - Current working approach: small input/output examples and pair programming; no mandatory abstract schema sequence or optional tool trial.
 
@@ -23,9 +23,8 @@ Read linked inventory/coverage/supplement/alternatives and requirements/question
 
 ## Next and publication
 
-Framework PRs #4 and #9 merged. Recap PRs #5 and #10 merged. Implementation #6–#13 also merged. Review the combined changes and follow-up tests on codex/iteration-1-sync.
-See [RESUME](../RESUME.md) for the branch bases and current approval boundaries.
-The IntelliJ checkout and learning-assistant remain unchanged by this work.
+Review navigation, then model long-break recovery with a changed source and interrupted draft.
+Check [RESUME](../RESUME.md) before continuing. No automatic persistence or chat sync exists.
 
 ## History
 

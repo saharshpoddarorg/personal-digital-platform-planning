@@ -15,11 +15,16 @@ We want a long-lived personal platform, beginning with **knowledge management an
 
 The canonical Git-backed knowledge vault is a separate accepted direction, not yet created by this work. Public sample notes are fixtures. The optional Obsidian tool trial can remain skipped.
 
+## Session design and discussion history
+
+[Discussion index](design/discussions/README.md) · [Session design](design/explorations/006-session-memory.md) · [First trial](reviews/iteration-map.md).
+The user endorsed direction for incremental review. Architecture and persistence details remain provisional.
+
 ## What happened so far?
 
 1. Earlier learning-assistant experiments accumulated code, knowledge, skills/prompts, tools and many backlog ideas.
 2. A bounded extraction preserved **62 capability groups** with maturity and evidence, plus a source crosswalk and detail supplement. It does not prove every historical sentence was recovered.
-3. Requirements U01–U30, four decision records, design explorations and O01–O17 separated current needs from historical proposals.
+3. Requirements U01–U35, four decision records, design explorations and O01–O20 separated current needs from historical proposals.
 4. The user shifted from long abstract design discussions to small Java examples and pair programming.
 5. The public implementation repository was created; sample title search, a separate Application entry point and Gradle tooling shipped in [PR #3](https://github.com/saharshpoddarorg/personal-digital-platform/pull/3). The subsequent recap experiment merged in implementation PR #5.
 6. A long-break recovery found stale publication and “repository not created” statements. The restart framework adds a short orientation, an iteration checklist and session records without replacing the evidence library.
@@ -31,9 +36,9 @@ Use this as a topic index into the [inventory](discovery/source-inventory.md), n
 | Area / IDs | Preserved ideas | Current treatment |
 |---|---|---|
 | Knowledge capture/integration K01–K07, K18 | Capture conversations, files, URLs and phone notes; provenance; overlap checks; enhance existing notes; preserve re-import conflicts | Mechanism-independent capture/review direction accepted; connector/source mechanics open |
-| Organization/retrieval K08–K11, K16 | Metadata, aliases, hierarchy, related notes, one canonical note with multiple routes; lexical, semantic/hybrid, faceted search | Navigation/metadata needs desired; current implementation is only sample title substring search |
+| Organization/retrieval K08–K11, K16 | Metadata, aliases, hierarchy, related notes, one canonical note with multiple routes; lexical, semantic/hybrid, faceted search | Navigation/metadata needs desired; current search matches sample titles and returns selectable references |
 | Maintenance/portability K12–K15, K17 | Web extraction, source refresh/crawling, exports, readable fallbacks, history, cross-repository reconciliation | Historical mixture of code and proposals; migration/fidelity not verified |
-| Learning L01–L07, L11–L14 | Explanations, adaptive teaching, code walkthroughs, exercises/quizzes, revision, prerequisites/paths, recommendations and curated resources | Learning is initial focus; non-AI authored recap proposed, guided-question defaults provisional |
+| Learning L01–L07, L11–L14 | Explanations, adaptive teaching, code walkthroughs, exercises/quizzes, revision, prerequisites/paths, recommendations and curated resources | Learning is initial focus; non-AI authored recap shipped for fixtures, guided-question defaults provisional |
 | Books/career L08–L10 | Reading lists, annotations, progress, interviews, career evidence and skill gaps | Preserved candidates, not tasks scheduled for iteration 1 |
 | Continuity and delivery G01–G14 | Durable discussions/handoffs, idea capture, scope steering, traceability, decision rationale, review approvals, templates and consistency checks | Current restart framework applies these ideas to this project's working process; no platform automation claimed |
 | Integrations/agents E01–E07, E13, E15–E16 | Search core, Atlassian/GitHub, IDE context, skills/MCP/agents, portable customization, environment tools and sharing | Evaluate from concrete needs; old runtimes/providers are not assumed interchangeable |
@@ -50,11 +55,11 @@ Important detail is also in the [candidate supplement](discovery/candidate-detai
 - Agreed conceptual direction: interpretation and execution vary independently; visible mode and no silent AI escalation; modes do not grant permission. [Decision 004](design/decisions/004-workflow-interpretation-and-execution.md).
 - Provisional: stable identity independent of path, exact reviewed versions and pausing for changed notes; up to three skippable guided questions and session tailoring. See U29/U30 in the [requirements](requirements/requirements-register.md).
 - Tooling: Java and Gradle are the current experiment's setup. GitHub development/backlog direction and Obsidian vault candidacy were provisional; Jira/Confluence remained alternatives. No final vault adoption or external integration was established. [Tooling exploration](design/explorations/003-personal-project-tooling.md).
-- Still open: identity/schema, source scope, offline/mobile sync, connector fidelity, derived-view freshness, retention/privacy, concurrency/rollback, API/provider/runtime contracts and learning quality. See [O01–O17](reviews/open-questions.md).
+- Still open: identity/schema, source scope, offline/mobile sync, connector fidelity, derived-view freshness, retention/privacy, concurrency/rollback, API/provider/runtime contracts and learning quality. See [O01–O20](reviews/open-questions.md).
 
 ## What is pending next?
 
-See [iteration map](reviews/iteration-map.md). Review the merged Java and Gradle changes and follow-up tests. JUnit is in place. Verify IDE launch if needed. No requirement to finish the whole schema, redo the audit or run the optional tooling trial before continuing.
+See [iteration map](reviews/iteration-map.md). Implementation #17 includes 19 tests. The draft [implementation #18](https://github.com/saharshpoddarorg/personal-digital-platform/pull/18) adds six more. Review the opt-in nested navigation trial against the [earlier recap options](design/explorations/005-recap-execution-and-next-action.md). Verify IDE launch if needed. No requirement to finish the whole schema, redo the audit or run the optional tooling trial before continuing.
 
 ## How to recover a specific old idea
 
