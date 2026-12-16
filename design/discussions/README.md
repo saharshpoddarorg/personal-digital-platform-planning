@@ -1,0 +1,16 @@
+# Discussion index
+
+Start with [RESUME](../../RESUME.md) for current work. Keep a dated record here
+when a discussion changes a boundary or leaves alternatives worth revisiting.
+Link the outcome to its requirement, decision, exploration and iteration.
+Preserve the user's intent and objections in plain language. Keep implementation
+evidence in the implementation repository. Never include credentials or real session data.
+
+| Discussion | Outcome | Revisit |
+|---|---|---|
+| [Sessions, objectives and memory](2026-12-16-sessions.md) | Direction accepted for incremental trials | Review the first nested return and the restart scenario before selecting persistence |
+
+For each new record include date, origin, examples, accepted and provisional points,
+alternatives with reasons, unresolved questions, next experiment, evidence and links.
+When a correction arrives, date it and identify what it supersedes. On interruption,
+save the next unchecked action in RESUME and update the iteration map.

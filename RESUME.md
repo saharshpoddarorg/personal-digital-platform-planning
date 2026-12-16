@@ -4,24 +4,27 @@ Checked: 2026-12-16. Start with [START-HERE.md](START-HERE.md): repository roles
 
 ## Current checkpoint
 
-Verified [implementation #15](https://github.com/saharshpoddarorg/personal-digital-platform/pull/15)
-merged at `09ef1ea` and [planning #11](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/11)
-at `d1b11c3`. The sample recap, Gradle setup, 18 passing tests, file inspection
-fix and annotation cleanup are on implementation main. Only NON_AI runs.
-The separate IntelliJ checkout was still at #13 with a local RecapCliMessages edit.
-Check it before switching. Chat messages and local edits do not sync automatically.
+Implementation [#16](https://github.com/saharshpoddarorg/personal-digital-platform/pull/16)
+and [#17](https://github.com/saharshpoddarorg/personal-digital-platform/pull/17)
+merged through ea69f3a. The IntelliJ checkout matched that commit and was clean
+when inspected. The earlier #13 snapshot is historical. Planning #11 merged.
+[Planning #12](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/12)
+carries these additions. Verify live status and local changes before continuing.
 
-**Next conversation** · Compare the [post-recap options and engine proposals](design/explorations/005-recap-execution-and-next-action.md).
-The user wants to brainstorm. No new behavior has been chosen. See the
-[iteration map](reviews/iteration-map.md) for pending items, evidence and triggers.
-The two documentation branches use `codex/iteration-1-reconciliation`.
-Draft publication is authorized. Check live status before assuming either merged.
+**Start here** · [Session decisions and alternatives](design/discussions/2026-12-16-sessions.md)
+→ [memory and objectives](design/explorations/006-session-memory.md)
+→ [iteration map](reviews/iteration-map.md). The user endorsed incremental trials,
+including nested exploration, fresh starts and eventual exact resume. The first
+trial on implementation branch `codex/session-continuity` is opt-in and in memory.
+Check that branch for actual progress. No persistent storage choice yet.
+User review so far was high-level. Review the example together before broadening it.
+Draft publication approved. Merges require separate approval.
 
 ## Read in this order
 
 1. [Project and idea map](START-HERE.md) and [current checkpoint](reviews/current-checkpoint.md).
 2. [Implementation checkpoint](https://github.com/saharshpoddarorg/personal-digital-platform/blob/main/RESUME.md) and its iteration record; verify live Git/PR state, since snapshots age.
-3. Relevant [requirements U01–U30](requirements/requirements-register.md), decisions [001](design/decisions/001-import-review.md), [002](design/decisions/002-vault-platform-boundaries.md), [003](design/decisions/003-knowledge-navigation-and-review.md), [004](design/decisions/004-workflow-interpretation-and-execution.md), and [O01–O17](reviews/open-questions.md).
+3. Relevant [requirements U01–U35](requirements/requirements-register.md), decisions [001](design/decisions/001-import-review.md), [002](design/decisions/002-vault-platform-boundaries.md), [003](design/decisions/003-knowledge-navigation-and-review.md), [004](design/decisions/004-workflow-interpretation-and-execution.md), and [O01–O20](reviews/open-questions.md).
 4. For a forgotten idea: [inventory](discovery/source-inventory.md), [crosswalk](discovery/source-capability-crosswalk.md), [detail supplement](discovery/candidate-detail-supplement.md), [historical alternatives](design/explorations/historical-alternatives.md), [evidence guide](discovery/evidence/README.md). Coverage is bounded; no need to restart the whole audit.
 5. For deeper design: explorations [workflow](design/explorations/001-workflow-architecture-draft.md), [identity](design/explorations/002-note-identity-and-versioning.md), [tooling](design/explorations/003-personal-project-tooling.md), [information model](design/explorations/004-note-information-model.md).
 
@@ -39,4 +42,4 @@ Use main links for future handoffs after publication. The old codex/provisional-
 
 [Prior full handoff](reviews/history/2026-12-14-prior-resume.md) preserves detail and earlier proposals. Its historical next steps/permissions are superseded where current evidence differs.
 
-> Resume from START-HERE.md, RESUME.md and the implementation iteration record. Verify local/remote/PR state. Give me a five-minute recap of completed work, pending work and relevant ideas with their status. Read original evidence selectively when needed. Propose one next step, starting with what should happen after a recap. Record useful discussions as we go.
+> Resume from START-HERE.md, RESUME.md and the implementation iteration record. Verify local/remote/PR state. Give me a five-minute recap of completed work, pending work and relevant ideas with their status. Read original evidence selectively when needed. Propose one next step, starting with nested return and the four memory boundaries. Record useful discussions as we go.

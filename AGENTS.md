@@ -7,3 +7,11 @@
 - Current explicit user instructions prevail. Do not require another historical audit, tool trial or full schema before a small runnable increment. Do not turn provisional choices into accepted decisions.
 - Use branches and PRs. Commit/push and merge require applicable explicit authorization. Preserve unrelated edits and do not modify the public implementation concurrently from multiple chats.
 - Before handoff, report verified work, pending questions, local-only changes, actual PR status, authorization and next action. Files are durable context, not automatically synchronized chat history.
+
+## Interrupted work
+
+Before coding, save meaningful discussion in design/discussions and connect it to
+the owning requirements and open questions. Update RESUME with the next action,
+branch and publication boundary. Record changes after decisions and verification.
+On “retry”, compare live main, review branches, local edits and the implementation
+checkpoint first. Resume the first unfinished action. Avoid repeating side effects.

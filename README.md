@@ -7,6 +7,11 @@ This repository is the authoritative planning record for the Personal Digital Pl
 [learning-assistant](https://github.com/saharshpoddarorg/learning-assistant) is an experimental reference, not the architectural authority.
 PKM and Learning are initial priorities; Productivity and Planning are future candidates.
 
+## Session design and discussion history
+
+[Discussion index](design/discussions/README.md) · [Session design](design/explorations/006-session-memory.md) · [First trial](reviews/iteration-map.md).
+The user endorsed direction for incremental review. Architecture and persistence details remain provisional.
+
 ## Returning after a break
 
 Start with [START-HERE.md](START-HERE.md), then [RESUME.md](RESUME.md) and the [iteration map](reviews/iteration-map.md). These connect earlier ideas to the current runnable increment.

@@ -41,8 +41,16 @@ Broader product scope stays open. See the [iteration map](../reviews/iteration-m
 | U28 | Evaluate technology for user understandability/maintenance; Java familiarity matters without mandating Java-only implementation. | User preference; stack selection open |
 | U29 | Guided revision offers a skippable understanding check, one question at a time up to three; answers tailor the current session independently of saving learning progress. | Provisional defaults accepted 2026-10-31; feedback/experience variants remain proposals in the first architecture draft |
 | U30 | Stable note identity independent of filename/folder; track exact reviewed content version; pause and show differences if an affected note changes before application. | Provisional behavioral defaults accepted 2026-10-31; identity storage/schema and concurrency implementation remain open |
+| U31 | Seamless workflow transitions, nested exploration, multiple sessions and return to interrupted work. | Endorsed direction. Stack plus history preferred. |
+| U32 | Support fresh starts and exact long-break resume for retained sessions. | Endorsed direction. Retention, recovery and migrations open. |
+| U33 | Optional objectives and plans across sessions plus ad-hoc use. | Endorsed direction. Relationships and milestone rules provisional. |
+| U34 | Independently control session memory, learning evidence, accepted knowledge and preferences. | Endorsed direction. Consent and deletion semantics open. |
+| U35 | Independent recommendations with deterministic support. User chooses whether to act. | Preferred direction. Timing and ranking open. |
 
 ## Traceability
+
+U31–U35 extend U05 and U24–U30. See [session discussion](../design/discussions/2026-12-16-sessions.md),
+[design](../design/explorations/006-session-memory.md) and O17–O20.
 
 - U02 maps to inventory K01–K07 and review behavior R01–R10.
 - U03 maps to K08–K11.

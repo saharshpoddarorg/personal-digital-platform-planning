@@ -1,6 +1,6 @@
 # Open questions and review gates
 
-Status reconciled: 2026-12-16. O01–O17 remain unresolved unless individually qualified below. These are recorded design questions, not unfinished publication tasks. No item below blocks the user's next question/concern. Formal design/implementation gates remain explicit.
+Status reconciled: 2026-12-16. O01–O20 remain unresolved unless individually qualified below. These are recorded design questions, not unfinished publication tasks. No item below blocks the user's next question/concern. Formal design/implementation gates remain explicit.
 
 | ID | Question / unresolved detail | Status / next treatment |
 |---|---|---|
@@ -21,6 +21,9 @@ Status reconciled: 2026-12-16. O01–O17 remain unresolved unless individually q
 | O15 | Concrete assistant integrations/access adapters, mode overrides, future routing rules, budgets, error/cancellation and fallback behavior | Both entry points reject unavailable modes before accessing notes. Providers, session control and routing remain open |
 | O16 | Whether historical shared-workspace, collaborative editing/annotation and sharing capabilities belong in successor scope | Candidate only (K02/K14/E07; BLI-077/079); preserve ideas, no multi-user or sharing approval |
 | O17 | Revision experience/feedback defaults, authored question/answer conventions, and session versus saved-progress/history retention | U29 provisional defaults accepted; immediate feedback and optional test mode proposed; see the [architecture draft](../design/explorations/001-workflow-architecture-draft.md); retention remains open with O11 |
+| O18 | How do back, history, jump, branching and cross-session switching interact? | U31–U32. Demonstrate nested return first, then interrupted revision. |
+| O19 | What is saved, forgotten, migrated or invalidated across the four memory scopes and objectives? | U32–U34. Test old snapshots, expired access, interrupted actions and fresh starts. See [design](../design/explorations/006-session-memory.md). |
+| O20 | When should suggestions appear, expire or stop recurring? | U35. Start with an explained deterministic suggestion and respect dismissal. |
 
 ## Remaining review gates
 
