@@ -16,8 +16,10 @@ The [refresh trial](../design/discussions/2026-12-16-refresh.md) began with 36
 cases. The [IntelliJ review](https://github.com/saharshpoddarorg/personal-digital-platform/blob/main/docs/sessions/2026-12-16-class-review.md)
 reconciled CLI edits, isolated command interpretation, derived choices from
 typed views and clarified reference validation. All 80 tests passed at 3af55cf.
-The [next example](../design/discussions/2026-12-16-interrupted-draft.md)
-covers session drafts under O18 and O19. Persistent recovery remains open.
+The [in-memory trial](../design/discussions/2026-12-16-interrupted-draft.md)
+covers session drafts under O18 and O19. All 89 tests passed in the review
+branch with normal and simulated CRLF output. Review expired access and draft
+retention before storage. Persistent recovery remains open.
 
 ### Earlier switching trial
 

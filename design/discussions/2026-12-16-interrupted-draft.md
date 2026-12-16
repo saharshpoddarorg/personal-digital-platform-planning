@@ -22,3 +22,14 @@ session lifecycle, objective, memory providers and workflow engine remain
 separate design questions. No new mode or persistence decision. Review editing,
 multiple drafts and access loss before choosing a storage format. Revisit
 a common coordinator only when a second real workflow needs it.
+
+## Review and platform conventions
+
+The implementation trial passed 88 cases with both native and simulated CRLF
+output. The user asked about a common Environment class. Centralize terminal
+composition in the CLI and leave canonical Markdown independent of the OS.
+A broad environment abstraction is deferred until a shared need crosses adapters.
+This is an implementation convention, not a decision about future clients.
+
+The follow-up added a terminal and authored-content boundary test. All 89 cases
+passed in both configurations. Actual Windows execution remains unverified.

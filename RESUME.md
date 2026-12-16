@@ -11,7 +11,8 @@ merged at 3af55cf. Planning #14 merged at c79e4bb. The initial 36 refresh tests
 grew to 80 through the IntelliJ review. All 80 passed again after merge.
 Both branches use `codex/interrupted-draft` for the [draft trial](design/discussions/2026-12-16-interrupted-draft.md).
 See [iteration map](reviews/iteration-map.md) for switching and earlier results.
-Personal review remains open. No persistent sessions or additional modes.
+89 tests passed on the review branch with normal and simulated CRLF output.
+Next review access loss and draft retention. No persistent sessions or additional modes.
 
 ## Baseline before the merges
 

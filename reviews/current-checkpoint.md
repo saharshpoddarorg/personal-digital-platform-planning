@@ -23,8 +23,8 @@ Read linked inventory/coverage/supplement/alternatives and requirements/question
 
 ## Next and publication
 
-Trial [interrupted explanations](../design/discussions/2026-12-16-interrupted-draft.md).
-Verify the branch and open reviews via [RESUME](../RESUME.md) before continuing.
+Review [interrupted explanations](../design/discussions/2026-12-16-interrupted-draft.md).
+Next consider access loss and draft retention. Verify the branch and open reviews via [RESUME](../RESUME.md) before continuing.
 
 ## History
 
