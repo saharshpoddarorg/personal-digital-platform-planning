@@ -6,6 +6,12 @@ Checked: 2026-12-16. Start with [START-HERE.md](START-HERE.md): repository roles
 
 ## Current checkpoint
 
+Implementation #19 and planning #13 merged at 079d26b and 2a78d95 respectively.
+Both branches now trial [explicit refresh](design/discussions/2026-12-16-refresh.md)
+on `codex/recap-refresh`. All 36 tests passed. Next model an interrupted draft before choosing persistence.
+
+### Earlier switching checkpoint
+
 Implementation #18 merged at 4f6937e and planning #12 at c4e8a0c. Both working
 branches are `codex/exploration-restart`. Review deferred. See [implementation #19](https://github.com/saharshpoddarorg/personal-digital-platform/pull/19)
 and the [switching rationale](design/discussions/2026-12-16-switching.md).
