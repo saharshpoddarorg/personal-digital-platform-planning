@@ -5,12 +5,30 @@ Updated: 2026-12-16. This is a planning-to-implementation index, not a committed
 | Stage | State | Evidence / next action |
 |---|---|---|
 | Historical extraction / planning migration | Recorded, bounded coverage | 62 K/L/G/E groups, crosswalk and source evidence. Completeness not asserted; no need to restart the audit |
-| Architecture exploration | Ongoing, mixed decision status | Requirements U01–U30, decisions 001–004, explorations 001–004 and O01–O17 |
-| Iteration 001: sample search → authored recap | Search/build published; recap merged in #5 | [PR #3](https://github.com/saharshpoddarorg/personal-digital-platform/pull/3) merged; [implementation checklist](https://github.com/saharshpoddarorg/personal-digital-platform/blob/main/docs/iterations/iteration-001.md) covers published work. |
+| Architecture exploration | Ongoing, mixed decision status | Requirements U01–U30, decisions 001–004, explorations 001–005 and O01–O17 |
+| Iteration 001: sample search → authored recap | Sample flow shipped through #15. Scope review active | [PR #3](https://github.com/saharshpoddarorg/personal-digital-platform/pull/3) merged; [implementation checklist](https://github.com/saharshpoddarorg/personal-digital-platform/blob/main/docs/iterations/iteration-001.md) covers published work. |
 | Long-break continuity framework | Merged in implementation #4 and planning #9 | START-HERE, current RESUME/checkpoint, iteration record and session protocol; no automated memory service |
 | Future iterations | Unscheduled | Capture/enhancement, richer navigation, guided learning, real vault and integrations remain candidates to evaluate, not approved delivery commitments |
 
-## 2026-12-16 · Integrated changes and next review
+## Current work after #15
+
+[Implementation #14](https://github.com/saharshpoddarorg/personal-digital-platform/pull/14) raised the suite from 8 to 17.
+[#15](https://github.com/saharshpoddarorg/personal-digital-platform/pull/15) fixed false misses when inspecting
+a listed file fails. It placed method-level @NotNull above declarations and retained type-use annotations.
+All 18 tests passed offline at 09ef1ea. The permissions case can skip on unsupported hosts.
+
+| Priority or trigger | Pending item | Evidence to record |
+|---|---|---|
+| Next discussion | [Compare the post-recap experiences](../design/explorations/005-recap-execution-and-next-action.md) for quick lookup and study | Record the choice, reason, stop behavior and a missing-link example under O14 |
+| Iteration 001 review | Confirm whether exact ref: syntax and single-note scope suffice for the experiment | User review of the two Strategy paths. Keep durable identity under O01/U30 separate |
+| When using IntelliJ | Verify the current checkout, source root, wrapper, JVM and Application launch | Record what actually ran. Preserve unrelated local work |
+| A second execution path | Revisit composition versus orchestration under O13/O15 | Compare required inputs, permissions, provenance, failure and cancellation behavior |
+| Guided revision | Return to U29/O17 and L04 | Try one skippable question before selecting feedback and retention rules |
+
+Other open decisions remain in [O01–O17](open-questions.md). The [inventory](../discovery/source-inventory.md)
+retains 62 candidate groups. Neither this pass nor a merged implementation settles migration.
+
+## Earlier evidence through #13
 
 [Implementation #13](https://github.com/saharshpoddarorg/personal-digital-platform/pull/13)
 merged through 8bc6514. Read the [combined guide](https://github.com/saharshpoddarorg/personal-digital-platform/blob/main/RESUME.md#review-guide).
@@ -23,7 +41,7 @@ The following supersedes December 14 naming and JUnit instructions.
   RecapResultFormatter and RecapCliMessages separate results from diagnostics.
 - Gradle remains the build tool. JUnit Jupiter and Mockito are test-only. Annotations
   are compile-only. Java stays at 25. Dependency updates require explicit application.
-- Eight merged cases passed. The implementation follow-up adds nine for conversations,
+- Eight merged cases passed. The merged #14 follow-up added nine for conversations,
   storage failures and mode rejection at both entry points. All 17 passed offline.
   Personal review, optional IDE verification and linked-example scope remain open.
 
@@ -40,7 +58,7 @@ are candidates only. Both currently stop explicitly. Neither implies permission 
 
 1. Review `strategy → 2` and `strategy → Other → memory → 1`. Offline Gradle and 13 temporary CLI checks passed locally.
 2. Should the general recap offer the linked Java example? Review selected-note scope, missing material and provisional reference syntax.
-3. Check IntelliJ launch when needed. Discuss JUnit separately. PRs #5 and #10 merged. Integrations remain deferred.
+3. Check IntelliJ launch when needed. JUnit was subsequently added in #12. PRs #5 and #10 merged. Integrations remain deferred.
 
 ## Cross-reference for iteration 001
 

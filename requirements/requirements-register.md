@@ -2,7 +2,10 @@
 
 Status: discovery baseline, not a finalized SRS.
 Accepted preferences below still need measurable acceptance criteria.
-Implementation status update, 2026-12-14: sample title search and Gradle tooling shipped in implementation PR #3; broader requirements are not thereby complete. JUnit remains deferred. See [iteration map](../reviews/iteration-map.md) for limited coverage.
+As of 2026-12-16, implementation through #15 covers sample title search,
+selection, topic changes, authored recap display, missing content and read failures.
+JUnit and Mockito are in use. U03 and U24–U28 have partial implementation evidence.
+Broader product scope stays open. See the [iteration map](../reviews/iteration-map.md).
 
 ## Confirmed direction and boundaries
 
@@ -10,7 +13,7 @@ Implementation status update, 2026-12-14: sample title search and Gradle tooling
 |---|---|---|
 | U01 | Long-lived Personal Digital Platform; PKM and Learning first; Productivity and Planning evolve from real need. | User context transfer |
 | U02 | Manual editing and platform-driven creation/import/organization/linking/enhancement via deterministic code/APIs, configured flows or AI agents. | Accepted mechanism-independent scope; Decision 002 |
-| U03 | Rich navigation, metadata, tags, relationships and lexical/semantic/AI retrieval. | User preference; implementation open |
+| U03 | Rich navigation, metadata, tags, relationships and lexical/semantic/AI retrieval. | User preference; sample title search implemented, broader retrieval open |
 | U04 | Desktop and mobile access, portability, privacy, backups, longevity. Windows/macOS laptops and Android/iPhone were mentioned; phone priorities are in U15. | User preference; platform parity, offline scope and measurable requirements pending |
 | U05 | Learn software engineering through iterative architecture discussion and pair programming. | User preference |
 | U06 | Existing repo is reference and evidence, not approved architecture; intentional review of retained/removed/rebuilt ideas. | Explicit user instruction |

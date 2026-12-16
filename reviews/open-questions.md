@@ -1,6 +1,6 @@
 # Open questions and review gates
 
-Status reconciled: 2026-12-14. O01–O17 remain unresolved unless individually qualified below. These are recorded design questions, not unfinished publication tasks. No item below blocks the user's next question/concern. Formal design/implementation gates remain explicit.
+Status reconciled: 2026-12-16. O01–O17 remain unresolved unless individually qualified below. These are recorded design questions, not unfinished publication tasks. No item below blocks the user's next question/concern. Formal design/implementation gates remain explicit.
 
 | ID | Question / unresolved detail | Status / next treatment |
 |---|---|---|
@@ -16,9 +16,9 @@ Status reconciled: 2026-12-14. O01–O17 remain unresolved unless individually q
 | O10 | Detailed concurrency/conflict handling, rollback, interrupted/failed application and proposal persistence | Open; preserve conflicts and interrupt for review accepted for now; pause/show differences after affected-note changes provisionally agreed (U30); version-check mechanisms, write races/recovery unresolved |
 | O11 | Privacy/local-cloud boundaries, backups/restore guarantees, accessibility/performance and search/learning quality criteria | Open; derive measurable expectations from use cases |
 | O12 | Runtime/language, modules, agent/tool composition, deployment and migration dispositions | Open; Decision 004 clarifies conceptual boundaries only; Java/Gradle single-project experiment exists; broader architecture remains open |
-| O13 | Final naming, operation-request schema, capability guarantees and composition of interpreter/executor variants | Open; conceptual separation agreed in Decision 004 |
-| O14 | Which workflows have complete non-AI variants, recap content conventions, quality limits and behavior when required material is absent | Open; existing-material assembly is the initial recommendation, no parity promise |
-| O15 | Concrete assistant integrations/access adapters, mode overrides, future routing rules, budgets, error/cancellation and fallback behavior | Open; no provider/transport selected; no silent AI escalation |
+| O13 | Final naming, operation-request schema, capability guarantees and composition of interpreter/executor variants | Typed search and selection implemented. [Composer versus engine](../design/explorations/005-recap-execution-and-next-action.md) is proposed. Revisit when a second executable path is specified |
+| O14 | Which workflows have complete non-AI variants, recap content conventions, quality limits and behavior when required material is absent | Selected-note authored recap and missing-content notice shipped for samples. Next compare stopping, hinting and opening related notes. Product scope open |
+| O15 | Concrete assistant integrations/access adapters, mode overrides, future routing rules, budgets, error/cancellation and fallback behavior | Both entry points reject unavailable modes before accessing notes. Providers, session control and routing remain open |
 | O16 | Whether historical shared-workspace, collaborative editing/annotation and sharing capabilities belong in successor scope | Candidate only (K02/K14/E07; BLI-077/079); preserve ideas, no multi-user or sharing approval |
 | O17 | Revision experience/feedback defaults, authored question/answer conventions, and session versus saved-progress/history retention | U29 provisional defaults accepted; immediate feedback and optional test mode proposed; see the [architecture draft](../design/explorations/001-workflow-architecture-draft.md); retention remains open with O11 |
 

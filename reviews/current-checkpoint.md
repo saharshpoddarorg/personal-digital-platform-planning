@@ -4,9 +4,11 @@ Verified: 2026-12-16 (Asia/Kolkata). Start with [project/idea map](../START-HERE
 
 ## Current stage
 
-The public implementation exists. [Implementation PR #3](https://github.com/saharshpoddarorg/personal-digital-platform/pull/3) is merged. It ships read-only sample title search, Application/CLI separation and Gradle tooling. The later selection and recap experiment merged in implementation PR #5.
-
-The [implementation RESUME](https://github.com/saharshpoddarorg/personal-digital-platform/blob/main/RESUME.md) owns active code/Git state. Use the [iteration map](iteration-map.md) and implementation main for the newer flow. JUnit and Mockito shipped by #13. The earlier deferral is superseded.
+[Implementation #15](https://github.com/saharshpoddarorg/personal-digital-platform/pull/15) and
+[planning #11](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/11)
+are merged. The [implementation checkpoint](https://github.com/saharshpoddarorg/personal-digital-platform/blob/main/RESUME.md)
+owns build evidence. The [iteration map](iteration-map.md) tracks remaining decisions.
+Test setup, the file-access fix and annotation cleanup are complete.
 
 ## What remains authoritative
 
@@ -23,9 +25,9 @@ Read linked inventory/coverage/supplement/alternatives and requirements/question
 
 ## Next and publication
 
-Framework PRs #4 and #9 merged. Recap PRs #5 and #10 merged. Implementation #6–#13 also merged. Review the combined changes and follow-up tests on codex/iteration-1-sync.
-See [RESUME](../RESUME.md) for the branch bases and current approval boundaries.
-The IntelliJ checkout and learning-assistant remain unchanged by this work.
+Discuss the [Strategy example](../design/explorations/005-recap-execution-and-next-action.md).
+Keep the current single-note behavior until a change is chosen. Check [RESUME](../RESUME.md)
+for branch and publication context. No learning-assistant migration or IDE edits were made.
 
 ## History
 

@@ -4,17 +4,18 @@ Checked: 2026-12-16. Start with [START-HERE.md](START-HERE.md): repository roles
 
 ## Current checkpoint
 
-The restart framework merged in [implementation #4](https://github.com/saharshpoddarorg/personal-digital-platform/pull/4)
-and [planning #9](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/9).
-Implementation #5–#13 and planning #10 merged. Planning main reached `660fb1c`.
-IntelliJ and implementation main reached `8bc6514`. The old test-setup plan is
-superseded. JUnit and Mockito are in place. The [iteration map](reviews/iteration-map.md)
-covers the new Java names, mode handling and follow-up tests.
+Verified [implementation #15](https://github.com/saharshpoddarorg/personal-digital-platform/pull/15)
+merged at `09ef1ea` and [planning #11](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/11)
+at `d1b11c3`. The sample recap, Gradle setup, 18 passing tests, file inspection
+fix and annotation cleanup are on implementation main. Only NON_AI runs.
+The separate IntelliJ checkout was still at #13 with a local RecapCliMessages edit.
+Check it before switching. Chat messages and local edits do not sync automatically.
 
-The user requested draft review of the implementation follow-up on
-`codex/iteration-1-sync` and planning reconciliation on `codex/recap-checkpoint`.
-Check both PRs before assuming their changes reached main. Preserve the separate
-local formatting edit in IntelliJ. Personal review of the merged changes remains due.
+**Next conversation** · Compare the [post-recap options and engine proposals](design/explorations/005-recap-execution-and-next-action.md).
+The user wants to brainstorm. No new behavior has been chosen. See the
+[iteration map](reviews/iteration-map.md) for pending items, evidence and triggers.
+The two documentation branches use `codex/iteration-1-reconciliation`.
+Draft publication is authorized. Check live status before assuming either merged.
 
 ## Read in this order
 
@@ -38,4 +39,4 @@ Use main links for future handoffs after publication. The old codex/provisional-
 
 [Prior full handoff](reviews/history/2026-12-14-prior-resume.md) preserves detail and earlier proposals. Its historical next steps/permissions are superseded where current evidence differs.
 
-> Resume from START-HERE.md, RESUME.md and the implementation iteration record. Verify local/remote/PR state. Give me a five-minute recap of completed work, pending work and relevant ideas with their status. Read original evidence selectively when needed. Propose one next step, preserving paused-work and publication boundaries. Record useful discussions as we go.
+> Resume from START-HERE.md, RESUME.md and the implementation iteration record. Verify local/remote/PR state. Give me a five-minute recap of completed work, pending work and relevant ideas with their status. Read original evidence selectively when needed. Propose one next step, starting with what should happen after a recap. Record useful discussions as we go.

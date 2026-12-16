@@ -31,9 +31,9 @@ Use this as a topic index into the [inventory](discovery/source-inventory.md), n
 | Area / IDs | Preserved ideas | Current treatment |
 |---|---|---|
 | Knowledge capture/integration K01–K07, K18 | Capture conversations, files, URLs and phone notes; provenance; overlap checks; enhance existing notes; preserve re-import conflicts | Mechanism-independent capture/review direction accepted; connector/source mechanics open |
-| Organization/retrieval K08–K11, K16 | Metadata, aliases, hierarchy, related notes, one canonical note with multiple routes; lexical, semantic/hybrid, faceted search | Navigation/metadata needs desired; current implementation is only sample title substring search |
+| Organization/retrieval K08–K11, K16 | Metadata, aliases, hierarchy, related notes, one canonical note with multiple routes; lexical, semantic/hybrid, faceted search | Navigation/metadata needs desired; current search matches sample titles and returns selectable references |
 | Maintenance/portability K12–K15, K17 | Web extraction, source refresh/crawling, exports, readable fallbacks, history, cross-repository reconciliation | Historical mixture of code and proposals; migration/fidelity not verified |
-| Learning L01–L07, L11–L14 | Explanations, adaptive teaching, code walkthroughs, exercises/quizzes, revision, prerequisites/paths, recommendations and curated resources | Learning is initial focus; non-AI authored recap proposed, guided-question defaults provisional |
+| Learning L01–L07, L11–L14 | Explanations, adaptive teaching, code walkthroughs, exercises/quizzes, revision, prerequisites/paths, recommendations and curated resources | Learning is initial focus; non-AI authored recap shipped for fixtures, guided-question defaults provisional |
 | Books/career L08–L10 | Reading lists, annotations, progress, interviews, career evidence and skill gaps | Preserved candidates, not tasks scheduled for iteration 1 |
 | Continuity and delivery G01–G14 | Durable discussions/handoffs, idea capture, scope steering, traceability, decision rationale, review approvals, templates and consistency checks | Current restart framework applies these ideas to this project's working process; no platform automation claimed |
 | Integrations/agents E01–E07, E13, E15–E16 | Search core, Atlassian/GitHub, IDE context, skills/MCP/agents, portable customization, environment tools and sharing | Evaluate from concrete needs; old runtimes/providers are not assumed interchangeable |
@@ -54,7 +54,7 @@ Important detail is also in the [candidate supplement](discovery/candidate-detai
 
 ## What is pending next?
 
-See [iteration map](reviews/iteration-map.md). Review the merged Java and Gradle changes and follow-up tests. JUnit is in place. Verify IDE launch if needed. No requirement to finish the whole schema, redo the audit or run the optional tooling trial before continuing.
+See [iteration map](reviews/iteration-map.md). Implementation through #15 has 18 tests. Brainstorm [what follows a recap](design/explorations/005-recap-execution-and-next-action.md) before adding a new feature. Verify IDE launch if needed. No requirement to finish the whole schema, redo the audit or run the optional tooling trial before continuing.
 
 ## How to recover a specific old idea
 
