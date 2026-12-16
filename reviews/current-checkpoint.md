@@ -23,7 +23,7 @@ Read linked inventory/coverage/supplement/alternatives and requirements/question
 
 ## Next and publication
 
-Review navigation, then model long-break recovery with a changed source and interrupted draft.
+Test session switching, review both navigation examples together later, then model long-break recovery with a changed source and interrupted draft.
 Check [RESUME](../RESUME.md) before continuing. No automatic persistence or chat sync exists.
 
 ## History

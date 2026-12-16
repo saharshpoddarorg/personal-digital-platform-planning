@@ -4,6 +4,13 @@ Checked: 2026-12-16. Start with [START-HERE.md](START-HERE.md): repository roles
 
 ## Current checkpoint
 
+Implementation #18 merged at 4f6937e and planning #12 at c4e8a0c. Both working
+branches are `codex/exploration-restart`. Review deferred. Next implement and
+check [independent sessions](design/discussions/2026-12-16-switching.md).
+Keep storage and the other execution modes open.
+
+## Baseline before the merges
+
 Implementation [#16](https://github.com/saharshpoddarorg/personal-digital-platform/pull/16)
 and [#17](https://github.com/saharshpoddarorg/personal-digital-platform/pull/17)
 merged through ea69f3a. The IntelliJ checkout matched that commit and was clean
@@ -16,7 +23,7 @@ carries these additions. Verify live status and local changes before continuing.
 → [iteration map](reviews/iteration-map.md). The user endorsed incremental trials,
 including nested exploration, fresh starts and eventual exact resume. The first
 trial on implementation branch `codex/session-continuity` is opt-in and in memory.
-Review [implementation #18](https://github.com/saharshpoddarorg/personal-digital-platform/pull/18) at 48f4665. All 25 tests passed, including snapshot reuse and fresh-session isolation. No persistent storage choice yet.
+Merged [implementation #18](https://github.com/saharshpoddarorg/personal-digital-platform/pull/18) at 48f4665. All 25 tests passed, including snapshot reuse and fresh-session isolation. No persistent storage choice yet.
 User review so far was high-level. Review the example together before broadening it.
 Draft publication approved. Merges require separate approval.
 

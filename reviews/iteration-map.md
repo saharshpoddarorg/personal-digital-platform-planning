@@ -10,13 +10,17 @@ Updated: 2026-12-16. This is a planning-to-implementation index, not a committed
 | Long-break continuity framework | Merged in implementation #4 and planning #9 | START-HERE, current RESUME/checkpoint, iteration record and session protocol; no automated memory service |
 | Future iterations | Unscheduled | Capture/enhancement, richer navigation, guided learning, real vault and integrations remain candidates to evaluate, not approved delivery commitments |
 
-## Active trial after #17
+## Iteration 002 · After #18 and planning #12 merged
+
+Next trial on `codex/exploration-restart` in both repositories. See the
+[switching discussion](../design/discussions/2026-12-16-switching.md).
+Personal review is deferred and can cover both steps together.
 
 Implementation #16 reconciled the handoff. #17 documented Java conventions and added
 a filename filter test. The user approved small increments and periodic combined reviews.
 Review [the rationale](../design/discussions/2026-12-16-sessions.md) and [design](../design/explorations/006-session-memory.md).
 
-1. Ready for review in [implementation #18](https://github.com/saharshpoddarorg/personal-digital-platform/pull/18) at 48f4665. All 25 tests passed with no skips.
+1. Merged in [implementation #18](https://github.com/saharshpoddarorg/personal-digital-platform/pull/18) at 48f4665. All 25 tests passed with no skips.
    The [Strategy example](https://github.com/saharshpoddarorg/personal-digital-platform/blob/48f4665/README.md#explore-related-notes)
    restored the recap and original choices, kept both visits in history and allowed
    selection 1 again. Compare with one-shot recall. Exit discards the session.

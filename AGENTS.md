@@ -15,3 +15,15 @@ the owning requirements and open questions. Update RESUME with the next action,
 branch and publication boundary. Record changes after decisions and verification.
 On “retry”, compare live main, review branches, local edits and the implementation
 checkpoint first. Resume the first unfinished action. Avoid repeating side effects.
+
+## At every meaningful step, without a reminder
+
+Before changing behavior, write a short dated Markdown entry in `design/discussions/`
+or extend the relevant one. Describe the concrete problem and example, what
+prompted the choice, alternatives considered and why each was rejected or
+deferred. Label experiments and give a reason to revisit them. Include the
+discussion behind a conclusion, even when the outcome is to change nothing.
+After each implementation or verification step, record evidence, failures and
+the first unfinished action in the linked checkpoint before starting more work.
+Check the final diff against the record. Keep detailed reasoning in one place
+and link to it. Respect the public/private boundary and publication permissions.
