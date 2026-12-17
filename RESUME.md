@@ -6,6 +6,13 @@ Checked: 2026-12-17. Start with [START-HERE.md](START-HERE.md): repository roles
 
 ## Current checkpoint
 
+On `codex/guided-revision` above implementation #23 and planning #17.
+[Guided revision](design/discussions/2026-12-17-guided-revision.md) restores
+nested activities within a single run. 144 cases passed twice. Only NON_AI
+runs. Next review answer lifetime, consent and access checks for cold restart.
+
+### Prior source-isolation trial
+
 [Implementation #23](https://github.com/saharshpoddarorg/personal-digital-platform/pull/23) · [Planning #17](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/17)
 
 Implementation #22 merged at e322d47 and planning #16 at adec2e0.
@@ -13,8 +20,7 @@ Both repositories use `codex/recap-source-isolation` for
 [independent source permissions and fresh starts](design/discussions/2026-12-17-source-isolation.md).
 Both configurations passed 126 cases. Scope is one source per invocation,
 with temporary objective labels. See the [iteration map](reviews/iteration-map.md).
-The O20 suggestion trial supports run-wide dismissal. Review frequency and
-compare a skippable authored question next. Durable recovery and identity remain open.
+The O20 suggestion trial supports run-wide dismissal. Question trial above. Frequency is open. Durable recovery and identity remain open.
 
 ## Baseline before the merges
 

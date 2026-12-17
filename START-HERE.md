@@ -61,6 +61,8 @@ Important detail is also in the [candidate supplement](discovery/candidate-detai
 
 ## What is pending next?
 
+Review [guided revision and nested return](design/discussions/2026-12-17-guided-revision.md) before storing responses.
+
 See the [iteration map](reviews/iteration-map.md) for the merged #22 baseline,
 independent access checks and in-memory fresh starts. IDE launch verification and
 durable recovery remain open. No full schema or tool trial is required.

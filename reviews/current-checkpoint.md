@@ -4,6 +4,9 @@ Verified: 2026-12-17 (Asia/Kolkata). Start with [project/idea map](../START-HERE
 
 ## Current stage
 
+[Guided revision](../design/discussions/2026-12-17-guided-revision.md) passed
+144 cases twice on codex/guided-revision. Previous baseline follows.
+
 Implementation #22 and planning #16 merged. The [iteration map](iteration-map.md)
 tracks [source isolation and fresh starts](../design/discussions/2026-12-17-source-isolation.md).
 Both runs passed 126 cases including the suggestion trial. Only NON_AI runs. No persisted sessions.
@@ -24,7 +27,7 @@ Read linked inventory/coverage/supplement/alternatives and requirements/question
 ## Next and publication
 
 Review [interrupted explanations](../design/discussions/2026-12-16-interrupted-draft.md).
-Review suggestion frequency and compare a skippable authored question. Verify the branch and open reviews via [RESUME](../RESUME.md) before continuing.
+Review response retention before durable recovery. Verify the branch and open reviews via [RESUME](../RESUME.md) before continuing.
 
 ## History
 

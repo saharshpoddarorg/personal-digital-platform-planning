@@ -30,3 +30,19 @@ optional response and unavailable modes. A check uses the note snapshot
 already read, so the authored pair and recap cannot come from different
 reads. Question edits can now change snapshot equality on explicit refresh.
 The next trial checks nested return, restart and source revocation.
+
+## Outcome and open review
+
+The trial passed 144 cases twice. A nested check and switch restored question
+two, its submitted response and original answer. Reopening a changed note
+does not rewrite an older check. The permission hook gates resume. An explicit
+denial still ends that source run. The sample has no background permission
+monitor. The two AI modes returned unsupported without fallback.
+
+Back from a check abandons it. Resume unwinds ordinary detours to the closest
+check. A completed question is dropped on advance. This bounds retained
+responses. Session history stores titles and activities only for these checks.
+There is no previous-question review, adaptive grading or durable save. Review
+whether prior responses should remain available. Before cold restart consider
+separate consent, versioned identity, permission revalidation, deletion and
+a no-replay migration test. Keep that choice separate from learning progress.
