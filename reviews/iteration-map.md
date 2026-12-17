@@ -10,7 +10,11 @@ Updated: 2026-12-17. This is a planning-to-implementation index, not a committed
 | Long-break continuity framework | Merged in implementation #4 and planning #9 | START-HERE, current RESUME/checkpoint, iteration record and session protocol; no automated memory service |
 | Future iterations | Unscheduled | Capture/enhancement, richer navigation, guided learning, real vault and integrations remain candidates to evaluate, not approved delivery commitments |
 
-## Iteration 002 · Implementation #20 and planning #14 merged
+## Iteration 002 · Implementation #21 and planning #15 merged
+
+[Known denial](../design/discussions/2026-12-17-access-denial.md) adds three
+cases. All 103 passed twice. Review whether denial in one source should end
+unrelated work before choosing persistence.
 
 The [refresh trial](../design/discussions/2026-12-16-refresh.md) began with 36
 cases. The [IntelliJ review](https://github.com/saharshpoddarorg/personal-digital-platform/blob/main/docs/sessions/2026-12-16-class-review.md)
@@ -20,8 +24,7 @@ typed views and clarified reference validation. All 80 tests passed at 3af55cf.
 
 The [in-memory trial](../design/discussions/2026-12-16-interrupted-draft.md)
 covers session drafts under O18 and O19. The [shared behavior review](../design/discussions/2026-12-17-command-review.md) also covers O13. All 100 tests passed in the review
-branch with normal and simulated CRLF output. Review expired access and draft
-retention before storage. Persistent recovery remains open.
+branch with normal and simulated CRLF output. Persistent recovery remains open.
 
 ### Earlier switching trial
 
