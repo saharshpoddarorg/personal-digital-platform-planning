@@ -8,7 +8,7 @@ evidence in the implementation repository. Never include credentials or real ses
 
 | Discussion | Outcome | Revisit |
 |---|---|---|
-| [Command and text boundaries](2026-12-17-command-review.md) | Review only | Verify argument handling and native rendering |
+| [Command and text boundaries](2026-12-17-command-review.md) | Implemented on #21 | Review shared behavior and verification |
 | [Interrupted explanations](2026-12-16-interrupted-draft.md) | One draft per CLI session | Review access loss and editing before storage |
 | [Explicit refresh](2026-12-16-refresh.md) | Provisional comparison of snapshots with fresh reads | Revisit before storing private snapshots |
 | [Switching sessions and recording rationale](2026-12-16-switching.md) | Trial isolated in-memory sessions | Review switching before storage |

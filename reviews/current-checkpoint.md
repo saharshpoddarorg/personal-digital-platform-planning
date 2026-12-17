@@ -1,12 +1,16 @@
 # Current checkpoint
 
-Verified: 2026-12-16 (Asia/Kolkata). Start with [project/idea map](../START-HERE.md).
+Verified: 2026-12-17 (Asia/Kolkata). Start with [project/idea map](../START-HERE.md).
 
 ## Current stage
 
 Implementation #20 and planning #14 merged. The [iteration map](iteration-map.md)
 tracks navigation, switching, explicit refresh and the IntelliJ review.
 See [discussion history](../design/discussions/README.md). Only NON_AI runs.
+
+Drafts #21 and planning #15 cover [command handling and common behavior](../design/discussions/2026-12-17-command-review.md).
+The active branches also include the interrupted draft experiment. Check both
+PR heads before continuing.
 
 ## What remains authoritative
 

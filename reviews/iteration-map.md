@@ -19,7 +19,7 @@ typed views and clarified reference validation. All 80 tests passed at 3af55cf.
 [Implementation #21](https://github.com/saharshpoddarorg/personal-digital-platform/pull/21) · [Planning #15](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/15)
 
 The [in-memory trial](../design/discussions/2026-12-16-interrupted-draft.md)
-covers session drafts under O18 and O19. All 89 tests passed in the review
+covers session drafts under O18 and O19. The [shared behavior review](../design/discussions/2026-12-17-command-review.md) also covers O13. All 100 tests passed in the review
 branch with normal and simulated CRLF output. Review expired access and draft
 retention before storage. Persistent recovery remains open.
 
@@ -72,7 +72,7 @@ The following supersedes December 14 naming and JUnit instructions.
 - Application.createSampleWorkflow() serves Java and CLI callers. SearchNotes and SelectNote
   replace Query and Selection. NoteSearch and RecapReader share MarkdownNoteRepository.
   RecapWorkflow registers only NON_AI. Unsupported modes cannot silently fall back.
-- RecapCommandSyntax preserves exact reference whitespace. RecapInput handles retries.
+- RecapCommandParser preserves exact reference whitespace. RecapInput handles retries.
   RecapResultFormatter and RecapCliMessages separate results from diagnostics.
 - Gradle remains the build tool. JUnit Jupiter and Mockito are test-only. Annotations
   are compile-only. Java stays at 25. Dependency updates require explicit application.

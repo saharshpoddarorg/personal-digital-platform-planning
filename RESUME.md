@@ -6,7 +6,7 @@ Checked: 2026-12-17. Start with [START-HERE.md](START-HERE.md): repository roles
 
 ## Current checkpoint
 
-[Command review](design/discussions/2026-12-17-command-review.md) · Native rendering and stricter command handling are proposals.
+[Command review](design/discussions/2026-12-17-command-review.md) · Native rendering, stricter command handling and shared numbering are implemented on the review branch.
 
 [Implementation #21](https://github.com/saharshpoddarorg/personal-digital-platform/pull/21) · [Planning #15](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/15)
 
@@ -17,7 +17,7 @@ merged at 3af55cf. Planning #14 merged at c79e4bb. The initial 36 refresh tests
 grew to 80 through the IntelliJ review. All 80 passed again after merge.
 Both branches use `codex/interrupted-draft` for the [draft trial](design/discussions/2026-12-16-interrupted-draft.md).
 See [iteration map](reviews/iteration-map.md) for switching and earlier results.
-89 tests passed on the review branch with normal and simulated CRLF output.
+100 tests passed on the review branch with normal and simulated CRLF output.
 Next review access loss and draft retention. No persistent sessions or additional modes.
 
 ## Baseline before the merges
