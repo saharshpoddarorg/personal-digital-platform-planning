@@ -10,11 +10,12 @@ Updated: 2026-12-17. This is a planning-to-implementation index, not a committed
 | Long-break continuity framework | Merged in implementation #4 and planning #9 | START-HERE, current RESUME/checkpoint, iteration record and session protocol; no automated memory service |
 | Future iterations | Unscheduled | Capture/enhancement, richer navigation, guided learning, real vault and integrations remain candidates to evaluate, not approved delivery commitments |
 
-## Iteration 002 · Implementation #21 and planning #15 merged
+## Iteration 002 · Implementation #22 and planning #16 merged
 
-[Known denial](../design/discussions/2026-12-17-access-denial.md) adds three
-cases. All 103 passed twice. Review whether denial in one source should end
-unrelated work before choosing persistence.
+[Known denial](../design/discussions/2026-12-17-access-denial.md) passed 103 cases.
+[Independent runs and fresh starts](../design/discussions/2026-12-17-source-isolation.md)
+passed 121 cases twice. Review O18–O19, then try an explained suggestion
+with dismissal (O20). Cross-source sessions and persistence remain open.
 
 The [refresh trial](../design/discussions/2026-12-16-refresh.md) began with 36
 cases. The [IntelliJ review](https://github.com/saharshpoddarorg/personal-digital-platform/blob/main/docs/sessions/2026-12-16-class-review.md)

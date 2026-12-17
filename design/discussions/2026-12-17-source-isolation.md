@@ -30,3 +30,17 @@ restart could retain copied titles. Clearing the session list would destroy
 unrelated work. A label is session data and may itself contain private text.
 Offer /new for a blank context. Keep objective identity, linking across runs,
 durable deletion and independent learning evidence open.
+
+## Outcome
+
+121 tests passed in each configuration. The packaged trial preserved the
+second draft and original notes. Replacing the active session carries only its
+label forward. The slot keeps its number. Earlier output remains in the
+terminal. This does not implement durable objectives, secure erasure, a
+multi-source session or a memory service.
+
+Next evaluate U35/O20 separately. For example, after a recap with no draft,
+offer a short explanation exercise and say why. The learner can decline and
+continue exploring. Decide when to offer it again and whether a fresh start
+should retain dismissal. Keep suggestion generation independent of dispatch.
+No AI execution, automatic navigation or implicit learning record.

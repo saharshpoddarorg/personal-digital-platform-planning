@@ -61,8 +61,8 @@ Important detail is also in the [candidate supplement](discovery/candidate-detai
 
 ## What is pending next?
 
-See the [iteration map](reviews/iteration-map.md) for the merged #21 baseline,
-the access denial trial and pending draft retention review. IDE launch verification and
+See the [iteration map](reviews/iteration-map.md) for the merged #22 baseline,
+independent access checks and in-memory fresh starts. IDE launch verification and
 durable recovery remain open. No full schema or tool trial is required.
 
 ## How to recover a specific old idea
