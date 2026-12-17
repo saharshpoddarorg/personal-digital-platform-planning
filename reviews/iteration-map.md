@@ -1,6 +1,6 @@
 # Iteration map and next decisions
 
-Updated: 2026-12-16. This is a planning-to-implementation index, not a committed delivery schedule.
+Updated: 2026-12-17. This is a planning-to-implementation index, not a committed delivery schedule.
 
 | Stage | State | Evidence / next action |
 |---|---|---|
@@ -10,11 +10,18 @@ Updated: 2026-12-16. This is a planning-to-implementation index, not a committed
 | Long-break continuity framework | Merged in implementation #4 and planning #9 | START-HERE, current RESUME/checkpoint, iteration record and session protocol; no automated memory service |
 | Future iterations | Unscheduled | Capture/enhancement, richer navigation, guided learning, real vault and integrations remain candidates to evaluate, not approved delivery commitments |
 
-## Iteration 002 · After #19 and planning #13 merged
+## Iteration 002 · Implementation #20 and planning #14 merged
 
-[Refresh comparison](../design/discussions/2026-12-16-refresh.md) on
-`codex/recap-refresh` passed all 36 tests. Next model an interrupted draft
-when the source changes. O18 and O19 remain open for durable recovery.
+The [refresh trial](../design/discussions/2026-12-16-refresh.md) began with 36
+cases. The [IntelliJ review](https://github.com/saharshpoddarorg/personal-digital-platform/blob/main/docs/sessions/2026-12-16-class-review.md)
+reconciled CLI edits, isolated command interpretation, derived choices from
+typed views and clarified reference validation. All 80 tests passed at 3af55cf.
+[Implementation #21](https://github.com/saharshpoddarorg/personal-digital-platform/pull/21) · [Planning #15](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/15)
+
+The [in-memory trial](../design/discussions/2026-12-16-interrupted-draft.md)
+covers session drafts under O18 and O19. The [shared behavior review](../design/discussions/2026-12-17-command-review.md) also covers O13. All 100 tests passed in the review
+branch with normal and simulated CRLF output. Review expired access and draft
+retention before storage. Persistent recovery remains open.
 
 ### Earlier switching trial
 
@@ -65,7 +72,7 @@ The following supersedes December 14 naming and JUnit instructions.
 - Application.createSampleWorkflow() serves Java and CLI callers. SearchNotes and SelectNote
   replace Query and Selection. NoteSearch and RecapReader share MarkdownNoteRepository.
   RecapWorkflow registers only NON_AI. Unsupported modes cannot silently fall back.
-- RecapCommandSyntax preserves exact reference whitespace. RecapInput handles retries.
+- RecapCommandParser preserves exact reference whitespace. RecapInput handles retries.
   RecapResultFormatter and RecapCliMessages separate results from diagnostics.
 - Gradle remains the build tool. JUnit Jupiter and Mockito are test-only. Annotations
   are compile-only. Java stays at 25. Dependency updates require explicit application.

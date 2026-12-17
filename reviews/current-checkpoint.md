@@ -1,12 +1,16 @@
 # Current checkpoint
 
-Verified: 2026-12-16 (Asia/Kolkata). Start with [project/idea map](../START-HERE.md).
+Verified: 2026-12-17 (Asia/Kolkata). Start with [project/idea map](../START-HERE.md).
 
 ## Current stage
 
-Implementation #17 merged at ea69f3a. The [iteration map](iteration-map.md)
-tracks the first nested exploration trial in [implementation #18](https://github.com/saharshpoddarorg/personal-digital-platform/pull/18) at 48f4665. See [discussion history](../design/discussions/README.md).
-Preserve the one-shot baseline while comparing opt-in exploration.
+Implementation #20 and planning #14 merged. The [iteration map](iteration-map.md)
+tracks navigation, switching, explicit refresh and the IntelliJ review.
+See [discussion history](../design/discussions/README.md). Only NON_AI runs.
+
+Drafts #21 and planning #15 cover [command handling and common behavior](../design/discussions/2026-12-17-command-review.md).
+The active branches also include the interrupted draft experiment. Check both
+PR heads before continuing.
 
 ## What remains authoritative
 
@@ -23,9 +27,8 @@ Read linked inventory/coverage/supplement/alternatives and requirements/question
 
 ## Next and publication
 
-Planning #12 and implementation #18 merged. Session switching passed in [implementation #19](https://github.com/saharshpoddarorg/personal-digital-platform/pull/19).
-Planning #13 and implementation #19 merged. The [explicit refresh trial](../design/discussions/2026-12-16-refresh.md) passed. Next model an interrupted draft. Review both navigation examples later.
-Check [RESUME](../RESUME.md) before continuing. No automatic persistence or chat sync exists.
+Review [interrupted explanations](../design/discussions/2026-12-16-interrupted-draft.md).
+Next consider access loss and draft retention. Verify the branch and open reviews via [RESUME](../RESUME.md) before continuing.
 
 ## History
 

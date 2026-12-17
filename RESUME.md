@@ -2,22 +2,23 @@
 
 In this project, type **Resume**. [Recovery instructions](AGENTS.md#resume-without-prior-chat) cover both repositories and active drafts.
 
-Checked: 2026-12-16. Start with [START-HERE.md](START-HERE.md): repository roles, prior ideas, accepted/provisional choices and next steps.
+Checked: 2026-12-17. Start with [START-HERE.md](START-HERE.md): repository roles, prior ideas, accepted/provisional choices and next steps.
 
 ## Current checkpoint
 
-Implementation #19 and planning #13 merged at 079d26b and 2a78d95 respectively.
-Both branches now trial [explicit refresh](design/discussions/2026-12-16-refresh.md)
-on `codex/recap-refresh`. All 36 tests passed. Next model an interrupted draft before choosing persistence.
+[Command review](design/discussions/2026-12-17-command-review.md) · Native rendering, stricter command handling and shared numbering are implemented on the review branch.
 
-### Earlier switching checkpoint
+[Implementation #21](https://github.com/saharshpoddarorg/personal-digital-platform/pull/21) · [Planning #15](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/15)
 
-Implementation #18 merged at 4f6937e and planning #12 at c4e8a0c. Both working
-branches are `codex/exploration-restart`. Review deferred. See [implementation #19](https://github.com/saharshpoddarorg/personal-digital-platform/pull/19)
-and the [switching rationale](design/discussions/2026-12-16-switching.md).
-All 33 tests passed at ecd5ffa. Next test a changed source across a switch.
-Review the examples together later. Project recovery uses the two repositories.
-Keep storage and the other execution modes open.
+The shared text package defines LineEndings for native output and fixed LF content.
+
+[Implementation #20](https://github.com/saharshpoddarorg/personal-digital-platform/pull/20)
+merged at 3af55cf. Planning #14 merged at c79e4bb. The initial 36 refresh tests
+grew to 80 through the IntelliJ review. All 80 passed again after merge.
+Both branches use `codex/interrupted-draft` for the [draft trial](design/discussions/2026-12-16-interrupted-draft.md).
+See [iteration map](reviews/iteration-map.md) for switching and earlier results.
+100 tests passed on the review branch with normal and simulated CRLF output.
+Next review access loss and draft retention. No persistent sessions or additional modes.
 
 ## Baseline before the merges
 
