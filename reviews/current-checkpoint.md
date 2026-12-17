@@ -4,13 +4,9 @@ Verified: 2026-12-17 (Asia/Kolkata). Start with [project/idea map](../START-HERE
 
 ## Current stage
 
-Implementation #20 and planning #14 merged. The [iteration map](iteration-map.md)
-tracks navigation, switching, explicit refresh and the IntelliJ review.
-See [discussion history](../design/discussions/README.md). Only NON_AI runs.
-
-Drafts #21 and planning #15 cover [command handling and common behavior](../design/discussions/2026-12-17-command-review.md).
-The active branches also include the interrupted draft experiment. Check both
-PR heads before continuing.
+Implementation #21 and planning #15 merged. The [iteration map](iteration-map.md)
+tracks [known denial](../design/discussions/2026-12-17-access-denial.md) after
+the interrupted-draft trial. Both test runs passed 103 cases. Only NON_AI runs.
 
 ## What remains authoritative
 
@@ -28,7 +24,7 @@ Read linked inventory/coverage/supplement/alternatives and requirements/question
 ## Next and publication
 
 Review [interrupted explanations](../design/discussions/2026-12-16-interrupted-draft.md).
-Next consider access loss and draft retention. Verify the branch and open reviews via [RESUME](../RESUME.md) before continuing.
+Next review retention when only one of two sources is denied. Verify the branch and open reviews via [RESUME](../RESUME.md) before continuing.
 
 ## History
 

@@ -26,3 +26,16 @@ progress, recommendations, durable memory and execution modes unchanged.
 The rename-only build passed 100 cases. The old retry behavior reproduced on
 a temporary file with read permission removed. A second session could still
 return to the first and show its draft. Next test denial separately from I/O.
+
+## Outcome for review
+
+The Markdown adapter distinguishes reported permission denial from ordinary
+failure. On denial the CLI ends with status 1 and a path-free message. Both
+native and simulated CRLF suites passed 103 cases. The temporary permission
+test stopped before a queued switch could reveal the draft. The trial covers
+detected denial only. O19 stays open.
+
+Next compare two independent sources. If access to A is revoked while the
+learner works on B, decide which references, history labels and explanation
+text may be retained, which actions require fresh authorization, and whether
+B can continue. Keep storage selection deferred until that boundary is clear.

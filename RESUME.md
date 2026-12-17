@@ -6,19 +6,15 @@ Checked: 2026-12-17. Start with [START-HERE.md](START-HERE.md): repository roles
 
 ## Current checkpoint
 
-[Command review](design/discussions/2026-12-17-command-review.md) · Native rendering, stricter command handling and shared numbering are implemented on the review branch.
+Implementation #21 merged at 091b9b7 and planning #15 at 37fcb6f. The
+[command review](design/discussions/2026-12-17-command-review.md) and
+[draft trial](design/discussions/2026-12-16-interrupted-draft.md) are on main.
 
-[Implementation #21](https://github.com/saharshpoddarorg/personal-digital-platform/pull/21) · [Planning #15](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/15)
-
-The shared text package defines LineEndings for native output and fixed LF content.
-
-[Implementation #20](https://github.com/saharshpoddarorg/personal-digital-platform/pull/20)
-merged at 3af55cf. Planning #14 merged at c79e4bb. The initial 36 refresh tests
-grew to 80 through the IntelliJ review. All 80 passed again after merge.
-Both branches use `codex/interrupted-draft` for the [draft trial](design/discussions/2026-12-16-interrupted-draft.md).
-See [iteration map](reviews/iteration-map.md) for switching and earlier results.
-100 tests passed on the review branch with normal and simulated CRLF output.
-Next review access loss and draft retention. No persistent sessions or additional modes.
+Both repositories use `codex/recap-access-denial` for the
+[known denial experiment](design/discussions/2026-12-17-access-denial.md).
+103 cases passed on native and simulated CRLF runs. Ending all temporary
+sessions after confirmed denial is provisional. Next compare two independent
+sources before deciding retention. See [iteration map](reviews/iteration-map.md).
 
 ## Baseline before the merges
 
