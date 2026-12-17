@@ -33,3 +33,10 @@ This is an implementation convention, not a decision about future clients.
 
 The follow-up added a terminal and authored-content boundary test. All 89 cases
 passed in both configurations. Actual Windows execution remains unverified.
+
+The user corrected the initial CLI-only name. Supersede the initial location
+with shared text.LineEndings for the two separator values. Keep the decision
+about which one applies with the consuming formatter or Markdown reader.
+This avoids coupling storage to the CLI and preserves the existing LF block.
+
+2026-12-17 · After the rename, all 89 cases passed in the clean Gradle build and again with simulated CRLF on the test JVM. No skips.

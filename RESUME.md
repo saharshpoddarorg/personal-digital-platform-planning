@@ -2,9 +2,13 @@
 
 In this project, type **Resume**. [Recovery instructions](AGENTS.md#resume-without-prior-chat) cover both repositories and active drafts.
 
-Checked: 2026-12-16. Start with [START-HERE.md](START-HERE.md): repository roles, prior ideas, accepted/provisional choices and next steps.
+Checked: 2026-12-17. Start with [START-HERE.md](START-HERE.md): repository roles, prior ideas, accepted/provisional choices and next steps.
 
 ## Current checkpoint
+
+[Implementation #21](https://github.com/saharshpoddarorg/personal-digital-platform/pull/21) · [Planning #15](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/15)
+
+The shared text package defines LineEndings for native output and fixed LF content.
 
 [Implementation #20](https://github.com/saharshpoddarorg/personal-digital-platform/pull/20)
 merged at 3af55cf. Planning #14 merged at c79e4bb. The initial 36 refresh tests
