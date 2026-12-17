@@ -6,6 +6,8 @@ Checked: 2026-12-17. Start with [START-HERE.md](START-HERE.md): repository roles
 
 ## Current checkpoint
 
+[Implementation #22](https://github.com/saharshpoddarorg/personal-digital-platform/pull/22) · [Planning #16](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/16)
+
 Implementation #21 merged at 091b9b7 and planning #15 at 37fcb6f. The
 [command review](design/discussions/2026-12-17-command-review.md) and
 [draft trial](design/discussions/2026-12-16-interrupted-draft.md) are on main.
