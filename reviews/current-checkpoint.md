@@ -4,9 +4,9 @@ Verified: 2026-12-17 (Asia/Kolkata). Start with [project/idea map](../START-HERE
 
 ## Current stage
 
-Implementation #21 and planning #15 merged. The [iteration map](iteration-map.md)
-tracks [known denial](../design/discussions/2026-12-17-access-denial.md) after
-the interrupted-draft trial. Both test runs passed 103 cases. Only NON_AI runs.
+Implementation #22 and planning #16 merged. The [iteration map](iteration-map.md)
+tracks [source isolation and fresh starts](../design/discussions/2026-12-17-source-isolation.md).
+Both runs passed 126 cases including the suggestion trial. Only NON_AI runs. No persisted sessions.
 
 ## What remains authoritative
 
@@ -24,7 +24,7 @@ Read linked inventory/coverage/supplement/alternatives and requirements/question
 ## Next and publication
 
 Review [interrupted explanations](../design/discussions/2026-12-16-interrupted-draft.md).
-Next review retention when only one of two sources is denied. Verify the branch and open reviews via [RESUME](../RESUME.md) before continuing.
+Review suggestion frequency and compare a skippable authored question. Verify the branch and open reviews via [RESUME](../RESUME.md) before continuing.
 
 ## History
 

@@ -22,8 +22,8 @@ Status reconciled: 2026-12-16. O01–O20 remain unresolved unless individually q
 | O16 | Whether historical shared-workspace, collaborative editing/annotation and sharing capabilities belong in successor scope | Candidate only (K02/K14/E07; BLI-077/079); preserve ideas, no multi-user or sharing approval |
 | O17 | Revision experience/feedback defaults, authored question/answer conventions, and session versus saved-progress/history retention | U29 provisional defaults accepted; immediate feedback and optional test mode proposed; see the [architecture draft](../design/explorations/001-workflow-architecture-draft.md); retention remains open with O11 |
 | O18 | How do back, history, jump, branching and cross-session switching interact? | U31–U32. Demonstrate nested return first, then interrupted revision. |
-| O19 | What is saved, forgotten, migrated or invalidated across the four memory scopes and objectives? | U32–U34. Review [detected denial](../design/discussions/2026-12-17-access-denial.md) with independent sources. Test old snapshots, interrupted actions and fresh starts. See [design](../design/explorations/006-session-memory.md). |
-| O20 | When should suggestions appear, expire or stop recurring? | U35. Start with an explained deterministic suggestion and respect dismissal. |
+| O19 | What is saved, forgotten, migrated or invalidated across the four memory scopes and objectives? | U32–U34. Review [independent runs and fresh starts](../design/discussions/2026-12-17-source-isolation.md). Test cross-source retention, old snapshots and interrupted actions. See [design](../design/explorations/006-session-memory.md). |
+| O20 | When should suggestions appear, expire or stop recurring? | U35. [Recap hint](../design/discussions/2026-12-17-source-isolation.md) repeats on deliberate selection. Review frequency and run-wide dismissal. |
 
 ## Remaining review gates
 
