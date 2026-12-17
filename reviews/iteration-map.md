@@ -12,6 +12,11 @@ Updated: 2026-12-17. This is a planning-to-implementation index, not a committed
 
 ## Iteration 002 · Implementation #22 and planning #16 merged
 
+[Guided revision](../design/discussions/2026-12-17-guided-revision.md) builds
+on #23 and planning #17. U29/O17 covers one to three voluntary checks,
+immediate self-comparison and explicit pause of open responses. 155 cases passed twice.
+Review refusal on changed sources and manual deletion of named checkpoints.
+
 [Known denial](../design/discussions/2026-12-17-access-denial.md) passed 103 cases.
 [Independent runs and fresh starts](../design/discussions/2026-12-17-source-isolation.md)
 passed 121 cases twice. The O20 explanation hint and run-wide dismissal
