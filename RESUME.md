@@ -6,6 +6,10 @@ Checked: 2026-12-17. Start with [START-HERE.md](START-HERE.md): repository roles
 
 ## Current checkpoint
 
+[Implementation #24](https://github.com/saharshpoddarorg/personal-digital-platform/pull/24) · [Planning #18](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/18)
+
+Review the parent drafts first. Verify the base branch after their merge.
+
 On `codex/guided-revision` above implementation #23 and planning #17.
 [Guided revision](design/discussions/2026-12-17-guided-revision.md) restores
 nested activities within a single run. 144 cases passed twice. Only NON_AI
