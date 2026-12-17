@@ -6,6 +6,8 @@ Checked: 2026-12-17. Start with [START-HERE.md](START-HERE.md): repository roles
 
 ## Current checkpoint
 
+[Implementation #23](https://github.com/saharshpoddarorg/personal-digital-platform/pull/23) · [Planning #17](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/17)
+
 Implementation #22 merged at e322d47 and planning #16 at adec2e0.
 Both repositories use `codex/recap-source-isolation` for
 [independent source permissions and fresh starts](design/discussions/2026-12-17-source-isolation.md).
