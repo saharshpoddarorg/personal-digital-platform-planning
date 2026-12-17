@@ -6,6 +6,8 @@ Checked: 2026-12-17. Start with [START-HERE.md](START-HERE.md): repository roles
 
 ## Current checkpoint
 
+[Command review](design/discussions/2026-12-17-command-review.md) · Native rendering and stricter command handling are proposals.
+
 [Implementation #21](https://github.com/saharshpoddarorg/personal-digital-platform/pull/21) · [Planning #15](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/15)
 
 The shared text package defines LineEndings for native output and fixed LF content.
