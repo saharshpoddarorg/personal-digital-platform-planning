@@ -12,8 +12,9 @@ Review the parent drafts first. Verify the base branch after their merge.
 
 On `codex/guided-revision` above implementation #23 and planning #17.
 [Guided revision](design/discussions/2026-12-17-guided-revision.md) restores
-nested activities within a single run. 144 cases passed twice. Only NON_AI
-runs. Next review answer lifetime, consent and access checks for cold restart.
+nested activities across runs with an explicit named pause. 155 cases passed
+twice and two JVMs verified return. Only NON_AI runs. Review changed sources,
+file retention and deletion next. Read the recovery section in the discussion.
 
 ### Prior source-isolation trial
 

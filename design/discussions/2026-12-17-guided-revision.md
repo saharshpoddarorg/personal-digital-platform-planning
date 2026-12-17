@@ -46,3 +46,45 @@ There is no previous-question review, adaptive grading or durable save. Review
 whether prior responses should remain available. Before cold restart consider
 separate consent, versioned identity, permission revalidation, deletion and
 a no-replay migration test. Keep that choice separate from learning progress.
+
+## Recovery review and next experiment
+
+One recap workflow resolves read requests. The conversation coordinates the
+run, the switcher owns session identity within it, and each activity owns
+its progress. Keep the sealed frame boundary while there are two behaviors.
+A universal engine or a generic transition API would obscure which requests
+are safe to repeat. Revisit when another activity needs the same transitions.
+Keep answer comparison inside revision and recommendations outside navigation.
+
+Try explicit named, immutable pauses in the local sample CLI. Rebuild all
+sessions together from verified reads, never a command log. Preserve each
+live question, reveal state and current response. Forget advanced answers
+to limit retention. Restart replaces live state only. Saved snapshots need
+separate deletion. Require matching source scope and NON_AI. Bounded AI would
+need pinned output and renewed permission. Agent-led recovery also needs an
+action ledger and reconciliation of uncertain effects before continuation.
+Neither may silently run a provider or fall back. These are proposals.
+
+### Recovery evidence and remaining choices
+
+155 cases passed under normal and CRLF settings. Separate JVMs restored
+two sessions, nested questions, the original comparison, draft and history.
+The conversation controls fresh entry. A revision position validates its
+question and reveal status. The switcher is reconstructed before exposure.
+Only deterministic reads repeat. No previous commands or suggestions run.
+
+One immutable name per pause prevents concurrent replacement. A version,
+real sample root, ordered visible field digests and a file checksum detect
+accidental mismatches. A path is a trial scope, not a durable vault ID.
+Source reads can race external edits. No transactional directory snapshot,
+cross-machine migration, encryption or crash autosave is promised.
+The local file holds session memory only. Preferences reset, learning
+evidence is never promoted, accepted knowledge remains read-only. Objectives
+remain labels. Restore creates a fresh live copy. Completion of an exercise
+pops just that frame. Restart and exit leave prior files untouched.
+
+Review one changed question in an inactive session. Refusing all protects
+against misleading partial recovery but strands unrelated work. Compare
+an explicit review of differences with starting fresh. Decide how to list,
+expire and delete saves before using private data. Archive and abandonment,
+stable identities across moves, and recovery of external actions remain open.
