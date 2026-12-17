@@ -11,10 +11,10 @@ Checked: 2026-12-17. Start with [START-HERE.md](START-HERE.md): repository roles
 Implementation #22 merged at e322d47 and planning #16 at adec2e0.
 Both repositories use `codex/recap-source-isolation` for
 [independent source permissions and fresh starts](design/discussions/2026-12-17-source-isolation.md).
-Both configurations passed 121 cases. Scope is one source per invocation,
+Both configurations passed 126 cases. Scope is one source per invocation,
 with temporary objective labels. See the [iteration map](reviews/iteration-map.md).
-Next review these trials and try a deterministic suggestion with dismissal
-under O20. Durable recovery and identity remain open.
+The O20 suggestion trial supports run-wide dismissal. Review frequency and
+compare a skippable authored question next. Durable recovery and identity remain open.
 
 ## Baseline before the merges
 

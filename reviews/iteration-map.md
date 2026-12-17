@@ -14,8 +14,8 @@ Updated: 2026-12-17. This is a planning-to-implementation index, not a committed
 
 [Known denial](../design/discussions/2026-12-17-access-denial.md) passed 103 cases.
 [Independent runs and fresh starts](../design/discussions/2026-12-17-source-isolation.md)
-passed 121 cases twice. Review O18–O19, then try an explained suggestion
-with dismissal (O20). Cross-source sessions and persistence remain open.
+passed 121 cases twice. The O20 explanation hint and run-wide dismissal
+bring the suite to 126 cases. Review frequency before expanding the trial. Cross-source sessions and persistence remain open.
 
 The [refresh trial](../design/discussions/2026-12-16-refresh.md) began with 36
 cases. The [IntelliJ review](https://github.com/saharshpoddarorg/personal-digital-platform/blob/main/docs/sessions/2026-12-16-class-review.md)
