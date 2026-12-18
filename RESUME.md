@@ -4,7 +4,9 @@
 
 [Reconciliation and trial](design/discussions/2026-12-18-checkpoint-management.md) on codex/checkpoint-management.
 Implementation #25 merged. Planning #18 recovered from its parent branch after #17 merged.
-Next verify scoped management and stale recovery.
+The sample passed 183 cases twice and a four-process walkthrough. Review
+the 30-day reminder, stale nested frames and explicit lifecycle transitions.
+NON_AI only. Keep O17–O20 open.
 
 ## Previous baseline
 

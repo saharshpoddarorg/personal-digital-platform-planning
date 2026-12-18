@@ -32,3 +32,20 @@ leaves live sessions, backups and learning evidence alone. No consent to
 store new memory types follows. NON_AI alone supports this. Bounded AI
 would require pinned model results and fresh authorization. Agent-led
 recovery additionally needs effect reconciliation. Neither can fall back.
+
+Keep stale saves manageable without matching the current question. Validate
+scope and envelope for management and recheck the bytes before removal.
+Age uses modification time because v1 has no creation timestamp.
+
+## Outcome
+
+183 tests passed under normal and CRLF settings. Four separate invocations
+confirmed exact return after reverting a changed sample, isolation of an
+unaffected session, fresh reopening and confirmed deletion. Only the selected
+session is renumbered to one on selective recovery. Inspection reports status
+by number. It grants no future permission. Recheck at recovery. No change
+to decision 004 or the v1 schema. Keep O17–O20 open. Next compare recovering
+an unchanged outer exercise when a nested note changes with today's safer
+whole-session refusal. Consider explicit active, paused and completed
+transitions before generalizing the engine. Backup removal and simultaneous
+external writers remain outside this trial.

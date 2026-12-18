@@ -1,5 +1,7 @@
 # Personal Digital Platform — project and idea map
 
+[Current recovery trial](design/discussions/2026-12-18-checkpoint-management.md) and [latest status](RESUME.md).
+
 In this project, type **Resume**. [Recovery instructions](AGENTS.md#resume-without-prior-chat) cover both repositories and active drafts.
 
 Read this after a long break. It summarizes preserved records; it does not make every idea an approved requirement.
