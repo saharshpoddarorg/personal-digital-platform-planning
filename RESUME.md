@@ -1,8 +1,17 @@
 # Resume Personal Digital Platform planning
 
+## 2026-12-18 · Checkpoint management
+
+[Reconciliation and trial](design/discussions/2026-12-18-checkpoint-management.md) on codex/checkpoint-management.
+Implementation #25 merged. Planning #18 recovered from its parent branch after #17 merged.
+Next verify scoped management and stale recovery.
+
+## Previous baseline
+
+
 In this project, type **Resume**. [Recovery instructions](AGENTS.md#resume-without-prior-chat) cover both repositories and active drafts.
 
-Checked: 2026-12-17. Start with [START-HERE.md](START-HERE.md): repository roles, prior ideas, accepted/provisional choices and next steps.
+Checked: 2026-12-18. Start with [START-HERE.md](START-HERE.md): repository roles, prior ideas, accepted/provisional choices and next steps.
 
 ## Current checkpoint
 

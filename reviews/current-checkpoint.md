@@ -1,6 +1,15 @@
 # Current checkpoint
 
-Verified: 2026-12-17 (Asia/Kolkata). Start with [project/idea map](../START-HERE.md).
+## 2026-12-18 · Checkpoint management
+
+[Reconciliation and trial](../design/discussions/2026-12-18-checkpoint-management.md) on codex/checkpoint-management.
+Implementation #25 merged. Planning #18 recovered from its parent branch after #17 merged.
+Next verify scoped management and stale recovery.
+
+## Previous baseline
+
+
+Verified: 2026-12-18 (Asia/Kolkata). Start with [project/idea map](../START-HERE.md).
 
 ## Current stage
 

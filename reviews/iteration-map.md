@@ -1,5 +1,14 @@
 # Iteration map and next decisions
 
+## 2026-12-18 · Checkpoint management
+
+[Reconciliation and trial](../design/discussions/2026-12-18-checkpoint-management.md) on codex/checkpoint-management.
+Implementation #25 merged. Planning #18 recovered from its parent branch after #17 merged.
+Next verify scoped management and stale recovery.
+
+## Previous baseline
+
+
 Updated: 2026-12-17. This is a planning-to-implementation index, not a committed delivery schedule.
 
 | Stage | State | Evidence / next action |
