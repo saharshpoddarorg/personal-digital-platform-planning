@@ -2,6 +2,8 @@
 
 ## 2026-12-18 · Checkpoint management
 
+[Implementation #26](https://github.com/saharshpoddarorg/personal-digital-platform/pull/26) · [Planning #19](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/19) · Both target main independently.
+
 [Reconciliation and trial](../design/discussions/2026-12-18-checkpoint-management.md) on codex/checkpoint-management.
 Implementation #25 merged. Planning #18 recovered from its parent branch after #17 merged.
 The sample passed 183 cases twice and a four-process walkthrough. Review
