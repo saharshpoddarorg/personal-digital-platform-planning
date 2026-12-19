@@ -8,6 +8,8 @@ evidence in the implementation repository. Never include credentials or real ses
 
 | Discussion | Outcome | Revisit |
 |---|---|---|
+| [Checkpoint management](2026-12-18-checkpoint-management.md) | #25 integration and #18 recovery | O17–O19 retention and changed sources |
+| [Guided revision](2026-12-17-guided-revision.md) | Trial | U29, nested study activities, feedback and named recovery across runs |
 | [Independent sources and fresh starts](2026-12-17-source-isolation.md) | Trial | O18–O20, permissions, fresh starts and suggestion dismissal |
 | [Known denial and drafts](2026-12-17-access-denial.md) | Trial | O18–O19, review retention before persistence |
 | [Command and text boundaries](2026-12-17-command-review.md) | Implemented on #21 | Review shared behavior and verification |

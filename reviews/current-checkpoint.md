@@ -1,8 +1,24 @@
 # Current checkpoint
 
-Verified: 2026-12-17 (Asia/Kolkata). Start with [project/idea map](../START-HERE.md).
+## 2026-12-18 · Checkpoint management
+
+[Implementation #26](https://github.com/saharshpoddarorg/personal-digital-platform/pull/26) · [Planning #19](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/19) · Both target main independently.
+
+[Reconciliation and trial](../design/discussions/2026-12-18-checkpoint-management.md) on codex/checkpoint-management.
+Implementation #25 merged. Planning #18 recovered from its parent branch after #17 merged.
+The sample passed 183 cases twice and a four-process walkthrough. Review
+the 30-day reminder, stale nested frames and explicit lifecycle transitions.
+NON_AI only. Keep O17–O20 open.
+
+## Previous baseline
+
+
+Verified: 2026-12-18 (Asia/Kolkata). Start with [project/idea map](../START-HERE.md).
 
 ## Current stage
+
+[Guided revision](../design/discussions/2026-12-17-guided-revision.md) passed
+155 cases twice on codex/guided-revision with opt-in local recovery. Previous baseline follows.
 
 Implementation #22 and planning #16 merged. The [iteration map](iteration-map.md)
 tracks [source isolation and fresh starts](../design/discussions/2026-12-17-source-isolation.md).
@@ -24,7 +40,7 @@ Read linked inventory/coverage/supplement/alternatives and requirements/question
 ## Next and publication
 
 Review [interrupted explanations](../design/discussions/2026-12-16-interrupted-draft.md).
-Review suggestion frequency and compare a skippable authored question. Verify the branch and open reviews via [RESUME](../RESUME.md) before continuing.
+Review stale sources and deletion after the local recovery trial. Verify the branch and open reviews via [RESUME](../RESUME.md) before continuing.
 
 ## History
 

@@ -1,5 +1,16 @@
 # Iteration map and next decisions
 
+## 2026-12-18 · Checkpoint management
+
+[Reconciliation and trial](../design/discussions/2026-12-18-checkpoint-management.md) on codex/checkpoint-management.
+Implementation #25 merged. Planning #18 recovered from its parent branch after #17 merged.
+The sample passed 183 cases twice and a four-process walkthrough. Review
+the 30-day reminder, stale nested frames and explicit lifecycle transitions.
+NON_AI only. Keep O17–O20 open.
+
+## Previous baseline
+
+
 Updated: 2026-12-17. This is a planning-to-implementation index, not a committed delivery schedule.
 
 | Stage | State | Evidence / next action |
@@ -11,6 +22,11 @@ Updated: 2026-12-17. This is a planning-to-implementation index, not a committed
 | Future iterations | Unscheduled | Capture/enhancement, richer navigation, guided learning, real vault and integrations remain candidates to evaluate, not approved delivery commitments |
 
 ## Iteration 002 · Implementation #22 and planning #16 merged
+
+[Guided revision](../design/discussions/2026-12-17-guided-revision.md) builds
+on #23 and planning #17. U29/O17 covers one to three voluntary checks,
+immediate self-comparison and explicit pause of open responses. 155 cases passed twice.
+Review refusal on changed sources and manual deletion of named checkpoints.
 
 [Known denial](../design/discussions/2026-12-17-access-denial.md) passed 103 cases.
 [Independent runs and fresh starts](../design/discussions/2026-12-17-source-isolation.md)

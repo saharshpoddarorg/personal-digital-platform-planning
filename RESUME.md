@@ -1,10 +1,35 @@
 # Resume Personal Digital Platform planning
 
+## 2026-12-18 · Checkpoint management
+
+[Implementation #26](https://github.com/saharshpoddarorg/personal-digital-platform/pull/26) · [Planning #19](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/19) · Both target main independently.
+
+[Reconciliation and trial](design/discussions/2026-12-18-checkpoint-management.md) on codex/checkpoint-management.
+Implementation #25 merged. Planning #18 recovered from its parent branch after #17 merged.
+The sample passed 183 cases twice and a four-process walkthrough. Review
+the 30-day reminder, stale nested frames and explicit lifecycle transitions.
+NON_AI only. Keep O17–O20 open.
+
+## Previous baseline
+
+
 In this project, type **Resume**. [Recovery instructions](AGENTS.md#resume-without-prior-chat) cover both repositories and active drafts.
 
-Checked: 2026-12-17. Start with [START-HERE.md](START-HERE.md): repository roles, prior ideas, accepted/provisional choices and next steps.
+Checked: 2026-12-18. Start with [START-HERE.md](START-HERE.md): repository roles, prior ideas, accepted/provisional choices and next steps.
 
 ## Current checkpoint
+
+[Implementation #24](https://github.com/saharshpoddarorg/personal-digital-platform/pull/24) · [Planning #18](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/18)
+
+Review the parent drafts first. Verify the base branch after their merge.
+
+On `codex/guided-revision` above implementation #23 and planning #17.
+[Guided revision](design/discussions/2026-12-17-guided-revision.md) restores
+nested activities across runs with an explicit named pause. 155 cases passed
+twice and two JVMs verified return. Only NON_AI runs. Review changed sources,
+file retention and deletion next. Read the recovery section in the discussion.
+
+### Prior source-isolation trial
 
 [Implementation #23](https://github.com/saharshpoddarorg/personal-digital-platform/pull/23) · [Planning #17](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/17)
 
@@ -13,8 +38,7 @@ Both repositories use `codex/recap-source-isolation` for
 [independent source permissions and fresh starts](design/discussions/2026-12-17-source-isolation.md).
 Both configurations passed 126 cases. Scope is one source per invocation,
 with temporary objective labels. See the [iteration map](reviews/iteration-map.md).
-The O20 suggestion trial supports run-wide dismissal. Review frequency and
-compare a skippable authored question next. Durable recovery and identity remain open.
+The O20 suggestion trial supports run-wide dismissal. Question trial above. Frequency is open. Durable recovery and identity remain open.
 
 ## Baseline before the merges
 
