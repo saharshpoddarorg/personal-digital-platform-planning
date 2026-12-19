@@ -2,18 +2,18 @@
 
 ## 2026-12-20 · Iteration 002 remains in review
 
-[Planning #20](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/20)
-merged at 48b4f9a. [Implementation #30](https://github.com/saharshpoddarorg/personal-digital-platform/pull/30)
-merged at 66259ad after #27–#29. The clean build on main passed 222
-tests. Separate processes verified completion, abandonment, restoring
-the original draft and answer, and deleting the sample save. Only NON_AI
-runs. The walkthrough still needs personal evaluation.
+[Planning #21](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/21)
+merged at `a2074e6`. [Implementation #31](https://github.com/saharshpoddarorg/personal-digital-platform/pull/31)
+merged at `f6270b4`. The post-merge clean build passed 230 tests.
+The [sample recovery prerequisite](../design/discussions/2026-12-19-session-lifecycle.md#checkpoint-availability-after-pr-31)
+matters for the walkthrough. Only NON_AI runs.
 
 **Next** — [compare completion and abandonment](../design/discussions/2026-12-19-session-lifecycle.md#return-after-refactoring--2026-12-20)
-with and without a named save. Decide whether a read-only archive solves
-a separate need. Then review outer return with a stale draft, the 30-day
-reminder and IDE behavior. O17–O20 remain open. No archive, new learning history
-or change to retention policy was approved.
+with and without an earlier save. The mechanics were verified. Personal
+evaluation is pending. Decide whether a read-only archive would serve a
+separate need. Then review outer return with a stale draft, the 30-day
+reminder and IDE behavior. O17–O20 remain open. No new retention,
+archival or learning history policy was approved.
 
 ## Historical baseline
 
