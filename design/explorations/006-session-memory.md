@@ -4,7 +4,7 @@
 See [Decision 004](../decisions/004-workflow-interpretation-and-execution.md) and
 [identity and versions](002-note-identity-and-versioning.md). The first trial used memory only.
 The [merged lifecycle trial](../discussions/2026-12-19-session-lifecycle.md)
-adds named saves and explicit closure. Archive, learning evidence and a
+includes explicit closure and [conditional access to named saves](../discussions/2026-12-19-session-lifecycle.md#checkpoint-availability-after-pr-31). Archive, learning evidence and a
 general engine below remain proposals.
 
 ## How the pieces cooperate
