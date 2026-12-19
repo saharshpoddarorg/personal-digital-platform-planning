@@ -8,7 +8,7 @@ evidence in the implementation repository. Never include credentials or real ses
 
 | Discussion | Outcome | Revisit |
 |---|---|---|
-| [Session lifecycle](2026-12-19-session-lifecycle.md) | Trial | O18–O19 closure and activity return |
+| [Session lifecycle](2026-12-19-session-lifecycle.md) | Merged trial | O18–O19 completion versus archive, stale drafts and outer return |
 | [Checkpoint management](2026-12-18-checkpoint-management.md) | #25 integration and #18 recovery | O17–O19 retention and changed sources |
 | [Guided revision](2026-12-17-guided-revision.md) | Trial | U29, nested study activities, feedback and named recovery across runs |
 | [Independent sources and fresh starts](2026-12-17-source-isolation.md) | Trial | O18–O20, permissions, fresh starts and suggestion dismissal |
