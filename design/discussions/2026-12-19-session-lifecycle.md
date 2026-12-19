@@ -82,3 +82,23 @@ confirms the mechanics with fictional data. The separate completion and
 abandonment runs preserved the same named save byte for byte. Restoring
 it brought back the draft and open response. The next decision is whether
 a learner needs a lasting record of finished work beyond that save.
+
+### Checkpoint availability after PR #31
+
+On 2026-12-20, both default branches contained the expected merges,
+implementation #31 at `f6270b4` and planning #21 at `a2074e6`. No open
+PRs or drafts remained. This reconciliation updates documentation only.
+
+**Verified sample behavior (U32, O19)** — the JVM must provide an
+absolute home path for named saves. With a missing, invalid or relative
+setting, the sample keeps the current exploration in memory. It does
+not write to the working directory instead. Existing files are not
+deleted. See the [implementation checks](https://github.com/saharshpoddarorg/personal-digital-platform/blob/f6270b494172514b7647ac6a8c4d95d2fcf47f62/docs/sessions/2026-12-20-display-labels.md#final-review-before-merge).
+
+For the [comparison](https://github.com/saharshpoddarorg/personal-digital-platform/blob/main/README.md#compare-completion-and-abandonment),
+pause once and confirm that the process exited. Restore the same save
+in two fresh runs. An unavailable save location is a setup problem.
+The decision about a read-only record after completion remains open.
+
+The local reconciliation on `docs/reconcile-pr-31` passed Markdown
+whitespace checks and checks of 77 local links and anchors.
