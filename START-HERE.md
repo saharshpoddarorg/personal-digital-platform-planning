@@ -1,6 +1,6 @@
 # Personal Digital Platform — project and idea map
 
-[Current recovery trial](design/discussions/2026-12-18-checkpoint-management.md) and [latest status](RESUME.md).
+[Current lifecycle review](design/discussions/2026-12-19-session-lifecycle.md) and [latest status](RESUME.md).
 
 In this project, type **Resume**. [Recovery instructions](AGENTS.md#resume-without-prior-chat) cover both repositories and active drafts.
 
@@ -63,11 +63,10 @@ Important detail is also in the [candidate supplement](discovery/candidate-detai
 
 ## What is pending next?
 
-Review [guided revision and nested return](design/discussions/2026-12-17-guided-revision.md) before storing responses.
-
-See the [iteration map](reviews/iteration-map.md) for the merged #22 baseline,
-independent access checks and in-memory fresh starts. IDE launch verification and
-broader durable recovery remain open. [Sample pauses](design/discussions/2026-12-17-guided-revision.md) now work across runs. No full schema or tool trial is required.
+Start with the [lifecycle decision](design/discussions/2026-12-19-session-lifecycle.md#return-after-refactoring--2026-12-20).
+The [iteration map](reviews/iteration-map.md) tracks the merged sample,
+the pending personal walkthrough and the difference between resuming a
+session and retaining evidence of learning.
 
 ## How to recover a specific old idea
 
