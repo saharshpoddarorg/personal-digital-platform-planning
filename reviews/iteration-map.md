@@ -1,5 +1,15 @@
 # Iteration map and next decisions
 
+## 2026-12-19 · Session lifecycle
+
+[Lifecycle trial](../design/discussions/2026-12-19-session-lifecycle.md) on codex/session-lifecycle. Implementation #26 and planning #19 merged.
+189 tests passed twice and three JVMs verified exact return and /outer NAME N.
+Closing requires confirmation and discards live state. Only NON_AI runs.
+Next review archive versus completion, stale drafts and lifecycle UX.
+Personal walkthrough, IDE review and the retention reminder remain open.
+
+## Historical baseline
+
 ## 2026-12-18 · Checkpoint management
 
 [Reconciliation and trial](../design/discussions/2026-12-18-checkpoint-management.md) on codex/checkpoint-management.
