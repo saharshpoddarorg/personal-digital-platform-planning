@@ -1,12 +1,19 @@
 # Iteration map and next decisions
 
-## 2026-12-19 · Session lifecycle
+## 2026-12-20 · Iteration 002 remains in review
 
-[Lifecycle trial](../design/discussions/2026-12-19-session-lifecycle.md) on codex/session-lifecycle. Implementation #26 and planning #19 merged.
-189 tests passed twice and three JVMs verified exact return and /outer NAME N.
-Closing requires confirmation and discards live state. Only NON_AI runs.
-Next review archive versus completion, stale drafts and lifecycle UX.
-Personal walkthrough, IDE review and the retention reminder remain open.
+[Planning #20](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/20)
+merged at 48b4f9a. [Implementation #30](https://github.com/saharshpoddarorg/personal-digital-platform/pull/30)
+merged at 66259ad after #27–#29. The clean build on main passed 222
+tests. Separate processes verified completion, abandonment, restoring
+the original draft and answer, and deleting the sample save. Only NON_AI
+runs. The walkthrough still needs personal evaluation.
+
+**Next** — [compare completion and abandonment](../design/discussions/2026-12-19-session-lifecycle.md#return-after-refactoring--2026-12-20)
+with and without a named save. Decide whether a read-only archive solves
+a separate need. Then review outer return with a stale draft, the 30-day
+reminder and IDE behavior. O17–O20 remain open. No archive, new learning history
+or change to retention policy was approved.
 
 ## Historical baseline
 

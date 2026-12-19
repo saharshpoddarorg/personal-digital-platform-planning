@@ -31,3 +31,54 @@ V1 remains readable and is still written for open-only sets. Completion
 and abandonment differ only in outcome. Review whether completion should
 offer an opt-in archive. The trial keeps previous saves intact. No approval
 for automatic archival, AI execution or learning-evidence retention.
+
+## Return after refactoring · 2026-12-20
+
+Planning #20 merged at 48b4f9a. Implementation #27 delivered this trial.
+[#28](https://github.com/saharshpoddarorg/personal-digital-platform/pull/28)
+and [#29](https://github.com/saharshpoddarorg/personal-digital-platform/pull/29)
+clarified checkpoint compatibility and separated reusable study operations
+from terminal commands. The CLI still controls command entry. The study
+package owns session transitions and recovery. No change to Decision 004
+or approval of the proposed general workflow engine follows from the merge.
+
+**First discussion (U31–U34, O18–O19)** — use the
+[Strategy walkthrough](https://github.com/saharshpoddarorg/personal-digital-platform/blob/main/README.md#compare-completion-and-abandonment).
+Pause with a draft and an answer to an open question. A successful pause
+exits. Restore the same save in two fresh runs. Complete the first and
+abandon the second. Compare what remains after each closure with a run
+where no save was made. Both release the live state. Only the outcome
+distinguishes the closed slots. Earlier saves survive either choice.
+
+| Memory scope | What this example demonstrates | Still open |
+|---|---|---|
+| Session | A named save can restore an interrupted response and draft. | Should a completed session also have a read-only archive? |
+| Learning | Closing a session records no lasting learning evidence. | Which attempts, if any, should count toward future progress? |
+| Knowledge | The draft never edits the source note. | How should a stale draft be reviewed against a new note version? |
+| Preferences | The sample resets suggestions on launch. | When should dismissal persist across sessions? |
+
+See the [four memory scopes](../explorations/006-session-memory.md#how-the-pieces-cooperate).
+A new session with the same objective label has no shared progress record.
+Discuss the expected next-day experience before adding one.
+
+**Recommendation, pending personal review** — keep explicit pause and
+closure. Ask what the learner expects to see tomorrow. If they only need
+to continue, a named save already serves that purpose. If they need to
+look back without resuming, define an opt-in read-only archive, its
+contents and deletion rules before implementing it. Automatic archiving
+would conflate completion with consent to retain answers.
+
+Next compare a changed inner note with a changed draft source. The former
+can allow an outer branch. The latter blocks reuse of the draft. Consider
+a separate review or explicit discard only if this blocks the real task.
+Keep the original save unchanged. Review the 30-day reminder separately
+from deletion, O17 feedback retention and O20 suggestion frequency.
+No new feature, persistence policy or AI execution was authorized.
+
+### Verification after implementation #30
+
+[Implementation evidence](https://github.com/saharshpoddarorg/personal-digital-platform/blob/66259adc70898c2bb4bc03f313fa13f6eb48f914/docs/sessions/2026-12-20-return-to-lifecycle.md#java-review-after-formatting)
+confirms the mechanics with fictional data. The separate completion and
+abandonment runs preserved the same named save byte for byte. Restoring
+it brought back the draft and open response. The next decision is whether
+a learner needs a lasting record of finished work beyond that save.

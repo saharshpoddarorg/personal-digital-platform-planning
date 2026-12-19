@@ -2,7 +2,10 @@
 
 2026-12-16 · Proposed mechanics for the [endorsed direction](../discussions/2026-12-16-sessions.md).
 See [Decision 004](../decisions/004-workflow-interpretation-and-execution.md) and
-[identity and versions](002-note-identity-and-versioning.md). The first trial is in memory.
+[identity and versions](002-note-identity-and-versioning.md). The first trial used memory only.
+The [merged lifecycle trial](../discussions/2026-12-19-session-lifecycle.md)
+adds named saves and explicit closure. Archive, learning evidence and a
+general engine below remain proposals.
 
 ## How the pieces cooperate
 
