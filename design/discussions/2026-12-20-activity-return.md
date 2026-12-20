@@ -286,3 +286,8 @@ are now authorized. Merge and the next architectural change remain separate.
 The publication rerun passed 278 cases twice, the independent study
 build and all ten transcript comparisons. Both versions restored each
 other’s saves. No change to the three-project decision.
+
+[Implementation #37](https://github.com/saharshpoddarorg/personal-digital-platform/pull/37)
+and [planning #27](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/27)
+opened against main. See the current checkpoint for review order.
+Verify both PR states and reconcile the main trees after any merge.

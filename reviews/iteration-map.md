@@ -1,23 +1,37 @@
 # Iteration map and next decisions
 
+## Session activities · 2026-12-20
+
+**In review** — [session validation and engine separation](../design/discussions/2026-12-20-activity-return.md#study-activities-follow-up).
+Invalid slot numbers now reject the whole outcome batch. Confirmed
+restart and closure, objectives, draft changes and refresh use the
+engine. All 278 tests passed twice, along with isolated study, ten
+CLI comparisons and two-way restore. Exhaustive Java switches need
+new cases. The earlier module review below is the merged baseline.
+
+[Implementation #37](https://github.com/saharshpoddarorg/personal-digital-platform/pull/37)
+and [planning #27](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/27)
+are open against main from `refactor/study-activities` in each repository.
+Review the validation fix in `049746d`, engine changes in `69630c8`,
+contract in `0fe4a41` and planning rationale in `a176c2e`.
+
+**Next** — check both PRs and reverify their heads before any separately
+authorized merge. Keep checkpoint dialogue and presenter extraction deferred.
+
 ## Iteration 002 · Refactoring review · 2026-12-20
 
-**In review** — [three Gradle projects](../design/discussions/2026-12-20-activity-return.md#three-gradle-projects--2026-12-20).
+**Merged** — [three Gradle projects](../design/discussions/2026-12-20-activity-return.md#three-gradle-projects--2026-12-20).
 Notes supplies shared contracts, study owns live workflows and app owns
 the executable and local adapters. All 268 tests and compatibility checks
 passed. O12 stays open for wider platform decisions.
 
 [Implementation #36](https://github.com/saharshpoddarorg/personal-digital-platform/pull/36)
 and [planning #26](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/26)
-are open against main on `refactor/gradle-modules` and `docs/gradle-modules`.
-The prior reviews #35 and #25 merged at `0e6dc70` and `c7cb540`.
-The migration is in review. Commits and PRs were authorized. Merge
-requires separate approval.
-
-**Next** — review the Gradle wiring in `9d084be`, the architecture
-inventory in `0386549` and the planning rationale in `697e99c`.
-Check live PR status before acting. IntelliJ import and Windows launch
-remain unverified.
+merged into main at `7794868` and `d472292`. Both trees matched
+the reviewed heads. No open PRs remained at verification. The clean build
+and independent test run matched all 268 cases without skips. Study built
+without app. Five CLI comparisons and two-way recovery passed. GitHub
+reported no CI checks. IntelliJ import and Windows launch remain unverified.
 
 The [responsibility review](../design/discussions/2026-12-20-activity-return.md#responsibility-review--2026-12-20)
 records why note contracts, session state and checkpoint encoding have
