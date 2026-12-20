@@ -1,17 +1,21 @@
 # Current checkpoint
 
-## 2026-12-20 · Activity return
+## Iteration 002 · Refactoring review · 2026-12-20
 
-Draft trial on `codex/activity-return` after 8539a45 and 385b473. Main still ends at 6146bb5 and a160035. Try `/enhance Idea` from a note or revision, `/review`, then `/approve ID` or `/reject ID`. Only an explicit `/apply ID` publishes a private Markdown copy. Editing clears the decision. Source files stay unchanged.
-Use `/pause NAME` and `/restore NAME` across runs, `/resume` for a suspended question and `/enhance` for the proposal. Only NON_AI executes. Java 25 passed 250 tests twice, including simulated CRLF. Six packaged runs checked restart, exact copy bytes and both AI refusals.
-Next review the copy and return flow together. Decide how to reconcile source drift and retain decision history. Archive and personal closure review remain open. No merge requested.
+[Implementation #33](https://github.com/saharshpoddarorg/personal-digital-platform/pull/33)
+merged at `28ac698` and [planning #23](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/23)
+merged at `7388853`. The [activity trial](../design/discussions/2026-12-20-activity-return.md#refactoring-review)
+is on main. [Implementation #34](https://github.com/saharshpoddarorg/personal-digital-platform/pull/34)
+is open against main on `refactor/recap-study-review`. The
+[implementation handoff](https://github.com/saharshpoddarorg/personal-digital-platform/blob/refactor/recap-study-review/docs/work/current.md)
+records 267 passing tests at `1a0a668`, including exact v1–v4 checkpoint fixtures.
+This planning handoff is on `docs/recap-study-handoff`. No merge authorized.
 
-[Implementation #33](https://github.com/saharshpoddarorg/personal-digital-platform/pull/33) · [Planning #23](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/23)
-
-[Activity trial](../design/discussions/2026-12-20-activity-return.md) on codex/activity-return. Implementation through #32 and planning through #22 merged.
-Integrated 6146bb5 and repaired four runtime validation failures. 234 tests passed twice.
-Try /resume N for direct revision return or /outer NAME N without-draft for a separate branch.
-Only NON_AI runs. Personal closure review remains open. Review archive needs before changing retention.
+**Next** — review the caller obligations for annotated Java arguments,
+checkpoint writer lifetime and parser inputs. Then try `/review`, pause,
+restore and return to the question with `/resume`. Only an explicit
+`/apply ID` creates a copy. Source drift and decision history (O04),
+personal closure and archive review (O18–O19) remain open. Only NON_AI runs.
 
 ## Earlier review
 

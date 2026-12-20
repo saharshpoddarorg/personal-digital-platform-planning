@@ -1,6 +1,6 @@
 # Personal Digital Platform — project and idea map
 
-[Current lifecycle review](design/discussions/2026-12-19-session-lifecycle.md) and [latest status](RESUME.md).
+[Activity return and refactoring review](design/discussions/2026-12-20-activity-return.md#refactoring-review), [lifecycle review](design/discussions/2026-12-19-session-lifecycle.md) and [latest status](RESUME.md).
 
 In this project, type **Resume**. [Recovery instructions](AGENTS.md#resume-without-prior-chat) cover both repositories and active drafts.
 
