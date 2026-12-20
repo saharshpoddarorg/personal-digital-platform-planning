@@ -1,5 +1,14 @@
 # Iteration map and next decisions
 
+## 2026-12-20 · Activity return
+
+[Activity trial](../design/discussions/2026-12-20-activity-return.md) on codex/activity-return. Implementation through #32 and planning through #22 merged.
+Integrated 6146bb5 and repaired four runtime validation failures. 234 tests passed twice.
+Try /resume N for direct revision return or /outer NAME N without-draft for a separate branch.
+Only NON_AI runs. Personal closure review remains open. Review archive needs before changing retention.
+
+## Earlier review
+
 ## 2026-12-20 · Iteration 002 remains in review
 
 [Planning #21](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/21)
