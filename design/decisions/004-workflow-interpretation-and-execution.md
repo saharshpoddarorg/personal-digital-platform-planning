@@ -57,7 +57,9 @@ The [activity return review](../discussions/2026-12-20-activity-return.md#refact
 tracks the sample CLI and study engine separation. The Java caller contract
 applies to this experiment. The conceptual decision and open integration
 choices remain unchanged. The [package review for #35](../discussions/2026-12-20-activity-return.md#responsibility-review--2026-12-20)
-checks these boundaries within one Java build. It leaves O12 open.
+checks these boundaries within one Java build. The [hybrid audit](../discussions/2026-12-20-activity-return.md#hybrid-architecture-audit--2026-12-20)
+shows the engine can compile without storage and terminal adapters. The
+[Gradle migration](../discussions/2026-12-20-activity-return.md#three-gradle-projects--2026-12-20) leaves O12 open and does not change this decision.
 
 ## Traceability
 

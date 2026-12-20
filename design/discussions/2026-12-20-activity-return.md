@@ -150,3 +150,87 @@ with main at 44d5ebf, all 267 existing tests remain and the new case
 checks reading when neither writer is available. The new public session
 methods expect validated state. Prefer the checkpoint service for recovery.
 Review those access changes and the Java names before any merge.
+
+### Contract compilation · 2026-12-20
+
+O12 remains open. A separate interfaces_src tree could mean another
+folder in main or a separate compilation. Its name alone cannot tell
+us which. A temporary Java 25 experiment compiled the recap workflow
+and Markdown reader independently against shared note contracts,
+including value types, access failures and validation. The adapter
+also needed its insertion helper. This covers the read path only.
+Proposed for now: keep one Gradle project. Revisit when an independent
+consumer needs a smaller classpath or the build must enforce isolation.
+Prefer cohesive library boundaries and one owner for each Java package.
+No module decision or change to Decision 004.
+
+The user clarified that the example uses separate interface, framework
+and logic modules. Factories supply implementations, but their location,
+registration mechanism and artifact boundaries are unknown. A likely
+pattern is shared contracts with external wiring. The sample already
+does this with constructor injection. Mirrored packages are optional.
+Prefer a narrow capability contract over a single dependency shared by
+unrelated consumers. Revisit O12 if a specific forbidden dependency
+must fail compilation. Both baseline PRs have merged.
+
+**Proposed hybrid, 2026-12-20.** Keep one Gradle project and organize
+by capability. A global API would expose unrelated contracts. Splitting
+every capability into API and implementation artifacts would create
+maintenance work without a consumer for each artifact. Extract a small
+contract only when a consumer needs independent compilation. Keep
+concrete assembly in the application. The read-path probe supports this
+for note lookup. StudyCheckpoints still constructs StudyFileStore directly.
+Revisit that dependency if storage-independent study code becomes a goal.
+No build or implementation change was requested.
+
+### Hybrid architecture audit · 2026-12-20
+
+Hybrid direction selected for analysis. Decide the actual module proposal
+using evidence across the whole sample, including tests. Compare shared
+contracts, capability modules and simpler alternatives. No implementation,
+publication, module count or deployment choice approved. O12 stays open.
+
+**Recommendation after verification.** Use notes, study and app as the
+first proposed Gradle projects. The shared contracts and external object
+creation preserve the useful dependency direction of a layered approach.
+Keep reading interfaces, values, access errors and text helpers in notes.
+A global interfaces module would need the study model and source service
+through EnhancementTarget. Per-capability API pairs would expose much of
+study without a second release consumer. The existing application can
+assemble the concrete implementations without a service registry.
+
+Tested the unchanged Java sources on isolated classpaths. All 268 cases
+passed on the baseline and in both the three- and six-group experiments.
+The smaller design keeps CLI and local storage off the engine classpath.
+Later split files, markdown and checkpoints from app if a second client
+needs a single adapter or sibling isolation becomes a requirement. Keep
+the real-storage engine integration test in app. Five CLI transcripts
+and two-way exchange of reviewed saves agreed with the baseline. No
+Gradle subproject or distribution migration was tested. The implementation
+checkout holds the source-linked review in docs/architecture/module-review.md,
+class-inventory.md and class-dependencies.md. See Decision 004 and O12.
+First unfinished action is a separate decision to approve or defer the
+three-project migration. No deployment or publishing change is implied.
+
+### Three Gradle projects · 2026-12-20
+
+The user authorized local implementation and regression review of the
+three-project recommendation. Keep one application, delegate note
+access through contracts and isolate the live engine from storage.
+Further adapter separation remains deferred. Publication was initially deferred.
+
+**Verified locally.** Gradle 9.9.4 and Java 25 passed after each move.
+The clean build retained all 268 baseline identities across notes (7),
+study (28) and app (233). The engine builds without app. Real-storage
+integration stays in app. Five installed-command scenarios and two-way
+reviewed draft restoration matched main. Select the owning project for
+filtered tests because Gradle checks each selected suite for matches.
+See implementation docs/sessions/2026-12-20-gradle-modules.md for
+reproduction and limits.
+
+**Publication follow-up.** The user authorized commits and PRs in both
+repositories for this migration. Merge requires separate authorization.
+
+The final review repeated the clean build, all 268 cases, five CLI
+comparisons and two-way draft restore successfully. Only the source
+locations changed across the 179 Java files.
