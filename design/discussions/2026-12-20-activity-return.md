@@ -114,3 +114,39 @@ blank content and both valid closure outcomes. This is an implementation
 choice, with no new retention, publication or learning-history policy.
 Review direct writer and parser preconditions before using these helpers
 outside the sample. O04 and O18–O19 remain open.
+
+### Top-level Java types · 2026-12-20
+
+The requested follow-up to #34 replaces nested Java types with named
+contracts and variants grouped by responsibility. Distinguish the CLI
+command from the study activity and its result even when all three
+describe lookup. Keep sealed variants together. Duplicate aliases would
+complicate exhaustive switches. Consumers will need new imports and a
+rebuild. Decision 004 and O04, O18 and O19 retain their current scope.
+The user asked to rename generic types as needed. LookupCommand,
+LookupActivity and LookupTransition now name distinct roles. Locally
+verified all 267 tests including checkpoint fixtures and a pause and
+restore in separate JVMs. No product decision changed. Next review
+the names before publishing with authorization.
+
+### Responsibility review · 2026-12-20
+
+Implementation #34 and planning #24 merged before local package work.
+Following the verified extraction, review the whole application by behavior.
+A terminal asks for a save. Sample wiring chooses the destination, the
+checkpoint service verifies live material and the codec handles bytes.
+Preserve Decision 004 and the unresolved O04 and O18–O19 product questions.
+The local Java trial groups conversation, grammar and terminal output
+separately from retained state, navigation, authorization and persistence.
+Keeping execution modes with the dispatcher caused a cycle through its
+result types. Shared workflow contracts remove that cycle. A single Gradle
+project still suffices. Keep O12 open. There is no new module decision.
+The sample now resolves a single optional destination for both writers
+and continues to serve notes without a usable home. Verified 268 tests,
+six matching CLI scenarios, two-way checkpoint exchange and no compiled
+package cycles. [Implementation PR #35](https://github.com/saharshpoddarorg/personal-digital-platform/pull/35)
+contains the migration guide and the verified code at 7a747c1. Compared
+with main at 44d5ebf, all 267 existing tests remain and the new case
+checks reading when neither writer is available. The new public session
+methods expect validated state. Prefer the checkpoint service for recovery.
+Review those access changes and the Java names before any merge.
