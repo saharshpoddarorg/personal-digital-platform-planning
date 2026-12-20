@@ -95,3 +95,22 @@ The CLI transition handler restored the green 244-test baseline. Sample publicat
 250 tests passed on Java 25 with normal and simulated CRLF separators. Six isolated JVM invocations exercised review, restore, approve, switch, restore, apply, resume question two, restore the applied state and reject both unavailable modes. Verified the exact copy bytes, 0600 permissions and unchanged original. No real user note or vault was used.
 
 Try rejection then edit. The earlier ID cannot authorize that edit. A previous save is an independent snapshot and can still contain its original decision. No global revocation ledger exists. Copies outlive saves and require separate deletion. Revisit conflict handling, feedback history and copy management before wider use.
+
+## Refactoring review
+
+2026-12-20 · Implementation #33 and planning #23 merged. The earlier draft
+labels and verification steps describe the path to that baseline. The
+[implementation review](https://github.com/saharshpoddarorg/personal-digital-platform/pull/34)
+separates parsing, study actions, Markdown insertion and checkpoint encoding.
+The writer and reader each own one payload. Shared layout rules preserve
+the version chosen for an inactive reviewed draft. Keep the serializer as
+the reusable Java entry point. This illustrates Decision 004 without
+selecting a remote API or changing the accepted product direction.
+
+For this Java refactoring the user chose compile-time non-null contracts
+over explicit runtime guards and null-exception tests. A caller violating
+the closure contract can discard active work. Domain checks still cover
+blank content and both valid closure outcomes. This is an implementation
+choice, with no new retention, publication or learning-history policy.
+Review direct writer and parser preconditions before using these helpers
+outside the sample. O04 and O18–O19 remain open.

@@ -51,6 +51,13 @@ The user prefers complete non-AI workflows where possible but remains unsure of 
 - Request schema, source/version references, validation, ambiguity handling, output presentation, error/partial-result handling, cancellation, privacy/cost limits and fallback behavior remain unselected.
 - Language/runtime, Java libraries, modules, deployment and provider choices remain open. Java familiarity is a decision input, not an approved Java-only architecture.
 
+## Implementation evidence · 2026-12-20
+
+The [activity return review](../discussions/2026-12-20-activity-return.md#refactoring-review)
+tracks the sample CLI and study engine separation. The Java caller contract
+applies to this experiment. The conceptual decision and open integration
+choices remain unchanged.
+
 ## Traceability
 
 Requirements U02, U05, U12 and U24–U28; inventory K10–K11, L01–L04, E01/E04/E16 and historical alternatives H01–H03.
