@@ -291,3 +291,28 @@ other’s saves. No change to the three-project decision.
 and [planning #27](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/27)
 opened against main. See the current checkpoint for review order.
 Verify both PR states and reconcile the main trees after any merge.
+
+### CLI checkpoint and presentation separation
+
+Implementation #37 and planning #27 merged at 7b906dd and 701fed0.
+Both main trees matched the reviewed heads. The user authorized local
+extraction of checkpoint commands and transition presentation. Keep
+the restore window in the loop, binding in ExplorationCommands, and
+verification in StudyCheckpoints. Pass current sessions into pause so
+a restored answer survives another save. A run-scoped presenter handles
+snapshot notices and suggestions without retaining a mutable session set.
+The focused tests passed before each move. All 280 cases passed after
+both. No module change was needed.
+
+**Verified locally.** Clean build and separate rerun each passed all
+280 cases, retaining all 278 originals. Fifteen CLI comparisons and
+two-way recovery matched the merged implementation. Recovery management
+left identical save files. The presenter reuses revision notices in cli.
+Keeping it there avoids making cli.output depend on the command layer.
+See implementation docs/sessions/2026-12-20-cli-presentation.md.
+
+**Publication review.** Commits and PRs are authorized for both
+repositories. Merge and further architectural changes remain separate.
+The publication review repeated the full suite twice and verified the
+two intermediate code states independently. All four runs passed 280
+cases. Fifteen CLI scenarios and two-way save comparisons passed again.

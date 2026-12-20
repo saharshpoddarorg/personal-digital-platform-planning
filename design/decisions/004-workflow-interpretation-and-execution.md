@@ -65,6 +65,10 @@ The [session activities follow-up](../discussions/2026-12-20-activity-return.md#
 moves confirmed mutations and refresh through the same engine in the
 Java trial. A client still owns confirmation and presentation.
 
+The [CLI follow-up](../discussions/2026-12-20-activity-return.md#cli-checkpoint-and-presentation-separation)
+keeps checkpoint dialogue and transition presentation in app. The engine
+continues to execute activities independently of terminal output.
+
 ## Traceability
 
 Requirements U02, U05, U12 and U24–U28; inventory K10–K11, L01–L04, E01/E04/E16 and historical alternatives H01–H03.
