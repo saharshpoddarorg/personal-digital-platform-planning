@@ -2,16 +2,22 @@
 
 ## Iteration 002 · Refactoring review · 2026-12-20
 
-[Implementation #35](https://github.com/saharshpoddarorg/personal-digital-platform/pull/35)
-and [planning #25](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/25)
-are open against their respective `main` branches. The review branches
-are `refactor/study-package-boundaries` and `docs/study-package-boundaries`.
-The preceding implementation #34 and planning #24 merged at `44d5ebf`
-and `35c25e4`. The package changes remain under review.
+**In review** — [three Gradle projects](../design/discussions/2026-12-20-activity-return.md#three-gradle-projects--2026-12-20).
+Notes supplies shared contracts, study owns live workflows and app owns
+the executable and local adapters. All 268 tests and compatibility checks
+passed. O12 stays open for wider platform decisions.
 
-**Next** — review the [Java migration guide](https://github.com/saharshpoddarorg/personal-digital-platform/blob/386bc8dd4c4db74ab2ec2fd60426398846a4c2f7/README.md#updating-java-imports)
-and the public methods for installing validated session state. Neither
-PR is authorized for merge.
+[Implementation #36](https://github.com/saharshpoddarorg/personal-digital-platform/pull/36)
+and [planning #26](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/26)
+are open against main on `refactor/gradle-modules` and `docs/gradle-modules`.
+The prior reviews #35 and #25 merged at `0e6dc70` and `c7cb540`.
+The migration is in review. Commits and PRs were authorized. Merge
+requires separate approval.
+
+**Next** — review the Gradle wiring in `9d084be`, the architecture
+inventory in `0386549` and the planning rationale in `697e99c`.
+Check live PR status before acting. IntelliJ import and Windows launch
+remain unverified.
 
 The [responsibility review](../design/discussions/2026-12-20-activity-return.md#responsibility-review--2026-12-20)
 records why note contracts, session state and checkpoint encoding have

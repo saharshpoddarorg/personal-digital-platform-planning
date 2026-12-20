@@ -234,3 +234,10 @@ repositories for this migration. Merge requires separate authorization.
 The final review repeated the clean build, all 268 cases, five CLI
 comparisons and two-way draft restore successfully. Only the source
 locations changed across the 179 Java files.
+
+[Implementation #36](https://github.com/saharshpoddarorg/personal-digital-platform/pull/36)
+and [planning #26](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/26)
+were opened against main. Commit `9d084be` contains the build and moves,
+`0386549` the implementation guides and `697e99c` the planning rationale.
+Review both branches before any separately authorized merge. Reconcile
+the main trees and restart records after a change in PR status.
