@@ -9,7 +9,8 @@ is on main. [Implementation #34](https://github.com/saharshpoddarorg/personal-di
 is open against main on `refactor/recap-study-review`. The
 [implementation handoff](https://github.com/saharshpoddarorg/personal-digital-platform/blob/refactor/recap-study-review/docs/work/current.md)
 records 267 passing tests at `1a0a668`, including exact v1–v4 checkpoint fixtures.
-This planning handoff is on `docs/recap-study-handoff`. No merge authorized.
+[Planning PR #24](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/24)
+is open against `main` from `docs/recap-study-handoff`. No merge authorized.
 
 **Next** — review the caller obligations for annotated Java arguments,
 checkpoint writer lifetime and parser inputs. Then try `/review`, pause,
