@@ -8,7 +8,8 @@ evidence in the implementation repository. Never include credentials or real ses
 
 | Discussion | Outcome | Revisit |
 |---|---|---|
-| [Hybrid architecture audit](2026-12-20-activity-return.md#hybrid-architecture-audit--2026-12-20) | [Three Gradle projects](2026-12-20-activity-return.md#three-gradle-projects--2026-12-20) verified locally | O12 and Decision 004. Further separation deferred |
+| [Session activities](2026-12-20-activity-return.md#study-activities-follow-up) | Session invariant fix and engine separation verified | Decision 004 and client responsibilities |
+| [Hybrid architecture audit](2026-12-20-activity-return.md#hybrid-architecture-audit--2026-12-20) | [Three Gradle projects](2026-12-20-activity-return.md#three-gradle-projects--2026-12-20) merged. [Follow-up](2026-12-20-activity-return.md#post-merge-architecture-review) | O12 and Decision 004. Further separation deferred |
 | [Activity return](2026-12-20-activity-return.md#refactoring-review) | Merged trial and #34 refactoring, [responsibility review for #35](2026-12-20-activity-return.md#responsibility-review--2026-12-20) | Decision 004 shared engine, O04 and O18–O19 cross-session resume, detached drafts and version-specific enhancement approval |
 | [Session lifecycle](2026-12-19-session-lifecycle.md) | Merged trial | O18–O19 completion versus archive, stale drafts and outer return |
 | [Checkpoint management](2026-12-18-checkpoint-management.md) | #25 integration and #18 recovery | O17–O19 retention and changed sources |

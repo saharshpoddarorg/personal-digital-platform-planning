@@ -61,6 +61,10 @@ checks these boundaries within one Java build. The [hybrid audit](../discussions
 shows the engine can compile without storage and terminal adapters. The
 [Gradle migration](../discussions/2026-12-20-activity-return.md#three-gradle-projects--2026-12-20) leaves O12 open and does not change this decision.
 
+The [session activities follow-up](../discussions/2026-12-20-activity-return.md#study-activities-follow-up)
+moves confirmed mutations and refresh through the same engine in the
+Java trial. A client still owns confirmation and presentation.
+
 ## Traceability
 
 Requirements U02, U05, U12 and U24–U28; inventory K10–K11, L01–L04, E01/E04/E16 and historical alternatives H01–H03.

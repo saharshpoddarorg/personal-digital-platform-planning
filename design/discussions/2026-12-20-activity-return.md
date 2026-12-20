@@ -241,3 +241,53 @@ were opened against main. Commit `9d084be` contains the build and moves,
 `0386549` the implementation guides and `697e99c` the planning rationale.
 Review both branches before any separately authorized merge. Reconcile
 the main trees and restart records after a change in PR status.
+
+### Post-merge architecture review
+
+On 2026-12-20 both PRs merged. Implementation main at `7794868` and
+planning main at `d472292` matched the reviewed trees. Two full runs
+matched 268 tests each. Isolated study build, launcher parity and
+cross-version restore passed. No remaining PRs at verification.
+
+**Proposed.** Protect the active session invariant inside study first.
+A standalone Java caller recorded a completed outcome for a future slot
+and then activated that slot by creating the next session. The file
+reader already constrains numbers to existing slots. Add a failing
+study test first and require atomic validation. Then consider routing
+confirmed restart through the engine, separating checkpoint dialogue
+inside app and adding automated build checks. Leave O12 open. Extra
+modules would not prevent invalid session state. See the implementation
+session 2026-12-20-gradle-modules.md for the example and acceptance checks.
+No implementation or follow-up publication authorized.
+
+### Study activities follow-up
+
+Steps 1 and 2 authorized locally. Validate session outcomes as a unit,
+then route session mutations and refresh through the study engine. Keep
+confirmation and rendering in the client. Verify against merged #36.
+Additional modules and publication were initially deferred.
+
+**Implementation review.** Baseline 7794868 reproduced the invalid zero
+and future slot cases. The study layer now checks all slots before applying
+any outcome. Confirmed restart, closure, objective changes, draft start
+and discard, and refresh share the engine's access and mode checks.
+The client retains preview, confirmation, read-only display and checkpoint
+binding. This preserves a single decision about each mutation for future
+clients without promising an external service API. Exhaustive Java clients
+need new activity and transition cases.
+
+The full suite grew from 268 to 278 passing cases, with all originals
+retained. Isolated study build, ten CLI comparisons, byte-identical
+session saves and two-way restore passed. See implementation
+docs/sessions/2026-12-20-study-activities.md.
+
+**Publication review.** Commits and PRs for the verified session work
+are now authorized. Merge and the next architectural change remain separate.
+The publication rerun passed 278 cases twice, the independent study
+build and all ten transcript comparisons. Both versions restored each
+other’s saves. No change to the three-project decision.
+
+[Implementation #37](https://github.com/saharshpoddarorg/personal-digital-platform/pull/37)
+and [planning #27](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/27)
+opened against main. See the current checkpoint for review order.
+Verify both PR states and reconcile the main trees after any merge.
