@@ -2,8 +2,9 @@
 
 ## 2026-12-20 · Activity return
 
-Shared workflow engine trial verified with 238 tests twice and four JVMs.
-Next review draft enhancement as a candidate activity. No archive decision yet.
+Note enhancement now runs through the shared engine on this draft branch. From a note or revision try `/enhance Idea`, `/edit Revised idea`, `/pause preview`. In a fresh exploration use `/restore preview`, then `/resume` for a suspended question and `/enhance` to reopen the proposal. Use a fresh save name. Only NON_AI executes. Notes remain unchanged.
+Java 25 passed 244 tests twice, including simulated CRLF. Four packaged processes checked restart and both AI refusals.
+Next review the comparison and return flow together. Decide how to display source drift before considering approval of a specific edit. Archive and personal closure review remain open.
 
 [Activity trial](../design/discussions/2026-12-20-activity-return.md) on codex/activity-return. Implementation through #32 and planning through #22 merged.
 Integrated 6146bb5 and repaired four runtime validation failures. 234 tests passed twice.
