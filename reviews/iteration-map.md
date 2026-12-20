@@ -2,6 +2,9 @@
 
 ## 2026-12-20 · Activity return
 
+Shared workflow engine trial verified with 238 tests twice and four JVMs.
+Next review draft enhancement as a candidate activity. No archive decision yet.
+
 [Activity trial](../design/discussions/2026-12-20-activity-return.md) on codex/activity-return. Implementation through #32 and planning through #22 merged.
 Integrated 6146bb5 and repaired four runtime validation failures. 234 tests passed twice.
 Try /resume N for direct revision return or /outer NAME N without-draft for a separate branch.
