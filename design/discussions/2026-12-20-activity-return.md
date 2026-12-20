@@ -316,3 +316,8 @@ repositories. Merge and further architectural changes remain separate.
 The publication review repeated the full suite twice and verified the
 two intermediate code states independently. All four runs passed 280
 cases. Fifteen CLI scenarios and two-way save comparisons passed again.
+
+[Implementation #38](https://github.com/saharshpoddarorg/personal-digital-platform/pull/38)
+and [planning #28](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/28)
+opened against main. See the current checkpoint for review order.
+Reconcile the main trees and restart records after any merge.
