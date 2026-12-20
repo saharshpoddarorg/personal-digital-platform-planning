@@ -2,17 +2,25 @@
 
 ## Iteration 002 · Refactoring review · 2026-12-20
 
-[Implementation #33](https://github.com/saharshpoddarorg/personal-digital-platform/pull/33)
-merged at `28ac698` and [planning #23](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/23)
-merged at `7388853`. The [activity trial](design/discussions/2026-12-20-activity-return.md#refactoring-review)
-is on main. [Implementation #34](https://github.com/saharshpoddarorg/personal-digital-platform/pull/34)
-is open against main on `refactor/recap-study-review`. The
-[implementation handoff](https://github.com/saharshpoddarorg/personal-digital-platform/blob/refactor/recap-study-review/docs/work/current.md)
-records 267 passing tests at `1a0a668`, including exact v1–v4 checkpoint fixtures.
-[Planning PR #24](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/24)
-is open against `main` from `docs/recap-study-handoff`. No merge authorized.
+[Implementation #35](https://github.com/saharshpoddarorg/personal-digital-platform/pull/35)
+and [planning #25](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/25)
+are open against their respective `main` branches. The review branches
+are `refactor/study-package-boundaries` and `docs/study-package-boundaries`.
+The preceding implementation #34 and planning #24 merged at `44d5ebf`
+and `35c25e4`. The package changes remain under review.
 
-**Next** — review the caller obligations for annotated Java arguments,
+**Next** — review the [Java migration guide](https://github.com/saharshpoddarorg/personal-digital-platform/blob/386bc8dd4c4db74ab2ec2fd60426398846a4c2f7/README.md#updating-java-imports)
+and the public methods for installing validated session state. Neither
+PR is authorized for merge.
+
+The [responsibility review](design/discussions/2026-12-20-activity-return.md#responsibility-review--2026-12-20)
+records why note contracts, session state and checkpoint encoding have
+separate owners. The implementation build at `7a747c1` passed all 268
+tests without skips, including every case on main. Six CLI transcripts
+matched, reviewed drafts restored in both directions and compiled
+dependencies were acyclic. This is evidence for the Java trial. O12 remains open.
+
+**Deferred** — review the caller obligations for annotated Java arguments,
 checkpoint writer lifetime and parser inputs. Then try `/review`, pause,
 restore and return to the question with `/resume`. Only an explicit
 `/apply ID` creates a copy. Source drift and decision history (O04),
