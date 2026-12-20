@@ -56,7 +56,8 @@ The user prefers complete non-AI workflows where possible but remains unsure of 
 The [activity return review](../discussions/2026-12-20-activity-return.md#refactoring-review)
 tracks the sample CLI and study engine separation. The Java caller contract
 applies to this experiment. The conceptual decision and open integration
-choices remain unchanged.
+choices remain unchanged. The [package review for #35](../discussions/2026-12-20-activity-return.md#responsibility-review--2026-12-20)
+checks these boundaries within one Java build. It leaves O12 open.
 
 ## Traceability
 
