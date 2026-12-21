@@ -58,4 +58,6 @@ The original decision on annotation-only null contracts stands.
 Clean build passed 293 tests, isolated study build, package checks and
 installed sample. Two deliberate dependency violations failed as expected.
 The earlier review was a baseline. The publication review repeated all 293 tests and both launcher probes.
-Windows, IDE and hosted Linux remain unverified locally.
+[Linux verification](https://github.com/saharshpoddarorg/personal-digital-platform/actions/runs/50734897196) passed on implementation 4f36e87 after a Maven Central 429 on
+the initial attempt. No dependency changes were needed. Windows and
+IntelliJ remain unverified.
