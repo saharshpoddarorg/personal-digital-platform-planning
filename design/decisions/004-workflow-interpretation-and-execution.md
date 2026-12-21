@@ -69,6 +69,10 @@ The [CLI follow-up](../discussions/2026-12-20-activity-return.md#cli-checkpoint-
 keeps checkpoint dialogue and transition presentation in app. The engine
 continues to execute activities independently of terminal output.
 
+## Local follow-up
+
+[Session capacity and recovery](../discussions/2026-12-21-architecture-review.md#work-stack) passed local checks. The accepted decision is unchanged.
+
 ## Traceability
 
 Requirements U02, U05, U12 and U24–U28; inventory K10–K11, L01–L04, E01/E04/E16 and historical alternatives H01–H03.
