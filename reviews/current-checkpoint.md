@@ -2,6 +2,11 @@
 
 [Return here first](../RESUME.md) · [Project and idea map](../START-HERE.md) · [Iteration map](iteration-map.md) · [Open questions](open-questions.md)
 
+[Implementation #42](https://github.com/saharshpoddarorg/personal-digital-platform/pull/42)
+and [planning #32](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/32) opened from
+`docs/architecture-after-41` against main on 2026-12-21.
+Check the live PRs before starting new work.
+
 ## What is live
 
 Implementation #41 and planning #31 merged at 71742ca and c98e9dc.
@@ -59,5 +64,5 @@ and [O01–O20](open-questions.md) for the authoritative wording and status.
 - G01–G08 and G11. The user requested a one-phrase long-break handoff.
   **PDP logout** updates both records and **Resume** recovers their state.
   This workflow preserves decisions and pointers without assuming chat access.
-- [Earlier checkpoint](https://github.com/saharshpoddarorg/personal-digital-platform-planning/blob/c98e9dc/reviews/current-checkpoint.md)
+- [Earlier checkpoint](https://github.com/saharshpoddarorg/personal-digital-platform-planning/blob/c98e9dcae927f8357b487e4bc1012a2ab78d0aa5/reviews/current-checkpoint.md)
   retains historical evidence and superseded next steps.

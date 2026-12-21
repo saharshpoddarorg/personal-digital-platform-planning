@@ -270,3 +270,8 @@ questions to examples. Verified all 35 requirements, 20 open questions
 and 62 capability IDs against their owning tables. No automatic promotion
 of candidate ideas. Personal closure evaluation and the next implementation
 decision remain outstanding. Earlier detailed handoffs are pinned in Git.
+
+[Implementation #42](https://github.com/saharshpoddarorg/personal-digital-platform/pull/42)
+and [planning #32](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/32) opened from
+`docs/architecture-after-41` against main on 2026-12-21.
+The first return action is to reconcile these PRs. Merge requires separate authorization.
