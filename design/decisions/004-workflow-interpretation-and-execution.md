@@ -72,7 +72,7 @@ continues to execute activities independently of terminal output.
 ## Merged follow-up
 
 [Session capacity and recovery](../discussions/2026-12-21-architecture-review.md#work-stack) merged in #39 and #29. The accepted decision is unchanged.
-[Build and pause changes](../discussions/2026-12-21-architecture-review.md#checkpoint-and-build-follow-up) passed local verification. Merge remains pending.
+[Build and pause changes](../discussions/2026-12-21-architecture-review.md#checkpoint-and-build-follow-up) merged in #40 and #30. [Local recovery and build changes](../discussions/2026-12-21-architecture-review.md#local-implementation-and-walkthrough) leave this decision unchanged.
 
 ## Traceability
 

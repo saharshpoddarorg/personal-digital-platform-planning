@@ -116,20 +116,99 @@ docs/architecture/work-stack.md.
   disposable copies. No separate dependency repository is needed today.
 - Both clean and offline builds passed 298 tests. Hosted CI for this work,
   Windows and IDE verification were pending at the local checkpoint.
-  Publication was subsequently authorized. Review both PRs and the latest
-  CI result before a separately authorized merge. The lifecycle walkthrough
+  Publication was subsequently authorized. Review and merge followed
+  with separate authorization. The lifecycle walkthrough
   remains independent.
 
-## Published review branches
+## Published review branches (historical)
 
 [Implementation #40](https://github.com/saharshpoddarorg/personal-digital-platform/pull/40)
 and [planning #30](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/30)
 opened against main from `docs/post-merge-architecture-39`. The committed
-implementation archive also passed 298 tests. The next action is to
-review both PRs and check the latest implementation CI before any
-separately authorized merge. No architecture work started beyond this scope.
+implementation archive also passed 298 tests. Both PRs were subsequently
+reviewed and merged as recorded below.
 
 [Hosted Linux verification](https://github.com/saharshpoddarorg/personal-digital-platform/actions/runs/50755179191) passed on
 implementation 0336ac0, including wrapper checks, standalone study,
 the full build, offline rebuild and installed launcher. This handoff
 update changes documentation only. Windows and IntelliJ remain unverified.
+
+## Review outcome
+
+Implementation #40 merged at 0259c01 and planning #30 at bc4b1c2.
+The reviewed trees matched both main branches. The final Linux check and
+all 298 local tests passed. The review follows below.
+
+## After the merge
+
+[Main CI](https://github.com/saharshpoddarorg/personal-digital-platform/actions/runs/50756710441)
+passed. The dependency review of 170 production and 25 test files found
+no reverse module edges. Keep three projects for this trial (O12).
+Decision 004 remains unchanged. The following are proposals, in order.
+
+1. O19. A note opened then popped still contributes a title to history.
+   Changing it after the pause lookup allowed publication but broke immediate
+   restore. Recheck titles at the final boundary, including inactive sessions.
+   Prove that a changed body alone remains acceptable for history, while
+   full retained views still require exact matches. Seek approval for this first.
+2. O18 and O19. After restoring 1,024 visits, one more search followed
+   by Back blocked pause of an unrelated sibling. Consider refusing new
+   visits before mutation for checkpoint-enabled runs. Preserve Back, editing,
+   switching and memory-only use. A notice alone leaves recovery blocked.
+3. O19. Twenty popped searches caused twenty searches on each of pause and
+   restore. Decide whether historical search execution is required for access
+   validation before optimizing. Preserve current-view checks.
+4. O12. Separate preparation of new dependency metadata from the full build
+   so independent digest review can precede execution of changed libraries.
+5. O18 and O19. Personal closure and archive evaluation remains outstanding.
+   Keep stable slots and avoid implicit pruning.
+
+The original review preceded implementation approval. See the subsequent
+walkthrough and verification below.
+
+Local handoff verification passed across both repositories. Checked 314
+relative links in 13 Markdown files and reviewed whitespace changes.
+
+## Dependency ownership
+
+O12, proposed 2026-12-21. The user wants a clear home for third-party
+dependencies and idempotent upgrades, drawing on a corporate infrastructure
+module. Keep shared build policy, version selection and verification central.
+Declare each dependency where it is consumed. Keep SDKMAN local and the
+wrapper in Git. Defer a runtime infrastructure module until a concrete
+adapter needs independent reuse, and a shared build repository until
+independent builds need the same policy. Decision 004 is unchanged.
+
+Refine item 4. Separate latest-release discovery, preparation of a fixed
+target and verification after checksum review. The current script can skip
+lock generation on retry after a pin write. Check actual outputs on retry.
+Test interrupted and repeated preparations for identical results. This is
+a proposal based on code inspection. No updates were executed.
+
+## Local implementation and walkthrough
+
+The user subsequently authorized all five steps. Steps 1–4 are implemented
+locally and step 5 was evaluated with fictional data. Decision 004 stands.
+
+- O19. Recheck historical titles while allowing body edits. Keep full checks
+  for retained views. Historical searches need a valid topic and source
+  permission. Inability to read unrelated search results no longer blocks
+  history alone. The twenty-query probe dropped to zero repeated searches.
+- O18. Refuse extra visits before mutating a checkpoint-enabled session.
+  Back retains history. Sibling work remains saveable at the visit limit.
+- O12. Keep centralized Gradle infrastructure and scope dependencies to
+  consumers. Select individual targets or all, opt into major changes,
+  prepare fixed pins on retry and verify separately after checksum review.
+  No new module, shared repository or installed dependency. Simulated
+  upgrades passed in isolated builds.
+- O18 and O19. Confirmed both closure outcomes with the installed sample.
+  A later pause kept the slot outcome only. The earlier save restored the
+  draft and response intact. Defer archives pending personal evaluation
+  of whether an explicit pre-closure save is sufficient.
+
+Two clean offline runs passed all 304 tests. Architecture, launcher and
+maintenance checks passed locally. Hosted CI for this work, a real upgrade,
+Windows and IntelliJ remain unverified. The user authorized paired PRs.
+A fresh implementation archive at 14a5256 passed all 304 tests three
+times, including the separate verification command. Both repositories
+require review and separate authorization before merging.
