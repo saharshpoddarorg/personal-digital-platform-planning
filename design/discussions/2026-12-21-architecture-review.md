@@ -212,3 +212,10 @@ Windows and IntelliJ remain unverified. The user authorized paired PRs.
 A fresh implementation archive at 14a5256 passed all 304 tests three
 times, including the separate verification command. Both repositories
 require review and separate authorization before merging.
+
+## Paired review
+
+[Implementation #41](https://github.com/saharshpoddarorg/personal-digital-platform/pull/41)
+and [planning #31](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/31)
+are open against main from `docs/architecture-after-40`.
+Review the latest hosted checks and diffs before any separately authorized merge.
