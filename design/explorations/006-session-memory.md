@@ -7,6 +7,10 @@ The [merged lifecycle trial](../discussions/2026-12-19-session-lifecycle.md)
 includes explicit closure and [conditional access to named saves](../discussions/2026-12-19-session-lifecycle.md#checkpoint-availability-after-pr-31). Archive, learning evidence and a
 general engine below remain proposals.
 
+[Local history and closure walkthrough](../discussions/2026-12-21-architecture-review.md#local-implementation-and-walkthrough)
+verified outcome-only closure with recovery from an earlier named save.
+Archival remains an open design question.
+
 ## How the pieces cooperate
 
 An optional objective holds the goal, plan, target date and links to milestones.
