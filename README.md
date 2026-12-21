@@ -1,9 +1,11 @@
 # Personal Digital Platform — discovery and design records
 
-In this project, type **Resume**. [Recovery instructions](AGENTS.md#resume-without-prior-chat) cover both repositories and active drafts.
+**Resume** restores the [current handoff](RESUME.md). **PDP logout**
+runs the [two-repository checkpoint routine](https://github.com/saharshpoddarorg/personal-digital-platform/blob/69eb48f63d4836840ccfcefe60f9ec136eeb48e4/.agents/skills/pdp-logout/SKILL.md). Add “commit, push
+and open paired PRs” to request publication. Merge is separate.
 
 Status: discovery baseline; not a finalized SRS or approved implementation architecture.
-Updated: 2026-12-16.
+Updated 2026-12-21.
 
 This repository is the authoritative planning record for the Personal Digital Platform.
 [learning-assistant](https://github.com/saharshpoddarorg/learning-assistant) is an experimental reference, not the architectural authority.
@@ -72,7 +74,13 @@ Use a separate branch and pull request for ongoing changes, including documentat
 
 [October 28 holistic review](reviews/2026-10-28-holistic-review.md) records verified baselines, corrections, remaining work and inspection limits. No review establishes exhaustive semantic coverage or approves an implementation architecture.
 
-## Current architecture discussion
+## Current priorities
+
+Use the [current checkpoint](reviews/current-checkpoint.md) and
+[post-merge priorities](design/discussions/2026-12-21-architecture-review.md#post-merge-priorities)
+to choose the next example.
+
+## Earlier architecture discussion
 
 [Recap execution and next action](design/explorations/005-recap-execution-and-next-action.md)
 relates the Java implementation to Decision 004 and compares options for the next interaction.

@@ -70,3 +70,15 @@ After each implementation or verification step, record evidence, failures and
 the first unfinished action in the linked checkpoint before starting more work.
 Check the final diff against the record. Keep detailed reasoning in one place
 and link to it. Respect the public/private boundary and publication permissions.
+
+## PDP logout
+
+When the user says **PDP logout**, follow [the project skill](https://github.com/saharshpoddarorg/personal-digital-platform/blob/69eb48f63d4836840ccfcefe60f9ec136eeb48e4/.agents/skills/pdp-logout/SKILL.md).
+If skill discovery or the link is unavailable, use the implementation
+continuity protocol and both repositories' instructions. Finish authorized
+work or record the interruption, reconcile live Git and active branches,
+resolve handoff conflicts, and check both the engineering stack and the
+planning checkpoint across product, redesign, capabilities and open decisions.
+Keep private material in planning. Verify both restart paths, state what is
+local or published and give the prompt **Resume**. This shorthand alone
+grants no commit, push or merge permission and does not sign out of accounts.

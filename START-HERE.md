@@ -1,8 +1,10 @@
 # Personal Digital Platform — project and idea map
 
-[Activity return and refactoring review](design/discussions/2026-12-20-activity-return.md#refactoring-review), [lifecycle review](design/discussions/2026-12-19-session-lifecycle.md) and [latest status](RESUME.md).
+**Resume** restores the [current handoff](RESUME.md). **PDP logout**
+runs the [two-repository checkpoint routine](https://github.com/saharshpoddarorg/personal-digital-platform/blob/69eb48f63d4836840ccfcefe60f9ec136eeb48e4/.agents/skills/pdp-logout/SKILL.md). Add “commit, push
+and open paired PRs” to request publication. Merge is separate.
 
-In this project, type **Resume**. [Recovery instructions](AGENTS.md#resume-without-prior-chat) cover both repositories and active drafts.
+[Activity return and refactoring review](design/discussions/2026-12-20-activity-return.md#refactoring-review), [lifecycle review](design/discussions/2026-12-19-session-lifecycle.md) and [latest status](RESUME.md).
 
 Read this after a long break. It summarizes preserved records; it does not make every idea an approved requirement.
 For dated status read [RESUME](RESUME.md) and the [current checkpoint](reviews/current-checkpoint.md).
@@ -63,7 +65,7 @@ Important detail is also in the [candidate supplement](discovery/candidate-detai
 
 ## What is pending next?
 
-Start with the [lifecycle decision](design/discussions/2026-12-19-session-lifecycle.md#return-after-refactoring--2026-12-20).
+Start with the [pending product, design and engineering work](reviews/current-checkpoint.md).
 The [iteration map](reviews/iteration-map.md) tracks the merged sample,
 the pending personal walkthrough and the difference between resuming a
 session and retaining evidence of learning.
