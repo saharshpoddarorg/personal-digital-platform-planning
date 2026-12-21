@@ -119,3 +119,17 @@ docs/architecture/work-stack.md.
   Publication was subsequently authorized. Review both PRs and the latest
   CI result before a separately authorized merge. The lifecycle walkthrough
   remains independent.
+
+## Published review branches
+
+[Implementation #40](https://github.com/saharshpoddarorg/personal-digital-platform/pull/40)
+and [planning #30](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/30)
+opened against main from `docs/post-merge-architecture-39`. The committed
+implementation archive also passed 298 tests. The next action is to
+review both PRs and check the latest implementation CI before any
+separately authorized merge. No architecture work started beyond this scope.
+
+[Hosted Linux verification](https://github.com/saharshpoddarorg/personal-digital-platform/actions/runs/50755179191) passed on
+implementation 0336ac0, including wrapper checks, standalone study,
+the full build, offline rebuild and installed launcher. This handoff
+update changes documentation only. Windows and IntelliJ remain unverified.
