@@ -41,9 +41,9 @@ docs/architecture/work-stack.md. Publication authorized separately for both PRs.
 
 [Implementation #39](https://github.com/saharshpoddarorg/personal-digital-platform/pull/39)
 and [planning #29](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/29)
-are open against their respective main branches.
+merged at 04f8be8 and 8139fb6. See [current priorities](#build-ownership-and-next-work).
 
-1. Review both PRs and check hosted CI before any separately authorized merge.
+1. Completed both PR reviews, merges and hosted CI verification.
 2. Proposed O19 follow-up — distinguish oversized history, fields and payloads
    from storage failures. Preserve the last good save and private content.
 3. O18–O19 personal walkthrough and optional archive decision remain pending.
@@ -61,3 +61,75 @@ The earlier review was a baseline. The publication review repeated all 293 tests
 [Linux verification](https://github.com/saharshpoddarorg/personal-digital-platform/actions/runs/50734897196) passed on implementation 4f36e87 after a Maven Central 429 on
 the initial attempt. No dependency changes were needed. Windows and
 IntelliJ remain unverified.
+
+## Merge receipt
+
+Implementation #39 and planning #29 merged at 04f8be8 and 8139fb6.
+Both trees match the reviewed heads. All 293 tests passed and the final
+implementation Linux check passed. Reassess the work stack including
+build and third-party ownership before any further implementation.
+
+## Build ownership and next work
+
+The user asked whether to reproduce a corporate infrastructure module
+with third_party, bld and bin or keep dependencies in a separate repository.
+The company setup is a comparison, not a requirement. The implementation
+review in docs/architecture/after-39.md records the actual classpaths,
+alternatives and boundary probes. Linux CI passed on main 04f8be8.
+
+1. **O19 proposed** — address misleading pause failures first. An objective
+   over 65,535 modified UTF-8 bytes, 1,025 visits even after Back and a
+   total payload over 1 MiB all rejected a second valid name. Preserve
+   existing work. No automatic pruning or silent changes to retention.
+2. **O12 proposed** — use the checked-in JDK provider for architecture
+   checks. With a command-line override the compiler used 25 but jdeps
+   requested 24. The ordinary check passed.
+3. **O12 proposed** — keep wrapper, version registry, Gradle rules and CI
+   with the application. JUnit and Mockito are test dependencies and
+   annotations compile-only. Only the three project JARs ship. Trial
+   verification metadata and locks separately. Distinguish artifact
+   identity, resolved versions and download availability. Revisit shared
+   build logic or published conventions for independent consumers, and
+   a managed proxy for recurring outages or restricted networks. Avoid
+   another runtime module, binary Git mirror or parallel Maven build.
+4. **O18–O19 deferred** — personal walkthrough and archive decision.
+
+These proposals were subsequently authorized for local implementation
+of the five engineering items. Publication remains separate.
+
+## Checkpoint and build follow-up
+
+The user confirmed SDKMAN supplies the local JDK and requested all five
+steps in sequence. The implementation record is
+docs/sessions/2026-12-21-checkpoints-and-build.md. The active stack is
+docs/architecture/work-stack.md.
+
+- O19 now has typed pause failures. No retention policy changed. Long
+  history persists after Back. Explicit archive and earlier capacity
+  warnings are still open.
+- O12 keeps three modules and repository-owned Gradle policy. The existing
+  SDKMAN installations remain local. The compiler and jdeps use the same
+  provider. CI supplies its own JDK.
+- SHA-256 metadata matched 33 downloaded files. Strict locks cover twelve
+  classpaths. Wrapper integrity and offline availability were checked.
+  Missing state, conflicting versions and checksum mismatches failed in
+  disposable copies. No separate dependency repository is needed today.
+- Both clean and offline builds passed 298 tests. Hosted CI for this work,
+  Windows and IDE verification were pending at the local checkpoint.
+  Publication was subsequently authorized. Review both PRs and the latest
+  CI result before a separately authorized merge. The lifecycle walkthrough
+  remains independent.
+
+## Published review branches
+
+[Implementation #40](https://github.com/saharshpoddarorg/personal-digital-platform/pull/40)
+and [planning #30](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/30)
+opened against main from `docs/post-merge-architecture-39`. The committed
+implementation archive also passed 298 tests. The next action is to
+review both PRs and check the latest implementation CI before any
+separately authorized merge. No architecture work started beyond this scope.
+
+[Hosted Linux verification](https://github.com/saharshpoddarorg/personal-digital-platform/actions/runs/50755179191) passed on
+implementation 0336ac0, including wrapper checks, standalone study,
+the full build, offline rebuild and installed launcher. This handoff
+update changes documentation only. Windows and IntelliJ remain unverified.

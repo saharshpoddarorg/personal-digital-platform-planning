@@ -69,9 +69,10 @@ The [CLI follow-up](../discussions/2026-12-20-activity-return.md#cli-checkpoint-
 keeps checkpoint dialogue and transition presentation in app. The engine
 continues to execute activities independently of terminal output.
 
-## Local follow-up
+## Merged follow-up
 
-[Session capacity and recovery](../discussions/2026-12-21-architecture-review.md#work-stack) passed local checks. The accepted decision is unchanged.
+[Session capacity and recovery](../discussions/2026-12-21-architecture-review.md#work-stack) merged in #39 and #29. The accepted decision is unchanged.
+[Build and pause changes](../discussions/2026-12-21-architecture-review.md#checkpoint-and-build-follow-up) passed local verification. Merge remains pending.
 
 ## Traceability
 

@@ -8,7 +8,7 @@ evidence in the implementation repository. Never include credentials or real ses
 
 | Discussion | Outcome | Revisit |
 |---|---|---|
-| [Architecture after CLI separation](2026-12-21-architecture-review.md) | Implemented locally after #38 and #28, 293 tests passed | Session capacity, recovery and dependency direction |
+| [Architecture after CLI separation](2026-12-21-architecture-review.md) | Merged in #39 and #29. [Checkpoint and build review](2026-12-21-architecture-review.md#checkpoint-and-build-follow-up) passed 298 tests | Session capacity, recovery and dependency direction |
 | [CLI checkpoint and presentation separation](2026-12-20-activity-return.md#cli-checkpoint-and-presentation-separation) | Verified after #37 and #27, merged in #38 and #28 | Decision 004 and recovery ownership |
 | [Session activities](2026-12-20-activity-return.md#study-activities-follow-up) | Session invariant fix and engine separation verified | Decision 004 and client responsibilities |
 | [Hybrid architecture audit](2026-12-20-activity-return.md#hybrid-architecture-audit--2026-12-20) | [Three Gradle projects](2026-12-20-activity-return.md#three-gradle-projects--2026-12-20) merged. [Follow-up](2026-12-20-activity-return.md#post-merge-architecture-review) | O12 and Decision 004. Further separation deferred |
