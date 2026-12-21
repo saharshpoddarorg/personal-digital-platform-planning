@@ -39,6 +39,10 @@ Process prerequisites first, review the remaining items after each change
 and move verified items into history. Align this record with implementation
 docs/architecture/work-stack.md. Publication authorized separately for both PRs.
 
+[Implementation #39](https://github.com/saharshpoddarorg/personal-digital-platform/pull/39)
+and [planning #29](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/29)
+are open against their respective main branches.
+
 1. Review both PRs and check hosted CI before any separately authorized merge.
 2. Proposed O19 follow-up — distinguish oversized history, fields and payloads
    from storage failures. Preserve the last good save and private content.
