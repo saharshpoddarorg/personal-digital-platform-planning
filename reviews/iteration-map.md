@@ -1,5 +1,20 @@
 # Iteration map and next decisions
 
+## Recovery review · 2026-12-22
+
+[Implementation #42](https://github.com/saharshpoddarorg/personal-digital-platform/pull/42)
+and [planning #32](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/32)
+merged at dddbd70 and 4bbf8bd. Both main trees matched their reviewed heads.
+[Implementation CI](https://github.com/saharshpoddarorg/personal-digital-platform/actions/runs/50988706398) passed for the merge. Planning had no configured checks.
+
+[Implementation #43](https://github.com/saharshpoddarorg/personal-digital-platform/pull/43)
+and [planning #33](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/33)
+opened from `fix/exploration-recovery` against the respective main branches.
+Ordinary lookup errors now leave exploration and drafts available for retry.
+Confirmed denial still ends the run. Pause identifies affected sessions
+when sources change or cannot be read and distinguishes name and storage errors.
+Two clean local builds passed all 314 tests. See [Recovery review](../design/discussions/2026-12-21-architecture-review.md#exploration-recovery).
+
 ## After #41 and #31 · 2026-12-21
 
 [Implementation #41](https://github.com/saharshpoddarorg/personal-digital-platform/pull/41)
@@ -11,9 +26,8 @@ passed with hosted action deprecation warnings. No open PRs at review time.
 
 [Discussion and next decisions](../design/discussions/2026-12-21-architecture-review.md#post-merge-priorities)
 
-Next, seek approval to preserve exploration on ordinary lookup errors and
-distinguish stale sessions from name and storage failures on pause. Keep
-confirmed denial fatal. Personal archive evaluation remains open.
+Personal archive evaluation remains open.
+
 The [current checkpoint](current-checkpoint.md) owns the long-break example and pending
 work. Read [RESUME](../RESUME.md) for publication
 and permissions. The following sections are historical.

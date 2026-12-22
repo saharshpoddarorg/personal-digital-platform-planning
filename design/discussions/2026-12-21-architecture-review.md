@@ -274,4 +274,31 @@ decision remain outstanding. Earlier detailed handoffs are pinned in Git.
 [Implementation #42](https://github.com/saharshpoddarorg/personal-digital-platform/pull/42)
 and [planning #32](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/32) opened from
 `docs/architecture-after-41` against main on 2026-12-21.
-The first return action is to reconcile these PRs. Merge requires separate authorization.
+Both subsequently merged with approval on December 22 at dddbd70 and 4bbf8bd.
+
+## Exploration recovery
+
+On December 22 the user approved steps 1 and 2 locally. For U31–U34 and
+O18–O19, consider a draft followed by a search across malformed notes.
+Keep the prior choices and draft and let the user retry. Silently skipping
+a broken note would suggest the search was complete. Single lookup still
+fails, as do broken input and confirmed access denial. Decision 004 stands.
+
+An inactive session can block a pause. Identify its number during rebuild
+and the final source check, without printing paths or draft text. Distinguish
+a changed source from a read failure. Suggest a new name only for name
+problems. Never trim history or overwrite another writer's save. Restore
+and the checkpoint format remain unchanged.
+
+The paired review branches carry steps 1 and 2 on `fix/exploration-recovery`.
+Ordinary lookup errors now leave exploration and drafts available for retry.
+Confirmed denial still ends the run. Pause identifies affected sessions
+when sources change or cannot be read and distinguishes name and storage errors.
+Two clean local builds passed all 314 tests. The checkpoint format is unchanged.
+
+The user authorized paired PRs. Verify both heads and checks before
+requesting merge approval. The next proposed
+increment (3) checks encoded history fields before navigation changes state.
+Personal review of iteration 002 remains open. Compare a prior named save
+with outcome-only closure before choosing archive behavior. Windows,
+IntelliJ import and live dependency upgrades remain unverified.

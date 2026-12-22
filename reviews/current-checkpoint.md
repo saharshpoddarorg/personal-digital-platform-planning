@@ -1,11 +1,19 @@
-# Planning checkpoint · 2026-12-21
+# Planning checkpoint · 2026-12-22
 
 [Return here first](../RESUME.md) · [Project and idea map](../START-HERE.md) · [Iteration map](iteration-map.md) · [Open questions](open-questions.md)
 
 [Implementation #42](https://github.com/saharshpoddarorg/personal-digital-platform/pull/42)
-and [planning #32](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/32) opened from
-`docs/architecture-after-41` against main on 2026-12-21.
-Check the live PRs before starting new work.
+and [planning #32](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/32)
+merged at dddbd70 and 4bbf8bd. Both main trees matched their reviewed heads.
+[Implementation CI](https://github.com/saharshpoddarorg/personal-digital-platform/actions/runs/50988706398) passed for the merge. Planning had no configured checks.
+
+[Implementation #43](https://github.com/saharshpoddarorg/personal-digital-platform/pull/43)
+and [planning #33](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/33)
+opened from `fix/exploration-recovery` against the respective main branches.
+Ordinary lookup errors now leave exploration and drafts available for retry.
+Confirmed denial still ends the run. Pause identifies affected sessions
+when sources change or cannot be read and distinguishes name and storage errors.
+Two clean local builds passed all 314 tests. See [Recovery review](../design/discussions/2026-12-21-architecture-review.md#exploration-recovery).
 
 ## What is live
 
@@ -19,13 +27,9 @@ remain separate decisions. Only NON_AI runs. The sample is not a vault.
 
 ## First unfinished work
 
-Review the paired handoffs and check live Git before resuming. The next
-recommended engineering change needs approval. A user with an unsaved
-draft can lose the run when search encounters malformed Markdown. Preserve
-interactive work on ordinary read errors, retain fatal confirmed denial,
-and then identify stale sessions separately from filename and storage errors.
-See [evidence and remaining priorities](../design/discussions/2026-12-21-architecture-review.md#post-merge-priorities).
-No new behavior was implemented at logout.
+Check both PRs, their current heads and CI. If still open, review both
+and obtain approval before merging. If merged, verify both main trees. The next proposed
+increment (3) checks encoded history fields before navigation changes state.
 
 The next product decision can be taken independently. Try a fictional
 draft, answer one question, pause and compare completion with abandonment.

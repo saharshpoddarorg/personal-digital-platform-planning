@@ -28,3 +28,5 @@ For each new record include date, origin, examples, accepted and provisional poi
 alternatives with reasons, unresolved questions, next experiment, evidence and links.
 When a correction arrives, date it and identify what it supersedes. On interruption,
 save the next unchecked action in RESUME and update the iteration map.
+
+[Exploration recovery](2026-12-21-architecture-review.md#exploration-recovery) records the December 22 trial and remaining navigation work.
