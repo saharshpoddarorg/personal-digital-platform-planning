@@ -29,4 +29,5 @@ alternatives with reasons, unresolved questions, next experiment, evidence and l
 When a correction arrives, date it and identify what it supersedes. On interruption,
 save the next unchecked action in RESUME and update the iteration map.
 
-[Exploration recovery](2026-12-21-architecture-review.md#exploration-recovery) records the December 22 trial and remaining navigation work.
+[Exploration recovery](2026-12-21-architecture-review.md#exploration-recovery) records the merged trial.
+[Checkpoint capacity](2026-12-21-architecture-review.md#checkpoint-capacity) covers the proposed changes and the open single-session save decision.
