@@ -302,3 +302,29 @@ increment (3) checks encoded history fields before navigation changes state.
 Personal review of iteration 002 remains open. Compare a prior named save
 with outcome-only closure before choosing archive behavior. Windows,
 IntelliJ import and live dependency upgrades remain unverified.
+
+## Checkpoint capacity
+
+Implementation #43 and planning #33 merged at 46cf1ee and 7ae6b9e.
+The paired `fix/checkpoint-capacity` branches address steps 3 and 4.
+For O18, Back cannot repair an oversized permanent topic. Check requests
+and titles before navigation. Keep unrestricted memory sessions. Eight
+regression cases failed before the fix and all 322 tests then passed.
+
+For O19, 1,024 visits can exhaust the shared budget with an empty path.
+Measure actual bytes before recommending edits. A separate named save of
+one chosen slot could rescue a sibling while leaving the live set intact.
+It cannot rescue an oversized slot. Renumbering it to 1 loses context and
+placeholder slots could imply false outcomes. Defer the command pending
+agreement on numbering, retention and explicit confirmation of omissions.
+Keep all-session pause atomic. No automatic split, pruning or wire change.
+
+The installed launcher reproduced the 1,024-search example with 1,061,888
+history bytes in slot 1 and no editable text there. No save appeared and
+the next command succeeded. A shorter path in another example allowed a
+retry without losing any visits. The meter counts the whole payload even
+after overflow, trading additional work for precise diagnostics. All four
+layouts passed boundary checks. Two clean runs passed all 327 tests.
+The publication review repeated both clean builds and checked the
+visit changes independently with 322 passing tests. Paired PRs were
+authorized. Merge and the next increment require separate approval.

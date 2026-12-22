@@ -92,4 +92,5 @@ open a note, inspect another, then backtrack without repeating a search.
 History should retain visits after backtracking. A new invocation starts empty.
 Keep storage, objective tracking, recommendations and AI out of this first test.
 
-[Exploration recovery](../discussions/2026-12-21-architecture-review.md#exploration-recovery) records the December 22 trial and remaining navigation work.
+[Exploration recovery](../discussions/2026-12-21-architecture-review.md#exploration-recovery) records the merged trial.
+[Checkpoint capacity](../discussions/2026-12-21-architecture-review.md#checkpoint-capacity) covers the proposed changes and the open single-session save decision.
