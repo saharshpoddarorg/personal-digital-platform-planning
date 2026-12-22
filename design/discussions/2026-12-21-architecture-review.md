@@ -217,5 +217,61 @@ require review and separate authorization before merging.
 
 [Implementation #41](https://github.com/saharshpoddarorg/personal-digital-platform/pull/41)
 and [planning #31](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/31)
-are open against main from `docs/architecture-after-40`.
-Review the latest hosted checks and diffs before any separately authorized merge.
+opened from `docs/architecture-after-40` and were subsequently approved for merge by the user.
+
+## Merged review
+
+Implementation #41 merged at 71742ca and planning #31 at c98e9dc.
+Both main trees matched the reviewed heads. No remaining open PRs.
+Two clean local runs passed 304 tests each. The installed launcher,
+maintenance fixtures, 428 documentation links and implementation CI
+passed. Planning had no hosted checks. Reassess the work stack on main.
+
+## Post-merge priorities
+
+[Implementation main CI](https://github.com/saharshpoddarorg/personal-digital-platform/actions/runs/50761844600)
+passed at 71742ca. The public review and 196-file inventory accompany the implementation
+handoff. No runtime changes were made. Decision 004 remains in force.
+
+1. O18 and O19. A malformed note ended exploration before a queued pause,
+   even when searching for a different good note. Propose retry for ordinary
+   lookup failures in exploration. Retain the [known-denial rule](2026-12-17-access-denial.md)
+   and fatal quick lookup and input failures. This would change documented behavior.
+2. O19. A changed recap after refresh blocked a sibling pause with the
+   same advice as a duplicate name. Explain stale slots separately from
+   invalid names, collisions and storage faults. Preserve verification.
+3. O18. Check permanent visit fields before accepting them. A 65,536-byte
+   topic stayed in history after Back and blocked a sibling save.
+4. O19. A legal count of 1,024 popped 512-byte queries exceeded the shared
+   payload budget. Explain which slot consumes space. Evaluate an explicit
+   selected-session save only after settling numbering and retention.
+5. O12. Address the hosted action warnings separately from Gradle upgrades.
+6. O12. Enforce the CLI/storage boundary after moving diagnostic details
+   behind the checkpoint service. The three current projects remain sufficient.
+
+Personal archive evaluation remains open. Closed slots keep outcomes, and
+pre-closure saves keep their content. No implicit trimming, automatic archive
+or new infrastructure repository. Next decision is approval for items 1–2.
+
+Validated 533 relative links across 15 changed Markdown files. The logout checkpoint supersedes this local snapshot.
+
+## Long-break handoff
+
+G01–G08 and G11. The user wants a short logout request that closes the
+active task and preserves pending capabilities, design alternatives,
+maintenance, refactoring and review decisions across long breaks. Use
+**PDP logout** for the routine and **Resume** to reconstruct the live state.
+A project skill and AGENTS fallback avoid relying on a machine-specific
+installation. Current publication permission covers these two documentation
+PRs. Future publication and any merge require their own authorization.
+
+The [checkpoint](../../reviews/current-checkpoint.md) connects the product
+questions to examples. Verified all 35 requirements, 20 open questions
+and 62 capability IDs against their owning tables. No automatic promotion
+of candidate ideas. Personal closure evaluation and the next implementation
+decision remain outstanding. Earlier detailed handoffs are pinned in Git.
+
+[Implementation #42](https://github.com/saharshpoddarorg/personal-digital-platform/pull/42)
+and [planning #32](https://github.com/saharshpoddarorg/personal-digital-platform-planning/pull/32) opened from
+`docs/architecture-after-41` against main on 2026-12-21.
+The first return action is to reconcile these PRs. Merge requires separate authorization.
