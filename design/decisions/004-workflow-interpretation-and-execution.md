@@ -78,3 +78,5 @@ continues to execute activities independently of terminal output.
 
 Requirements U02, U05, U12 and U24–U28; inventory K10–K11, L01–L04, E01/E04/E16 and historical alternatives H01–H03.
 Related: [Decision 001](001-import-review.md), [Decision 002](002-vault-platform-boundaries.md), [Decision 003](003-knowledge-navigation-and-review.md), [requirements](../../requirements/requirements-register.md), [open questions O12–O15](../../reviews/open-questions.md).
+
+[Exploration recovery](../discussions/2026-12-21-architecture-review.md#exploration-recovery) records the December 22 trial and remaining navigation work.
